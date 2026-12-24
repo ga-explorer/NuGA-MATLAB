@@ -1,0 +1,1949 @@
+{
+ "seed": 42,
+ "dims": [
+  2,
+  3,
+  4
+ ],
+ "trials": 15,
+ "rows": [
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "OPNS point pair rendering (empty output counts 1 per format)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "e_o, e_\u221e null and e_o \u00b7 e_\u221e = -1",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "CGa point construction (grade 1, Euclidean part)",
+   "max_error": 8.881784197001252e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "CGa point null condition p \u00b7 p = 0",
+   "max_error": 3.552713678800501e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "IPNS hyperplane construction (Flat, zero radius)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "OPNS hyperplane (Flat, foot point, normal)",
+   "max_error": 2.8044502571724377e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "IPNS / OPNS hyperplane round trip (kind, weight, center, attitude)",
+   "max_error": 3.5678120266856896e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Blade classification (sphere, point, direction, weight invariance)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Direction classification (E \u2227 e_\u221e)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Flat classification (hyperplane)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Tangent classification (exact tangents vs rounds)",
+   "max_error": 5.468046432896732e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Sphere attitude spans Euclidean space",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Sphere weight extraction",
+   "max_error": 2.220446049250313e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Sphere center extraction",
+   "max_error": 8.881784197001252e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Sphere squared radius extraction (real, imaginary, point)",
+   "max_error": 1.9984014443252818e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Translation versor (even, unit scale)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Rotation versor (even, unit scale, rotates u \u2192 v)",
+   "max_error": 1.05901458746562e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Dilation versor (even; distances scale from origin)",
+   "max_error": 1.2079226507921703e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Versor composition (T(t\u2081)\u2218T(t\u2082) = T(t\u2081 + t\u2082))",
+   "max_error": 5.148103810605092e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Versor inverse (V\u00b7V\u207b\u00b9 = identity on points)",
+   "max_error": 1.1329406552165986e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Bivector similitude (even, scale 1, rotation by \u03b8 in e\u2081e\u2082)",
+   "max_error": 4.919877660032402e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Musical isomorphism e_\u221e \u21a6 -e_o, e_o \u21a6 -e_\u221e",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Point translation (grade 1, recovered positions)",
+   "max_error": 1.04987876252042e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Embedded Euclidean similitude (x \u21a6 sRx, origin fixed)",
+   "max_error": 4.0661900918746316e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Translation from points (fromPoint \u21a6 toPoint)",
+   "max_error": 4.440892098500626e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Sphere dilation about origin (radius and center scale)",
+   "max_error": 2.1813661987835076e-12,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Dilation about arbitrary center (center kept, radius scales)",
+   "max_error": 1.8394175071989594e-12,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Hyperplane reflection (null kept, midpoint on plane)",
+   "max_error": 1.635510710184915e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Point reflection (center is midpoint)",
+   "max_error": 2.9753977059954195e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Spherical inversion (p\u2032 = c + r\u00b2(p \u2212 c)/|p \u2212 c|\u00b2)",
+   "max_error": 3.349500192129842e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Origin reflection (x \u21a6 -x)",
+   "max_error": 8.542226509110115e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Scaled rigid body motion (x \u21a6 sR(x) + t)",
+   "max_error": 4.466550133612193e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "2D rotation around point (point fixed, counter-clockwise)",
+   "max_error": 6.002847502815607e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Loxodromic transformation (fixed points, multiplier e^f)",
+   "max_error": 2.6420840311498513e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Transversion (even, special conformal map)",
+   "max_error": 4.3459404099093245e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Projection onto plane (foot point)",
+   "max_error": 2.6049224475235397e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Rejection from plane (along the plane's dual vector)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Point-to-plane signed distance (X\u00b7\u03c0)",
+   "max_error": 8.881784197001252e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Contraction consistency (a\u230bb, c\u230b(a\u2227b))",
+   "max_error": 7.184006536829953e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Point pair construction (OPNS Round, endpoints)",
+   "max_error": 4.728477823403072e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Line construction (grade 3, Flat)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "PGA translation (even, x \u21a6 x + a)",
+   "max_error": 6.622831410824282e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "PGA 2D rotation around point (point fixed, counter-clockwise)",
+   "max_error": 3.715692753426972e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "PGA plane reflection (odd, x \u21a6 x \u2212 2(n\u00b7x \u2212 \u03b4)n/|n|\u00b2)",
+   "max_error": 4.766203089491236e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "PGA point reflection (fixes center, x \u21a6 2p \u2212 x)",
+   "max_error": 3.7870858657091863e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "PGA glide reflection (reflect + parallel translation)",
+   "max_error": 2.5485421496676776e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "PGA motor aligning planes (A \u21a6 B, oriented)",
+   "max_error": 3.706021645485232e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Decoder kind consistency (predicates, IPNS vs OPNS)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Decode / encode symmetry (kind, radius, center, proportionality)",
+   "max_error": 1.3766765505351941e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Hypersphere decoder vs round decoder (agree, attitude included)",
+   "max_error": 1.9992267842862385e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Encode / decode round trip (all kinds, OPNS & IPNS, oriented attitude)",
+   "max_error": 1.0483240717088272e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Representation-specific classification (OPNS vs IPNS predicates)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "OPNS / IPNS duality (Decode(X) = Decode(X*))",
+   "max_error": 4.4830481413330146e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Weight covariance (Decode(sX): same geometry, attitude \u00d7 s)",
+   "max_error": 3.7262507690007155e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Blade weights and Normalize* (weight |E|, then 1; geometry kept)",
+   "max_error": 9.103828801926284e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Blade conversions (direction / flat / tangent / round, OPNS & IPNS)",
+   "max_error": 1.924062055365022e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Construction from points (rounds, flats, IpnsFlat(\u03b4, normal))",
+   "max_error": 7.204223040459387e-12,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Containment and point distances (rounds, flats, tangents)",
+   "max_error": 2.3422807816581246e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Rigid-motion covariance (Decode(M X) = M(Decode X), oriented)",
+   "max_error": 1.355622098863339e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Similitude covariance (center sR(c)+t, radius\u00b2 s\u00b2\u03c1\u00b2, carrier R(E))",
+   "max_error": 4.904278869863595e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "WittCGaBladeComponents (re-encode, normal/attitude duality, Normalize, IsSameAs)",
+   "max_error": 4.4254760835824366e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Point-pair endpoints and supporting points",
+   "max_error": 4.6244454903178166e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Versor metric consistency (\u27e8Va,Vb\u27e9 = s\u00b2\u27e8a,b\u27e9, V\u207b\u00b9V = 1) for all constructors",
+   "max_error": 7.389448073142648e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Additional versor maps (origin plane, matrix, centred scaling, loxodromic, PGA aliases)",
+   "max_error": 1.7423315573935396e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 2,
+   "note": "Witt CGa 2+2",
+   "name": "Witt \u2194 canonical agreement (blades, decoded components, versor maps)",
+   "max_error": 4.603418697906192e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "OPNS point pair rendering (empty output counts 1 per format)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "e_o, e_\u221e null and e_o \u00b7 e_\u221e = -1",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "CGa point construction (grade 1, Euclidean part)",
+   "max_error": 1.5543122344752192e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "CGa point null condition p \u00b7 p = 0",
+   "max_error": 8.881784197001252e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "IPNS hyperplane construction (Flat, zero radius)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "OPNS hyperplane (Flat, foot point, normal)",
+   "max_error": 3.887063471382314e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "IPNS / OPNS hyperplane round trip (kind, weight, center, attitude)",
+   "max_error": 2.538446458461863e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Blade classification (sphere, point, direction, weight invariance)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Direction classification (E \u2227 e_\u221e)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Flat classification (hyperplane)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Tangent classification (exact tangents vs rounds)",
+   "max_error": 5.443730386940842e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Sphere attitude spans Euclidean space",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Sphere weight extraction",
+   "max_error": 2.220446049250313e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Sphere center extraction",
+   "max_error": 2.220446049250313e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Sphere squared radius extraction (real, imaginary, point)",
+   "max_error": 1.1546319456101628e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Translation versor (even, unit scale)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Rotation versor (even, unit scale, rotates u \u2192 v)",
+   "max_error": 1.0777702529619387e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Dilation versor (even; distances scale from origin)",
+   "max_error": 2.3092638912203256e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Versor composition (T(t\u2081)\u2218T(t\u2082) = T(t\u2081 + t\u2082))",
+   "max_error": 4.2404222149949696e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Versor inverse (V\u00b7V\u207b\u00b9 = identity on points)",
+   "max_error": 1.7315130353898894e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Bivector similitude (even, scale 1, rotation by \u03b8 in e\u2081e\u2082)",
+   "max_error": 4.078728896097372e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Musical isomorphism e_\u221e \u21a6 -e_o, e_o \u21a6 -e_\u221e",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Point translation (grade 1, recovered positions)",
+   "max_error": 4.825155459913272e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Embedded Euclidean similitude (x \u21a6 sRx, origin fixed)",
+   "max_error": 5.735441724955646e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Translation from points (fromPoint \u21a6 toPoint)",
+   "max_error": 3.9968028886505635e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Sphere dilation about origin (radius and center scale)",
+   "max_error": 4.82014428371258e-12,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Dilation about arbitrary center (center kept, radius scales)",
+   "max_error": 7.989164885202626e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Hyperplane reflection (null kept, midpoint on plane)",
+   "max_error": 2.220446049250313e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Point reflection (center is midpoint)",
+   "max_error": 3.086420008457935e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Spherical inversion (p\u2032 = c + r\u00b2(p \u2212 c)/|p \u2212 c|\u00b2)",
+   "max_error": 1.920678650151819e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Origin reflection (x \u21a6 -x)",
+   "max_error": 1.455366459184221e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Circular rotation (circle fixed, R(\u03b8)\u00b2 = R(2\u03b8))",
+   "max_error": 2.3406117518401913e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Scaled rigid body motion (x \u21a6 sR(x) + t)",
+   "max_error": 1.1365267619518386e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Circle reflection (involution, circle fixed)",
+   "max_error": 3.8147049447703993e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "3D rotation around axis (axis fixed, right-handed)",
+   "max_error": 4.783895291165783e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Rotation from quaternion vs axis\u2013angle (same map)",
+   "max_error": 3.4181610625075234e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Motor from dual quaternion (rotation exercised)",
+   "max_error": 3.0271895169932782e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Screw motion (even; axis points translated)",
+   "max_error": 6.106226635438361e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Loxodromic transformation (fixed points, multiplier e^f)",
+   "max_error": 2.4356736027436935e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Transversion (even, special conformal map)",
+   "max_error": 3.4422840411857846e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Projection onto plane (foot point)",
+   "max_error": 2.3380758770152654e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Rejection from plane (along the plane's dual vector)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Point-to-plane signed distance (X\u00b7\u03c0)",
+   "max_error": 8.881784197001252e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Contraction consistency (a\u230bb, c\u230b(a\u2227b))",
+   "max_error": 8.551545443425824e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Circle construction (sphere \u2227 plane, Round)",
+   "max_error": 2.788880237858393e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Point pair construction (OPNS Round, endpoints)",
+   "max_error": 1.9525725110600616e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Line construction (grade 3, Flat)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "PGA translation (even, x \u21a6 x + a)",
+   "max_error": 4.1323393197146403e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "PGA plane reflection (odd, x \u21a6 x \u2212 2(n\u00b7x \u2212 \u03b4)n/|n|\u00b2)",
+   "max_error": 5.252198221624383e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "PGA point reflection (fixes center, x \u21a6 2p \u2212 x)",
+   "max_error": 1.995225817918454e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "PGA line reflection 3D (line points fixed)",
+   "max_error": 1.3322676295501878e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "PGA glide reflection (reflect + parallel translation)",
+   "max_error": 6.63204374249176e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "PGA motor aligning planes (A \u21a6 B, oriented)",
+   "max_error": 7.977497445003135e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "PGA screw motion 3D (even; axis points translated)",
+   "max_error": 1.7763568394002505e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "PGA rotation around axis 3D (even; axis points fixed)",
+   "max_error": 1.7763568394002505e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "PGA motor from dual quaternion (origin \u21a6 (1, 2, 3))",
+   "max_error": 1.5543122344752192e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Decoder kind consistency (predicates, IPNS vs OPNS)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Decode / encode symmetry (kind, radius, center, proportionality)",
+   "max_error": 2.4980018054066022e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Hypersphere decoder vs round decoder (agree, attitude included)",
+   "max_error": 1.4535373439539706e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Encode / decode round trip (all kinds, OPNS & IPNS, oriented attitude)",
+   "max_error": 7.278221333802911e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Representation-specific classification (OPNS vs IPNS predicates)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "OPNS / IPNS duality (Decode(X) = Decode(X*))",
+   "max_error": 1.9220642235688504e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Weight covariance (Decode(sX): same geometry, attitude \u00d7 s)",
+   "max_error": 4.651807952630863e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Blade weights and Normalize* (weight |E|, then 1; geometry kept)",
+   "max_error": 1.2333250159564706e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Blade conversions (direction / flat / tangent / round, OPNS & IPNS)",
+   "max_error": 1.243087360803653e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Construction from points (rounds, flats, IpnsFlat(\u03b4, normal))",
+   "max_error": 1.346696018178878e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Containment and point distances (rounds, flats, tangents)",
+   "max_error": 2.956080367751615e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Rigid-motion covariance (Decode(M X) = M(Decode X), oriented)",
+   "max_error": 7.075301669188905e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Similitude covariance (center sR(c)+t, radius\u00b2 s\u00b2\u03c1\u00b2, carrier R(E))",
+   "max_error": 4.0584602978795046e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "WittCGaBladeComponents (re-encode, normal/attitude duality, Normalize, IsSameAs)",
+   "max_error": 4.694183707616073e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Point-pair endpoints and supporting points",
+   "max_error": 1.1370588080551005e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Versor metric consistency (\u27e8Va,Vb\u27e9 = s\u00b2\u27e8a,b\u27e9, V\u207b\u00b9V = 1) for all constructors",
+   "max_error": 2.0163569588084253e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Additional versor maps (origin plane, matrix, centred scaling, loxodromic, PGA aliases)",
+   "max_error": 5.484766728616412e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 3,
+   "note": "Witt CGa 3+2",
+   "name": "Witt \u2194 canonical agreement (blades, decoded components, versor maps)",
+   "max_error": 6.3415847928478835e-12,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "OPNS point pair rendering (empty output counts 1 per format)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "e_o, e_\u221e null and e_o \u00b7 e_\u221e = -1",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "CGa point construction (grade 1, Euclidean part)",
+   "max_error": 1.1102230246251565e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "CGa point null condition p \u00b7 p = 0",
+   "max_error": 1.2656542480726785e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "IPNS hyperplane construction (Flat, zero radius)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "OPNS hyperplane (Flat, foot point, normal)",
+   "max_error": 3.423293349800933e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "IPNS / OPNS hyperplane round trip (kind, weight, center, attitude)",
+   "max_error": 3.847707146200355e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Blade classification (sphere, point, direction, weight invariance)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Direction classification (E \u2227 e_\u221e)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Flat classification (hyperplane)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Tangent classification (exact tangents vs rounds)",
+   "max_error": 4.275312556718194e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Sphere attitude spans Euclidean space",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Sphere weight extraction",
+   "max_error": 2.220446049250313e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Sphere center extraction",
+   "max_error": 8.881784197001252e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Sphere squared radius extraction (real, imaginary, point)",
+   "max_error": 1.454392162258955e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Translation versor (even, unit scale)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Rotation versor (even, unit scale, rotates u \u2192 v)",
+   "max_error": 5.96394864466581e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Dilation versor (even; distances scale from origin)",
+   "max_error": 9.947598300641403e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Versor composition (T(t\u2081)\u2218T(t\u2082) = T(t\u2081 + t\u2082))",
+   "max_error": 6.479999993586426e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Versor inverse (V\u00b7V\u207b\u00b9 = identity on points)",
+   "max_error": 8.172561422082134e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Bivector similitude (even, scale 1, rotation by \u03b8 in e\u2081e\u2082)",
+   "max_error": 3.89175590558657e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Musical isomorphism e_\u221e \u21a6 -e_o, e_o \u21a6 -e_\u221e",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Point translation (grade 1, recovered positions)",
+   "max_error": 1.6700614316230186e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Embedded Euclidean similitude (x \u21a6 sRx, origin fixed)",
+   "max_error": 9.691885678620212e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Translation from points (fromPoint \u21a6 toPoint)",
+   "max_error": 6.217248937900877e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Sphere dilation about origin (radius and center scale)",
+   "max_error": 4.087619132064901e-12,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Dilation about arbitrary center (center kept, radius scales)",
+   "max_error": 1.924571613187709e-12,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Hyperplane reflection (null kept, midpoint on plane)",
+   "max_error": 1.5647957586350974e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Point reflection (center is midpoint)",
+   "max_error": 1.163513729807164e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Spherical inversion (p\u2032 = c + r\u00b2(p \u2212 c)/|p \u2212 c|\u00b2)",
+   "max_error": 1.9162946126451434e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Origin reflection (x \u21a6 -x)",
+   "max_error": 3.415158632288207e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Circular rotation (circle fixed, R(\u03b8)\u00b2 = R(2\u03b8))",
+   "max_error": 4.993941501229796e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Scaled rigid body motion (x \u21a6 sR(x) + t)",
+   "max_error": 8.813892363802648e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Circle reflection (involution, circle fixed)",
+   "max_error": 4.149180082788856e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Loxodromic transformation (fixed points, multiplier e^f)",
+   "max_error": 1.4308793951366459e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Transversion (even, special conformal map)",
+   "max_error": 3.7660888992864824e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Projection onto plane (foot point)",
+   "max_error": 3.753900539856266e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Rejection from plane (along the plane's dual vector)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Point-to-plane signed distance (X\u00b7\u03c0)",
+   "max_error": 1.7763568394002505e-15,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Contraction consistency (a\u230bb, c\u230b(a\u2227b))",
+   "max_error": 1.877849479514329e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Circle construction (sphere \u2227 plane, Round)",
+   "max_error": 3.197442310920451e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Point pair construction (OPNS Round, endpoints)",
+   "max_error": 1.9875845544160657e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Line construction (grade 3, Flat)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "PGA translation (even, x \u21a6 x + a)",
+   "max_error": 3.049784680938398e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "PGA plane reflection (odd, x \u21a6 x \u2212 2(n\u00b7x \u2212 \u03b4)n/|n|\u00b2)",
+   "max_error": 3.3999189239006896e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "PGA point reflection (fixes center, x \u21a6 2p \u2212 x)",
+   "max_error": 2.921061776055921e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "PGA glide reflection (reflect + parallel translation)",
+   "max_error": 6.825371780163014e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "PGA motor aligning planes (A \u21a6 B, oriented)",
+   "max_error": 6.504216410694894e-16,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Decoder kind consistency (predicates, IPNS vs OPNS)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Decode / encode symmetry (kind, radius, center, proportionality)",
+   "max_error": 2.1538326677728037e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Hypersphere decoder vs round decoder (agree, attitude included)",
+   "max_error": 2.5169753796760974e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Encode / decode round trip (all kinds, OPNS & IPNS, oriented attitude)",
+   "max_error": 6.535379676223956e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Representation-specific classification (OPNS vs IPNS predicates)",
+   "max_error": 0.0,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "OPNS / IPNS duality (Decode(X) = Decode(X*))",
+   "max_error": 5.056866028496925e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Weight covariance (Decode(sX): same geometry, attitude \u00d7 s)",
+   "max_error": 1.3709936868352362e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Blade weights and Normalize* (weight |E|, then 1; geometry kept)",
+   "max_error": 1.1996044142884298e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Blade conversions (direction / flat / tangent / round, OPNS & IPNS)",
+   "max_error": 1.7919611650542677e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Construction from points (rounds, flats, IpnsFlat(\u03b4, normal))",
+   "max_error": 7.647776668936901e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Containment and point distances (rounds, flats, tangents)",
+   "max_error": 6.958429577177287e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Rigid-motion covariance (Decode(M X) = M(Decode X), oriented)",
+   "max_error": 2.8490025615183e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Similitude covariance (center sR(c)+t, radius\u00b2 s\u00b2\u03c1\u00b2, carrier R(E))",
+   "max_error": 3.5578285204632993e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "WittCGaBladeComponents (re-encode, normal/attitude duality, Normalize, IsSameAs)",
+   "max_error": 4.3806855478111356e-14,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Point-pair endpoints and supporting points",
+   "max_error": 1.0573274042055395e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Versor metric consistency (\u27e8Va,Vb\u27e9 = s\u00b2\u27e8a,b\u27e9, V\u207b\u00b9V = 1) for all constructors",
+   "max_error": 6.152288963337119e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Additional versor maps (origin plane, matrix, centred scaling, loxodromic, PGA aliases)",
+   "max_error": 9.12240674808227e-13,
+   "tolerance": 1e-07,
+   "passed": true
+  },
+  {
+   "dims": 4,
+   "note": "Witt CGa 4+2",
+   "name": "Witt \u2194 canonical agreement (blades, decoded components, versor maps)",
+   "max_error": 1.1158717564289249e-11,
+   "tolerance": 1e-07,
+   "passed": true
+  }
+ ],
+ "suite_failures": 0,
+ "helpers": {
+  "witt_v": [
+   0.3,
+   -1.2,
+   0.5,
+   2.0,
+   -0.7
+  ],
+  "witt_to_canonical_vector": [
+   0.5,
+   2.0,
+   -0.7,
+   1.05,
+   1.3499999999999999
+  ],
+  "witt_cols": [
+   [
+    0.3,
+    1.0
+   ],
+   [
+    -1.2,
+    0.5
+   ],
+   [
+    0.5,
+    -0.25
+   ],
+   [
+    2.0,
+    0.0
+   ],
+   [
+    -0.7,
+    3.0
+   ]
+  ],
+  "witt_to_canonical_columns": [
+   [
+    0.5,
+    -0.25
+   ],
+   [
+    2.0,
+    0.0
+   ],
+   [
+    -0.7,
+    3.0
+   ],
+   [
+    1.05,
+    -1.0
+   ],
+   [
+    1.3499999999999999,
+    0.0
+   ]
+  ],
+  "subscripts_text": [
+   "o",
+   "-\u221e",
+   "1",
+   "2",
+   "3"
+  ],
+  "subscripts_latex": [
+   "o",
+   "\\bar{\\infty}",
+   "1",
+   "2",
+   "3"
+  ],
+  "x": [
+   1.0,
+   -2.0,
+   0.5
+  ],
+  "u": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "v": [
+   0.0,
+   0.6,
+   0.8
+  ],
+  "angle": 0.7,
+  "rotate_in_plane": [
+   1.2802163370746413,
+   -1.50059363755394,
+   1.1658751499280804
+  ],
+  "relative_error_1": 0.026726124191242463,
+  "relative_error_2": 0.14142135623730953,
+  "conformal": [
+   2.0,
+   -3.0,
+   1.0,
+   4.0,
+   -2.0
+  ],
+  "to_euclidean": [
+   0.5,
+   2.0,
+   -1.0
+  ],
+  "q": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.6
+   ],
+   [
+    0.0,
+    0.8
+   ]
+  ],
+  "c": [
+   0.5,
+   -1.0,
+   2.0
+  ],
+  "p": [
+   2.0,
+   1.0,
+   -1.0
+  ],
+  "project_onto": [
+   2.0,
+   -0.12000000000000004,
+   -0.16000000000000006
+  ],
+  "foot_point": [
+   0.0,
+   1.12,
+   -0.84
+  ],
+  "distance_to_round": 3.425957995409523,
+  "scalar_error_1": 0.16666666666666666,
+  "scalar_error_2": 0.1,
+  "coordinates": [
+   4.0,
+   5.0,
+   6.0
+  ],
+  "unit_basis_vector_py1": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "b1": [
+   [
+    1.0,
+    0.2
+   ],
+   [
+    0.1,
+    1.0
+   ],
+   [
+    0.3,
+    0.4
+   ]
+  ],
+  "b2": [
+   [
+    1.0,
+    1.8
+   ],
+   [
+    0.1,
+    -0.8
+   ],
+   [
+    0.3,
+    0.19999999999999996
+   ]
+  ],
+  "b3": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.5,
+    -0.5
+   ]
+  ],
+  "subspace_error_same": 5.835275607609835e-16,
+  "subspace_error_other": 0.594365522432731,
+  "subspace_error_dims": 1.0,
+  "subspace_error_empty": 0.0,
+  "attitude_error_same_span": 0.3333333333333339,
+  "attitude_error_other_span": 1.9778119692076803,
+  "attitude_error_scalars": 3.5,
+  "attitude_error_dims": 1.0,
+  "w1": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    0.2,
+    1.0
+   ],
+   [
+    0.0,
+    0.3
+   ],
+   [
+    0.5,
+    -0.4
+   ],
+   [
+    1.0,
+    2.0
+   ]
+  ],
+  "w2": [
+   [
+    0.5,
+    1.0
+   ],
+   [
+    1.1,
+    0.2
+   ],
+   [
+    0.3,
+    0.0
+   ],
+   [
+    -0.15000000000000002,
+    0.5
+   ],
+   [
+    2.5,
+    1.0
+   ]
+  ],
+  "blade_error_same_span": 1.4166666666666672,
+  "blade_error_other_span": 3.303486984084009,
+  "center": [
+   0.5,
+   -1.0,
+   2.0
+  ],
+  "r_sq": 2.25,
+  "components_error_close": 0.3298678323066341,
+  "components_error_none": 3.8231934794168927,
+  "rotate_attitude_basis": [
+   [
+    0.5449771730190938,
+    -0.6452861525723521
+   ],
+   [
+    0.4235301855326817,
+    0.7629217345819025
+   ],
+   [
+    0.7236173455845076,
+    0.03944880480967655
+   ]
+  ],
+  "rotate_attitude_weight": 1.8179669964000997,
+  "t": [
+   0.3,
+   -1.0,
+   2.0
+  ],
+  "map_point_translation": [
+   1.3000000000000003,
+   -3.0000000000000004,
+   2.5000000000000013
+  ],
+  "map_point_rotation": [
+   1.280216337074641,
+   -1.50059363755394,
+   1.1658751499280804
+  ],
+  "map_point_inversion": [
+   0.8214285714285715,
+   -1.642857142857143,
+   1.0357142857142858
+  ],
+  "space_name": "Witt CGa 3+2",
+  "display_tolerance": 1e-07
+ }
+}

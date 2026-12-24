@@ -1,0 +1,7070 @@
+{
+ "bivectors": {
+  "min": 2,
+  "max": 3,
+  "trials": 6,
+  "seed": 42,
+  "bad": 0,
+  "evaluators": [
+   {
+    "space_name": "Euclidean",
+    "dims": 2,
+    "trials": 6,
+    "p": 2,
+    "q": 0,
+    "failures": 0,
+    "rows": [
+     {
+      "name": "Witt Bivector Factory & Validation (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ]
+   },
+   {
+    "space_name": "Euclidean",
+    "dims": 3,
+    "trials": 6,
+    "p": 3,
+    "q": 0,
+    "failures": 0,
+    "rows": [
+     {
+      "name": "Witt Bivector Factory & Validation (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Canonical]",
+      "max": 2.101254369002423e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Sylvester]",
+      "max": 2.7024239334896228e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ]
+   },
+   {
+    "space_name": "AntiEuclidean Witt(0,2)",
+    "dims": 2,
+    "trials": 6,
+    "p": 0,
+    "q": 2,
+    "failures": 0,
+    "rows": [
+     {
+      "name": "Witt Bivector Factory & Validation (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ]
+   },
+   {
+    "space_name": "AntiEuclidean Witt(0,3)",
+    "dims": 3,
+    "trials": 6,
+    "p": 0,
+    "q": 3,
+    "failures": 0,
+    "rows": [
+     {
+      "name": "Witt Bivector Factory & Validation (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Canonical]",
+      "max": 2.101254369002423e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Sylvester]",
+      "max": 2.7024239334896228e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ]
+   },
+   {
+    "space_name": "Minkowski",
+    "dims": 2,
+    "trials": 6,
+    "p": 1,
+    "q": 1,
+    "failures": 0,
+    "rows": [
+     {
+      "name": "Witt Bivector Factory & Validation (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 1.5669855390766017e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 8.158211153718425e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Canonical]",
+      "max": 6.661338147750939e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Sylvester]",
+      "max": 6.882608767309938e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Canonical]",
+      "max": 1.0178755780625226e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Sylvester]",
+      "max": 7.676020780344913e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Canonical]",
+      "max": 3.256539139076706e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Sylvester]",
+      "max": 6.661338147750938e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 2.9747197363147156e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 1.2267508543083975e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Canonical]",
+      "max": 1.9689883695904163e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Sylvester]",
+      "max": 2.6549411894600416e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Canonical]",
+      "max": 4.716118197768569e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Sylvester]",
+      "max": 2.7476618026966064e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Canonical]",
+      "max": 1.509070553986445e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Sylvester]",
+      "max": 5.658310248747825e-16,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ]
+   },
+   {
+    "space_name": "Minkowski",
+    "dims": 3,
+    "trials": 6,
+    "p": 2,
+    "q": 1,
+    "failures": 0,
+    "rows": [
+     {
+      "name": "Witt Bivector Factory & Validation (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 1.8457457784393227e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 5.828670879282072e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Canonical]",
+      "max": 1.0269562977782698e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Sylvester]",
+      "max": 6.262351748276274e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Canonical]",
+      "max": 1.8430976298324625e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Sylvester]",
+      "max": 1.1990030118422618e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Canonical]",
+      "max": 2.8221619418871424e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Sylvester]",
+      "max": 5.667141138406503e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 4.195449383545324e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 2.2282234273123473e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Canonical]",
+      "max": 5.904482677523868e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Sylvester]",
+      "max": 1.029422863245041e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Canonical]",
+      "max": 2.535722807367837e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Sylvester]",
+      "max": 1.9535025024863164e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Canonical]",
+      "max": 3.45571918602778e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Sylvester]",
+      "max": 3.8641727646847595e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ]
+   },
+   {
+    "space_name": "Lorentzian Witt(1,2)",
+    "dims": 3,
+    "trials": 6,
+    "p": 1,
+    "q": 2,
+    "failures": 0,
+    "rows": [
+     {
+      "name": "Witt Bivector Factory & Validation (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 4.276605180060934e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 4.276605180060934e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Canonical]",
+      "max": 9.620433859577986e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Sylvester]",
+      "max": 6.148653961330744e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Canonical]",
+      "max": 1.9688018573224898e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Sylvester]",
+      "max": 1.2247862708497521e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Canonical]",
+      "max": 2.9046545849447446e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Sylvester]",
+      "max": 6.900153665075167e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 3.3876874777074922e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 2.66559495841773e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Canonical]",
+      "max": 2.0592162689418885e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Sylvester]",
+      "max": 2.522589189511744e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Canonical]",
+      "max": 3.0389665042155773e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Sylvester]",
+      "max": 2.507260598561997e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Canonical]",
+      "max": 3.45571918602778e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Sylvester]",
+      "max": 3.8641727646847595e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ]
+   },
+   {
+    "space_name": "Split Witt(1,1)",
+    "dims": 2,
+    "trials": 6,
+    "p": 1,
+    "q": 1,
+    "failures": 0,
+    "rows": [
+     {
+      "name": "Witt Bivector Factory & Validation (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 1.5669855390766017e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 8.158211153718425e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Canonical]",
+      "max": 6.661338147750939e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Invariants & Distances vs Witt (relative deviations) [Sylvester]",
+      "max": 6.882608767309938e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Canonical]",
+      "max": 1.0178755780625226e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations) [Sylvester]",
+      "max": 7.676020780344913e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Canonical]",
+      "max": 3.256539139076706e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Arithmetic & Operators vs Witt (coefficient deviations) [Sylvester]",
+      "max": 6.661338147750938e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 2.9747197363147156e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Contractions, Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 1.2267508543083975e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Canonical]",
+      "max": 1.9689883695904163e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Exponential Actions & Rotors vs Witt [Sylvester]",
+      "max": 2.6549411894600416e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Canonical]",
+      "max": 4.716118197768569e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Interpolation (Slerp) vs Witt (coefficient deviations) [Sylvester]",
+      "max": 2.7476618026966064e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Canonical]",
+      "max": 1.509070553986445e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Blade Decompositions vs Witt (blade reconstructions) [Sylvester]",
+      "max": 5.658310248747825e-16,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ]
+   }
+  ],
+  "lines": [
+   "--- Accuracy Benchmark: Witt Bivector Cross-Representation [Euclidean] (dim=2, signature (2, 0, 0)) over 6 trials ---",
+   "    WittBivector (reference) vs CanonicalBivector / SylvesterBivector",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Witt Bivector Factory & Validation (bit mismatches)]",
+   "  Witt ref  | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Bivector Metric Data & Flags vs Witt (deviations + mismatches)]",
+   "  Canonical | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Bivector Invariants & Distances vs Witt (relative deviations)]",
+   "  Canonical | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Bivector Generator, 2-Form & Lie Algebra vs Witt (coefficient deviations)]",
+   "  Canonical | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Bivector Arithmetic & Operators vs Witt (coefficient deviations)]",
+   "  Canonical | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Bivector Contractions, Projections, Reflections & Maps vs Witt]",
+   "  Canonical | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Bivector Exponential Actions & Rotors vs Witt]",
+   "  Canonical | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Bivector Interpolation (Slerp) vs Witt (coefficient deviations)]",
+   "  Canonical | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Bivector Blade Decompositions vs Witt (blade reconstructions)]",
+   "  Canonical | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   ""
+  ]
+ },
+ "similitudes": {
+  "min": 2,
+  "max": 2,
+  "trials": 3,
+  "seed": 42,
+  "bad": 0,
+  "evaluators": [
+   {
+    "space_name": "Euclidean",
+    "dims": 2,
+    "trials": 3,
+    "p": 2,
+    "q": 0,
+    "failures": 0,
+    "rows": [
+     {
+      "name": "Witt Similitude Construction & Validation (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Maps, Isometry & Similarity Matrices vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Maps, Isometry & Similarity Matrices vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Group Operations vs Witt (normals + scale) [Canonical]",
+      "max": 6.541216074131536e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Group Operations vs Witt (normals + scale) [Sylvester]",
+      "max": 6.541216074131536e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace & Bivector Images, Hyperplanes, Invariance vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace & Bivector Images, Hyperplanes, Invariance vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigen-Analysis of the Isometry Part vs Witt [Canonical]",
+      "max": 1.780251129929246e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigen-Analysis of the Isometry Part vs Witt [Sylvester]",
+      "max": 1.780251129929246e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Logarithm of the Isometry Part vs Witt [Canonical]",
+      "max": 6.661338147750939e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Logarithm of the Isometry Part vs Witt [Sylvester]",
+      "max": 6.661338147750939e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ]
+   },
+   {
+    "space_name": "AntiEuclidean Witt(0,2)",
+    "dims": 2,
+    "trials": 3,
+    "p": 0,
+    "q": 2,
+    "failures": 0,
+    "rows": [
+     {
+      "name": "Witt Similitude Construction & Validation (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Maps, Isometry & Similarity Matrices vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Maps, Isometry & Similarity Matrices vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Group Operations vs Witt (normals + scale) [Canonical]",
+      "max": 6.541216074131536e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Group Operations vs Witt (normals + scale) [Sylvester]",
+      "max": 6.541216074131536e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace & Bivector Images, Hyperplanes, Invariance vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace & Bivector Images, Hyperplanes, Invariance vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigen-Analysis of the Isometry Part vs Witt [Canonical]",
+      "max": 1.780251129929246e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigen-Analysis of the Isometry Part vs Witt [Sylvester]",
+      "max": 1.780251129929246e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Logarithm of the Isometry Part vs Witt [Canonical]",
+      "max": 6.661338147750939e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Logarithm of the Isometry Part vs Witt [Sylvester]",
+      "max": 6.661338147750939e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ]
+   },
+   {
+    "space_name": "Minkowski",
+    "dims": 2,
+    "trials": 3,
+    "p": 1,
+    "q": 1,
+    "failures": 0,
+    "rows": [
+     {
+      "name": "Witt Similitude Construction & Validation (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 9.308694553378364e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Maps, Isometry & Similarity Matrices vs Witt (relative deviations) [Canonical]",
+      "max": 9.157724400632107e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Maps, Isometry & Similarity Matrices vs Witt (relative deviations) [Sylvester]",
+      "max": 4.2800132564971404e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Group Operations vs Witt (normals + scale) [Canonical]",
+      "max": 3.191360246061526e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Group Operations vs Witt (normals + scale) [Sylvester]",
+      "max": 2.4384407734499827e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace & Bivector Images, Hyperplanes, Invariance vs Witt [Canonical]",
+      "max": 1.0015786904743324e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace & Bivector Images, Hyperplanes, Invariance vs Witt [Sylvester]",
+      "max": 9.867777707099017e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigen-Analysis of the Isometry Part vs Witt [Canonical]",
+      "max": 4.244192446421521e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigen-Analysis of the Isometry Part vs Witt [Sylvester]",
+      "max": 4.382386296300239e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Logarithm of the Isometry Part vs Witt [Canonical]",
+      "max": 7.718011123347006e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Logarithm of the Isometry Part vs Witt [Sylvester]",
+      "max": 7.165740490439996e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ]
+   },
+   {
+    "space_name": "Split Witt(1,1)",
+    "dims": 2,
+    "trials": 3,
+    "p": 1,
+    "q": 1,
+    "failures": 0,
+    "rows": [
+     {
+      "name": "Witt Similitude Construction & Validation (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 9.308694553378364e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Maps, Isometry & Similarity Matrices vs Witt (relative deviations) [Canonical]",
+      "max": 9.157724400632107e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Maps, Isometry & Similarity Matrices vs Witt (relative deviations) [Sylvester]",
+      "max": 4.2800132564971404e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Group Operations vs Witt (normals + scale) [Canonical]",
+      "max": 3.191360246061526e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Group Operations vs Witt (normals + scale) [Sylvester]",
+      "max": 2.4384407734499827e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace & Bivector Images, Hyperplanes, Invariance vs Witt [Canonical]",
+      "max": 1.0015786904743324e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace & Bivector Images, Hyperplanes, Invariance vs Witt [Sylvester]",
+      "max": 9.867777707099017e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigen-Analysis of the Isometry Part vs Witt [Canonical]",
+      "max": 4.244192446421521e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigen-Analysis of the Isometry Part vs Witt [Sylvester]",
+      "max": 4.382386296300239e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Logarithm of the Isometry Part vs Witt [Canonical]",
+      "max": 7.718011123347006e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Logarithm of the Isometry Part vs Witt [Sylvester]",
+      "max": 7.165740490439996e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ]
+   }
+  ],
+  "lines": [
+   "--- Accuracy Benchmark: Witt Similitude Cross-Representation [Euclidean] (dim=2, signature (2, 0, 0)) over 3 trials ---",
+   "    WittSimilitude (reference) vs CanonicalSimilitude / SylvesterSimilitude",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Witt Similitude Construction & Validation (bit mismatches)]",
+   "  Witt ref  | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Similitude Data & Flags vs Witt (deviations + mismatches)]",
+   "  Canonical | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Similitude Maps, Isometry & Similarity Matrices vs Witt (relative deviations)]",
+   "  Canonical | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Similitude Group Operations vs Witt (normals + scale)]",
+   "  Canonical | min  0.00000E+00 | median  4.70865E-16 | max  6.54122E-16 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  4.70865E-16 | max  6.54122E-16 | outlier-ratio 0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Subspace & Bivector Images, Hyperplanes, Invariance vs Witt]",
+   "  Canonical | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Eigen-Analysis of the Isometry Part vs Witt]",
+   "  Canonical | min  0.00000E+00 | median  9.10565E-16 | max  1.78025E-15 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  9.10565E-16 | max  1.78025E-15 | outlier-ratio 0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Logarithm of the Isometry Part vs Witt]",
+   "  Canonical | min  0.00000E+00 | median  3.53816E-16 | max  6.66134E-16 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  3.53816E-16 | max  6.66134E-16 | outlier-ratio 0.00000E+00",
+   "",
+   "",
+   "[Euclidean] Dimension: 2, [Index-Defined Results vs Witt (bit mismatches, same numbers)]",
+   "  Canonical | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   "  Sylvester | min  0.00000E+00 | median  0.00000E+00 | max  0.00000E+00 | outlier-ratio 0.00000E+00",
+   ""
+  ],
+  "singles": [
+   {
+    "space_name": "Minkowski",
+    "dims": 3,
+    "trials": 5,
+    "p": 2,
+    "q": 1,
+    "failures": 0,
+    "rows": [
+     {
+      "name": "Witt Similitude Construction & Validation (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 9.375669656530046e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Maps, Isometry & Similarity Matrices vs Witt (relative deviations) [Canonical]",
+      "max": 1.836480698066885e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Maps, Isometry & Similarity Matrices vs Witt (relative deviations) [Sylvester]",
+      "max": 1.6374667852870294e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Group Operations vs Witt (normals + scale) [Canonical]",
+      "max": 6.121919728058894e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Group Operations vs Witt (normals + scale) [Sylvester]",
+      "max": 4.167073915740307e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace & Bivector Images, Hyperplanes, Invariance vs Witt [Canonical]",
+      "max": 3.1199573445445376e-13,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace & Bivector Images, Hyperplanes, Invariance vs Witt [Sylvester]",
+      "max": 1.4414737955745662e-13,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigen-Analysis of the Isometry Part vs Witt [Canonical]",
+      "max": 4.4539971466759794e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigen-Analysis of the Isometry Part vs Witt [Sylvester]",
+      "max": 1.9913858242990158e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Logarithm of the Isometry Part vs Witt [Canonical]",
+      "max": 1.7141398579354555e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Logarithm of the Isometry Part vs Witt [Sylvester]",
+      "max": 1.3137032185898924e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "factory": "minkowski",
+    "n": 3
+   },
+   {
+    "space_name": "Lorentzian Witt(1,2)",
+    "dims": 3,
+    "trials": 5,
+    "p": 1,
+    "q": 2,
+    "failures": 0,
+    "rows": [
+     {
+      "name": "Witt Similitude Construction & Validation (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 1.0872316148411187e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Maps, Isometry & Similarity Matrices vs Witt (relative deviations) [Canonical]",
+      "max": 2.456466611662376e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Maps, Isometry & Similarity Matrices vs Witt (relative deviations) [Sylvester]",
+      "max": 2.894447876981484e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Group Operations vs Witt (normals + scale) [Canonical]",
+      "max": 3.9834979392392186e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Group Operations vs Witt (normals + scale) [Sylvester]",
+      "max": 2.825013573208309e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace & Bivector Images, Hyperplanes, Invariance vs Witt [Canonical]",
+      "max": 1.6289136453680694e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace & Bivector Images, Hyperplanes, Invariance vs Witt [Sylvester]",
+      "max": 1.0206253257555267e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigen-Analysis of the Isometry Part vs Witt [Canonical]",
+      "max": 3.3426460424941064e-13,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigen-Analysis of the Isometry Part vs Witt [Sylvester]",
+      "max": 5.27651737311914e-13,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Logarithm of the Isometry Part vs Witt [Canonical]",
+      "max": 6.987598140963136e-13,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Logarithm of the Isometry Part vs Witt [Sylvester]",
+      "max": 7.049213048911189e-13,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "factory": "witt",
+    "n": 3
+   }
+  ]
+ },
+ "witt_metric": {
+  "trials": 10,
+  "max_dim": 4,
+  "bad": 0,
+  "metric": {
+   "space": "Witt MetricSpace",
+   "failures": 0,
+   "unexpected": 0,
+   "exceptions": 0,
+   "rows": [
+    {
+     "name": "WittSpace (2, 1) | Space: metric weighted vector",
+     "max": 2.482534153247273e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Space: metric weighted columns",
+     "max": 3.040470972244059e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Space: metric Gram matrix",
+     "max": 3.3306690738754696e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Space: norm squared",
+     "max": 2.220446049250313e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Space: inner product",
+     "max": 2.220446049250313e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Space: distance squared",
+     "max": 4.440892098500626e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: round trip",
+     "max": 1.1364755910069911e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: metric Gram matrix",
+     "max": 2.7755575615628914e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: projection matrix",
+     "max": 1.2607754455176936e-14,
+     "tol": 1e-09,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reflection matrix",
+     "max": 2.603135642998361e-14,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reciprocal subspace",
+     "max": 1.6473255640462455e-14,
+     "tol": 1e-09,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: project vector",
+     "max": 1.5622222714862009e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reflect vector",
+     "max": 2.6740952283932164e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: inverse projection of vector",
+     "max": 6.068488395853908e-13,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reflect column vectors",
+     "max": 3.669408866179952e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: project subspace",
+     "max": 2.260804617049301e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reject subspace",
+     "max": 1.6625566625485463e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reflect subspace",
+     "max": 9.964986097963502e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: left contraction",
+     "max": 1.1188630228279524e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: right contraction",
+     "max": 8.121767085755589e-17,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: outer product",
+     "max": 8.441528768080324e-17,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: cross Gram matrix",
+     "max": 1.594436429147036e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: project on hyperplane",
+     "max": 1.7785780651003302e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reflect in hyperplane",
+     "max": 3.3029134982598407e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reflect in subspace",
+     "max": 8.43769498715119e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude: similarity matrix",
+     "max": 1.1201704679945691e-14,
+     "tol": 1e-09,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude: isometry matrix",
+     "max": 7.077835048194135e-15,
+     "tol": 1e-09,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude: inverse",
+     "max": 6.48441497416751e-15,
+     "tol": 1e-09,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude: reflect in hyperplane",
+     "max": 1.512595792472242e-11,
+     "tol": 1e-06,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude: reflect in subspace",
+     "max": 2.108146698425208e-12,
+     "tol": 1e-07,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude: compose",
+     "max": 1.2063072573754155e-13,
+     "tol": 1e-07,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude map: vector",
+     "max": 1.047382306668854e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude map: column vectors",
+     "max": 9.237380115429832e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude map: subspace",
+     "max": 2.7128146828510983e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude map: bivector",
+     "max": 5.17892563931115e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude map: similitude",
+     "max": 9.968891792650302e-13,
+     "tol": 1e-07,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude map: reflect in hyperplane",
+     "max": 2.7635506432704393e-11,
+     "tol": 1e-06,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude map: reflect in subspace",
+     "max": 4.095573704782451e-09,
+     "tol": 1e-06,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: norm squared",
+     "max": 1.3010426069826053e-18,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: isometry generator",
+     "max": 2.1942709178604383e-17,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: 2-form matrix",
+     "max": 2.1942709178604383e-17,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: exp as matrix",
+     "max": 7.852334234226266e-17,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: exp",
+     "max": 1.5599570638439052e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: inner product",
+     "max": 4.336808689942018e-19,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: commutator",
+     "max": 6.899820375075183e-19,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: apply matrix",
+     "max": 7.949501638480627e-18,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: left contraction with vector",
+     "max": 7.949501638480627e-18,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: right contraction with vector",
+     "max": 7.949501638480627e-18,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector map: matrix",
+     "max": 4.0756773388407365e-17,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector map: similitude",
+     "max": 6.306286560809696e-14,
+     "tol": 1e-08,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector map: reflect in hyperplane",
+     "max": 1.8464825627860742e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector map: reflect in subspace",
+     "max": 4.0818747446951475e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Space: metric weighted vector",
+     "max": 2.237726045655905e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Space: metric weighted columns",
+     "max": 2.4825682454316685e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Space: metric Gram matrix",
+     "max": 2.5438405243138006e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Space: norm squared",
+     "max": 2.220446049250313e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Space: inner product",
+     "max": 2.220446049250313e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Space: distance squared",
+     "max": 5.551115123125783e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: round trip",
+     "max": 3.3306690738754696e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: metric Gram matrix",
+     "max": 3.8459253727671276e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: projection matrix",
+     "max": 1.585292175196185e-14,
+     "tol": 1e-09,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reflection matrix",
+     "max": 3.173603089600209e-14,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reciprocal subspace",
+     "max": 4.1163979696024694e-14,
+     "tol": 1e-09,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: project vector",
+     "max": 1.1620938331323894e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reflect vector",
+     "max": 3.1577990563142793e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: inverse projection of vector",
+     "max": 1.2478531448838092e-14,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reflect column vectors",
+     "max": 2.6793203423681254e-14,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: project subspace",
+     "max": 5.842284950205937e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reject subspace",
+     "max": 2.894078224963486e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reflect subspace",
+     "max": 3.90101628406883e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: left contraction",
+     "max": 1.6653345369377348e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: right contraction",
+     "max": 1.9755294167307272e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: outer product",
+     "max": 1.3877787807814457e-17,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: cross Gram matrix",
+     "max": 3.905555678715502e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: project on hyperplane",
+     "max": 6.998894192777477e-14,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reflect in hyperplane",
+     "max": 2.1568887634466695e-13,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reflect in subspace",
+     "max": 9.43689570931383e-15,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude: similarity matrix",
+     "max": 1.6095604945354903e-13,
+     "tol": 1e-09,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude: isometry matrix",
+     "max": 4.441720728944907e-13,
+     "tol": 1e-09,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude: inverse",
+     "max": 4.3380472530527693e-13,
+     "tol": 1e-09,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude: reflect in hyperplane",
+     "max": 2.3810087460666583e-12,
+     "tol": 1e-06,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude: reflect in subspace",
+     "max": 1.0681806625869098e-11,
+     "tol": 1e-07,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude: compose",
+     "max": 2.8709110425445504e-14,
+     "tol": 1e-07,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude map: vector",
+     "max": 7.657256416794955e-13,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude map: column vectors",
+     "max": 4.017567906219901e-12,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude map: subspace",
+     "max": 1.09424734779443e-12,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude map: bivector",
+     "max": 4.758988523156707e-12,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude map: similitude",
+     "max": 3.1937750959925055e-10,
+     "tol": 1e-07,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude map: reflect in hyperplane",
+     "max": 1.5314962568546878e-07,
+     "tol": 1e-06,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude map: reflect in subspace",
+     "max": 4.4020213106337197e-10,
+     "tol": 1e-06,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: norm squared",
+     "max": 8.673617379884035e-19,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: isometry generator",
+     "max": 2.4532694666933986e-17,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: 2-form matrix",
+     "max": 2.4532694666933986e-17,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: exp as matrix",
+     "max": 7.849623728795052e-17,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: exp",
+     "max": 9.252019275765644e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: inner product",
+     "max": 4.336808689942018e-19,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: commutator",
+     "max": 1.8399521000200487e-18,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: apply matrix",
+     "max": 1.771202790048198e-17,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: left contraction with vector",
+     "max": 1.771202790048198e-17,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: right contraction with vector",
+     "max": 1.771202790048198e-17,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector map: matrix",
+     "max": 6.191772198285271e-17,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector map: similitude",
+     "max": 2.3571821926947384e-15,
+     "tol": 1e-08,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector map: reflect in hyperplane",
+     "max": 1.1485913163110961e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector map: reflect in subspace",
+     "max": 6.788955072882501e-16,
+     "tol": 1e-10,
+     "passed": true,
+     "raw": true
+    }
+   ],
+   "lines": [
+    "Starting Witt MetricSpace validations...",
+    "Validating WittSpace (2, 1) space (dim=3)",
+    "  WittSpace (2, 1) validation passed.",
+    "",
+    "Validating WittSpace (3, 1) space (dim=4)",
+    "  WittSpace (3, 1) validation passed.",
+    ""
+   ]
+  },
+  "quadratic": {
+   "space": "Witt Quadratic",
+   "failures": 0,
+   "unexpected": 0,
+   "exceptions": 0,
+   "rows": [
+    {
+     "name": "WittSpace (1, 1) | Space: metric matrix",
+     "max": 3.1401849173675503e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Space: metric matrix inverse",
+     "max": 3.1401849173675503e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Space: metric weighted vector",
+     "max": 2.482534153247273e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Space: metric weighted columns",
+     "max": 2.7230185981536845e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Space: metric Gram matrix",
+     "max": 2.7336071744532853e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Space: norm squared",
+     "max": 2.220446049250313e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Space: inner product",
+     "max": 2.220446049250313e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Space: distance squared",
+     "max": 2.220446049250313e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: weighted basis",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: metric Gram matrix",
+     "max": 4.440892098500626e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: projection matrix",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: reflection matrix",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: reciprocal subspace",
+     "max": 7.105427357601002e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: complement",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: project vector",
+     "max": 4.47545209131181e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: reflect vector",
+     "max": 8.95090418262362e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: inverse projection of vector",
+     "max": 3.972054645195637e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: factor out projection of vector",
+     "max": 1.0658141036401503e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: reflect column vectors",
+     "max": 4.965068306494546e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: project subspace",
+     "max": 2.7755575615628914e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: reject subspace",
+     "max": 1.8683543625880677e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: reflect subspace",
+     "max": 2.220446049250313e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: left contraction",
+     "max": 1.6653345369377348e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: right contraction",
+     "max": 2.220446049250313e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: outer product",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: cross Gram matrix",
+     "max": 4.002966042486721e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: project on hyperplane",
+     "max": 3.1031676915590914e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: reflect in hyperplane",
+     "max": 4.965068306494546e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Subspace: reflect in subspace",
+     "max": 2.3714374201337736e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Similitude: similarity matrix",
+     "max": 2.1209075432776855e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Similitude: isometry matrix",
+     "max": 7.56283213604469e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Similitude: inverse",
+     "max": 7.56283213604469e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Similitude: compose",
+     "max": 2.239155144834972e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Similitude map: vector",
+     "max": 9.036560719766055e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Similitude map: column vectors",
+     "max": 7.129389326187615e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Similitude map: subspace",
+     "max": 1.3322676295501878e-15,
+     "tol": 0.0001,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Similitude map: bivector",
+     "max": 1.88411095042053e-15,
+     "tol": 0.0001,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Bivector: norm squared",
+     "max": 6.505213034913027e-19,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Bivector: isometry generator",
+     "max": 9.813077866773595e-18,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Bivector: 2-form matrix",
+     "max": 1.962615573354719e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Bivector: inner product",
+     "max": 6.505213034913027e-19,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Bivector: commutator",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Bivector: apply matrix",
+     "max": 9.813077866773595e-18,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Bivector: left contraction with vector",
+     "max": 9.813077866773595e-18,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Bivector: right contraction with vector",
+     "max": 9.813077866773595e-18,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Bivector map: matrix",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Bivector map: similitude",
+     "max": 1.5700924586837752e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Bivector map: reflect in hyperplane",
+     "max": 1.962615573354719e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (1, 1) | Bivector map: reflect in subspace",
+     "max": 1.962615573354719e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Space: metric matrix",
+     "max": 4.440892098500626e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Space: metric matrix inverse",
+     "max": 4.440892098500626e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Space: metric weighted vector",
+     "max": 3.3766115072321297e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Space: metric weighted columns",
+     "max": 4.4414362838271e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Space: metric Gram matrix",
+     "max": 4.996003610813204e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Space: norm squared",
+     "max": 4.440892098500626e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Space: inner product",
+     "max": 4.440892098500626e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Space: distance squared",
+     "max": 8.881784197001252e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: weighted basis",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: metric Gram matrix",
+     "max": 5.28085841456928e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: projection matrix",
+     "max": 2.662365971710648e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: reflection matrix",
+     "max": 5.338314359524835e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: reciprocal subspace",
+     "max": 5.762217932424318e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: complement",
+     "max": 4.627779271052808e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: project vector",
+     "max": 1.3254558820534302e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: reflect vector",
+     "max": 2.8996275218063643e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: inverse projection of vector",
+     "max": 3.770611451954423e-12,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: factor out projection of vector",
+     "max": 2.1316282072803006e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: reflect column vectors",
+     "max": 5.17892563931115e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: project subspace",
+     "max": 2.3949539787591045e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: reject subspace",
+     "max": 1.3253332767994326e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: reflect subspace",
+     "max": 2.059905059335007e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: left contraction",
+     "max": 3.002224531865041e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: right contraction",
+     "max": 1.437310262924857e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: outer product",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: cross Gram matrix",
+     "max": 5.4672143489065705e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: project on hyperplane",
+     "max": 2.2127331405804455e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: reflect in hyperplane",
+     "max": 6.355287432313019e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Subspace: reflect in subspace",
+     "max": 7.105427357601002e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Similitude: similarity matrix",
+     "max": 2.941583736919749e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Similitude: isometry matrix",
+     "max": 1.2863243828263016e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Similitude: inverse",
+     "max": 8.077372427318004e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Similitude: compose",
+     "max": 2.2561305349953887e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Similitude map: vector",
+     "max": 1.1234667099445444e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Similitude map: column vectors",
+     "max": 5.691630764807098e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Similitude map: subspace",
+     "max": 1.4050073057550484e-13,
+     "tol": 0.0001,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Similitude map: bivector",
+     "max": 3.434575728137745e-13,
+     "tol": 0.0001,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Bivector: norm squared",
+     "max": 2.6020852139652106e-18,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Bivector: isometry generator",
+     "max": 2.549512416582222e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Bivector: 2-form matrix",
+     "max": 5.099024833164444e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Bivector: inner product",
+     "max": 8.673617379884035e-19,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Bivector: commutator",
+     "max": 1.9635736478923075e-18,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Bivector: apply matrix",
+     "max": 2.964296775167217e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Bivector: left contraction with vector",
+     "max": 2.964296775167217e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Bivector: right contraction with vector",
+     "max": 2.964296775167217e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Bivector map: matrix",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Bivector map: similitude",
+     "max": 8.513648793055737e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Bivector map: reflect in hyperplane",
+     "max": 1.6775771610378607e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 2) | Bivector map: reflect in subspace",
+     "max": 1.1145513959121702e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Space: metric matrix",
+     "max": 3.1401849173675503e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Space: metric matrix inverse",
+     "max": 3.1401849173675503e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Space: metric weighted vector",
+     "max": 2.482534153247273e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Space: metric weighted columns",
+     "max": 4.710277376051325e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Space: metric Gram matrix",
+     "max": 6.255789036560346e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Space: norm squared",
+     "max": 4.440892098500626e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Space: inner product",
+     "max": 2.220446049250313e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Space: distance squared",
+     "max": 4.440892098500626e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: weighted basis",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: metric Gram matrix",
+     "max": 4.079219866531555e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: projection matrix",
+     "max": 9.800194651671883e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reflection matrix",
+     "max": 1.9600389303343766e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reciprocal subspace",
+     "max": 7.331676146681978e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: complement",
+     "max": 3.3306690738754696e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: project vector",
+     "max": 2.486410087150353e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reflect vector",
+     "max": 4.965068306494546e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: inverse projection of vector",
+     "max": 6.374720788175205e-13,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: factor out projection of vector",
+     "max": 1.6653345369377348e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reflect column vectors",
+     "max": 9.231597913640693e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: project subspace",
+     "max": 5.732467154385379e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reject subspace",
+     "max": 9.437916079723832e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reflect subspace",
+     "max": 4.440892098500626e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: left contraction",
+     "max": 8.326672684688674e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: right contraction",
+     "max": 7.88106850030428e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: outer product",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: cross Gram matrix",
+     "max": 3.597533769998862e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: project on hyperplane",
+     "max": 5.763878168445254e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reflect in hyperplane",
+     "max": 1.7763568394002505e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Subspace: reflect in subspace",
+     "max": 4.100316822212988e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude: similarity matrix",
+     "max": 6.7504846661671275e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude: isometry matrix",
+     "max": 4.012577019208141e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude: inverse",
+     "max": 4.012577019208141e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude: compose",
+     "max": 1.2297233930445706e-13,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude map: vector",
+     "max": 3.076740298213702e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude map: column vectors",
+     "max": 2.183211916446033e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude map: subspace",
+     "max": 2.6645352591003757e-15,
+     "tol": 0.0001,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Similitude map: bivector",
+     "max": 9.586568492335924e-15,
+     "tol": 0.0001,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: norm squared",
+     "max": 1.3010426069826053e-18,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: isometry generator",
+     "max": 2.023017827855918e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: 2-form matrix",
+     "max": 3.98609107286759e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: inner product",
+     "max": 8.673617379884035e-19,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: commutator",
+     "max": 8.673617379884035e-19,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: apply matrix",
+     "max": 9.813077866773595e-18,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: left contraction with vector",
+     "max": 9.813077866773595e-18,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector: right contraction with vector",
+     "max": 9.813077866773595e-18,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector map: matrix",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector map: similitude",
+     "max": 5.026748538604307e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector map: reflect in hyperplane",
+     "max": 4.8074067159589095e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (2, 1) | Bivector map: reflect in subspace",
+     "max": 5.25549643848642e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Space: metric matrix",
+     "max": 3.1401849173675503e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Space: metric matrix inverse",
+     "max": 3.1401849173675503e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Space: metric weighted vector",
+     "max": 3.1401849173675503e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Space: metric weighted columns",
+     "max": 2.776428174889371e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Space: metric Gram matrix",
+     "max": 4.440892098500626e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Space: norm squared",
+     "max": 4.440892098500626e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Space: inner product",
+     "max": 4.440892098500626e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Space: distance squared",
+     "max": 4.440892098500626e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: weighted basis",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: metric Gram matrix",
+     "max": 4.594365265244385e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: projection matrix",
+     "max": 1.2029844912536331e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reflection matrix",
+     "max": 2.4059689825072662e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reciprocal subspace",
+     "max": 6.494795204964553e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: complement",
+     "max": 4.621662773231047e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: project vector",
+     "max": 2.0014830212433605e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reflect vector",
+     "max": 4.534279142523387e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: inverse projection of vector",
+     "max": 3.8375353087359915e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: factor out projection of vector",
+     "max": 7.043575467574348e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reflect column vectors",
+     "max": 1.6420795296387354e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: project subspace",
+     "max": 9.157499910099985e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reject subspace",
+     "max": 3.673888773229615e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reflect subspace",
+     "max": 4.440892098500626e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: left contraction",
+     "max": 1.4752290795525882e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: right contraction",
+     "max": 1.7691628207101429e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: outer product",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: cross Gram matrix",
+     "max": 3.477763656540197e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: project on hyperplane",
+     "max": 1.112712701246619e-13,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reflect in hyperplane",
+     "max": 1.7723181705458795e-13,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Subspace: reflect in subspace",
+     "max": 8.1601392309949e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude: similarity matrix",
+     "max": 1.352255057404864e-13,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude: isometry matrix",
+     "max": 3.731523606718222e-13,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude: inverse",
+     "max": 2.057387821980139e-13,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude: compose",
+     "max": 2.664361781105524e-14,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude map: vector",
+     "max": 2.521698832402833e-13,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude map: column vectors",
+     "max": 2.661912078335389e-12,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude map: subspace",
+     "max": 7.263323061626846e-13,
+     "tol": 0.0001,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Similitude map: bivector",
+     "max": 1.5161864147189416e-11,
+     "tol": 0.0001,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: norm squared",
+     "max": 1.3010426069826053e-18,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: isometry generator",
+     "max": 2.196412715264294e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: 2-form matrix",
+     "max": 4.165594484476169e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: inner product",
+     "max": 8.673617379884035e-19,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: commutator",
+     "max": 1.4052866289058055e-18,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: apply matrix",
+     "max": 2.0816681711721685e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: left contraction with vector",
+     "max": 2.0816681711721685e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector: right contraction with vector",
+     "max": 2.0816681711721685e-17,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector map: matrix",
+     "max": 0.0,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector map: similitude",
+     "max": 2.2375754244106002e-15,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector map: reflect in hyperplane",
+     "max": 5.721958498152797e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    },
+    {
+     "name": "WittSpace (3, 1) | Bivector map: reflect in subspace",
+     "max": 3.775166431889533e-16,
+     "tol": 1e-05,
+     "passed": true,
+     "raw": true
+    }
+   ],
+   "lines": [
+    "Starting Witt Quadratic validations...",
+    "Validating WittSpace (1, 1) space (dim=2)",
+    "  WittSpace (1, 1) validation passed.",
+    "",
+    "Validating WittSpace (2, 2) space (dim=4)",
+    "  WittSpace (2, 2) validation passed.",
+    "",
+    "Validating WittSpace (2, 1) space (dim=3)",
+    "  WittSpace (2, 1) validation passed.",
+    "",
+    "Validating WittSpace (3, 1) space (dim=4)",
+    "  WittSpace (3, 1) validation passed.",
+    ""
+   ]
+  }
+ },
+ "euclidean": {
+  "trials": 10,
+  "max_dim": 3,
+  "bad": 0,
+  "reports": [
+   {
+    "space": "Euclidean MetricSpace",
+    "failures": 0,
+    "unexpected": 0,
+    "exceptions": 0,
+    "rows": [
+     {
+      "name": "Euclidean Metric Space (n=2) | Space: metric matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Space: metric matrix inverse",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Space: metric weighted vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Space: metric weighted columns",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Space: metric Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Space: norm squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Space: inner product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Space: distance squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: weighted basis",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: metric Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: projection matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: reflection matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: reciprocal subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: complement",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: project vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: reflect vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: inverse projection of vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: factor out projection of vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: reflect column vectors",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: project subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: reject subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: reflect subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: left contraction",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: right contraction",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: outer product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: cross Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: project on hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: gap distance",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Subspace: geodesic distance",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Similitude: similarity matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Similitude: isometry matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Similitude: inverse",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Similitude: logarithm",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Similitude: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Similitude: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Similitude: compose",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Similitude map: vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Similitude map: column vectors",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Similitude map: subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Similitude map: bivector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Similitude map: similitude",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Similitude map: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Similitude map: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector: norm squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector: isometry generator",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector: 2-form matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector: exp as matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector: exp",
+      "max": 0.0,
+      "tol": 1e-11,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector: inner product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector: metric distance",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector: commutator",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector: apply matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector: left contraction with vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector: right contraction with vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector map: matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector map: similitude",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector map: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=2) | Bivector map: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Space: metric matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Space: metric matrix inverse",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Space: metric weighted vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Space: metric weighted columns",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Space: metric Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Space: norm squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Space: inner product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Space: distance squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: weighted basis",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: metric Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: projection matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: reflection matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: reciprocal subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: complement",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: project vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: reflect vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: inverse projection of vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: factor out projection of vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: reflect column vectors",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: project subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: reject subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: reflect subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: left contraction",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: right contraction",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: outer product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: cross Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: project on hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: gap distance",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Subspace: geodesic distance",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Similitude: similarity matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Similitude: isometry matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Similitude: inverse",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Similitude: logarithm",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Similitude: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Similitude: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Similitude: compose",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Similitude map: vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Similitude map: column vectors",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Similitude map: subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Similitude map: bivector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Similitude map: similitude",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Similitude map: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Similitude map: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector: norm squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector: isometry generator",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector: 2-form matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector: exp as matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector: exp",
+      "max": 0.0,
+      "tol": 1e-11,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector: inner product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector: metric distance",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector: commutator",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector: apply matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector: left contraction with vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector: right contraction with vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector map: matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector map: similitude",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector map: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Metric Space (n=3) | Bivector map: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     }
+    ]
+   },
+   {
+    "space": "Euclidean WittSpace",
+    "failures": 0,
+    "unexpected": 0,
+    "exceptions": 0,
+    "rows": [
+     {
+      "name": "Euclidean WittSpace (n=2) | Space: metric matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Space: metric matrix inverse",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Space: metric weighted vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Space: metric weighted columns",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Space: metric Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Space: norm squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Space: inner product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Space: distance squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: weighted basis",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: metric Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: projection matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: reflection matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: reciprocal subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: complement",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: project vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: reflect vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: inverse projection of vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: factor out projection of vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: reflect column vectors",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: project subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: reject subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: reflect subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: left contraction",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: right contraction",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: outer product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: cross Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: project on hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: gap distance",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Subspace: geodesic distance",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Similitude: similarity matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Similitude: isometry matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Similitude: inverse",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Similitude: logarithm",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Similitude: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Similitude: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Similitude: compose",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Similitude map: vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Similitude map: column vectors",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Similitude map: subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Similitude map: bivector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Similitude map: similitude",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Similitude map: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Similitude map: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector: norm squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector: isometry generator",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector: 2-form matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector: exp as matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector: exp",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector: inner product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector: metric distance",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector: commutator",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector: apply matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector: left contraction with vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector: right contraction with vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector map: matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector map: similitude",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector map: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=2) | Bivector map: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Space: metric matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Space: metric matrix inverse",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Space: metric weighted vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Space: metric weighted columns",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Space: metric Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Space: norm squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Space: inner product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Space: distance squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: weighted basis",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: metric Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: projection matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: reflection matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: reciprocal subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: complement",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: project vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: reflect vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: inverse projection of vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: factor out projection of vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: reflect column vectors",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: project subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: reject subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: reflect subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: left contraction",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: right contraction",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: outer product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: cross Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: project on hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: gap distance",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Subspace: geodesic distance",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Similitude: similarity matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Similitude: isometry matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Similitude: inverse",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Similitude: logarithm",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Similitude: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Similitude: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Similitude: compose",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Similitude map: vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Similitude map: column vectors",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Similitude map: subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Similitude map: bivector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Similitude map: similitude",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Similitude map: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Similitude map: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector: norm squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector: isometry generator",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector: 2-form matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector: exp as matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector: exp",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector: inner product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector: metric distance",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector: commutator",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector: apply matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector: left contraction with vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector: right contraction with vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector map: matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector map: similitude",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector map: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean WittSpace (n=3) | Bivector map: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     }
+    ]
+   },
+   {
+    "space": "Euclidean Quadratic",
+    "failures": 0,
+    "unexpected": 0,
+    "exceptions": 0,
+    "rows": [
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Space: metric matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Space: metric matrix inverse",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Space: metric weighted vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Space: metric weighted columns",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Space: metric Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Space: norm squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Space: inner product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Space: distance squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: weighted basis",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: metric Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: projection matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: reflection matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: reciprocal subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: complement",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: project vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: reflect vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: inverse projection of vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: factor out projection of vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: reflect column vectors",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: project subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: reject subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: reflect subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: left contraction",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: right contraction",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: outer product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: cross Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: project on hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: gap distance",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Subspace: geodesic distance",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Similitude: similarity matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Similitude: isometry matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Similitude: inverse",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Similitude: logarithm",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Similitude: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Similitude: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Similitude: compose",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Similitude map: vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Similitude map: column vectors",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Similitude map: subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Similitude map: bivector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Similitude map: similitude",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Similitude map: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Similitude map: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector: norm squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector: isometry generator",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector: 2-form matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector: exp as matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector: exp",
+      "max": 0.0,
+      "tol": 1e-11,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector: inner product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector: metric distance",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector: commutator",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector: apply matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector: left contraction with vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector: right contraction with vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector map: matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector map: similitude",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector map: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=2) | Bivector map: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Space: metric matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Space: metric matrix inverse",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Space: metric weighted vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Space: metric weighted columns",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Space: metric Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Space: norm squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Space: inner product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Space: distance squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: weighted basis",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: metric Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: projection matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: reflection matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: reciprocal subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: complement",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: project vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: reflect vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: inverse projection of vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: factor out projection of vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: reflect column vectors",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: project subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: reject subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: reflect subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: left contraction",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: right contraction",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: outer product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: cross Gram matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: project on hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: gap distance",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Subspace: geodesic distance",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Similitude: similarity matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Similitude: isometry matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Similitude: inverse",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Similitude: logarithm",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Similitude: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Similitude: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Similitude: compose",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Similitude map: vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Similitude map: column vectors",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Similitude map: subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Similitude map: bivector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Similitude map: similitude",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Similitude map: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Similitude map: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector: norm squared",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector: isometry generator",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector: 2-form matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector: exp as matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector: exp",
+      "max": 0.0,
+      "tol": 1e-11,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector: inner product",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector: metric distance",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector: commutator",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector: apply matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector: left contraction with vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector: right contraction with vector",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector map: matrix",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector map: similitude",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector map: reflect in hyperplane",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     },
+     {
+      "name": "Euclidean Quadratic Space (n=3) | Bivector map: reflect in subspace",
+      "max": 0.0,
+      "tol": 1e-12,
+      "passed": true,
+      "raw": true
+     }
+    ]
+   }
+  ],
+  "lines": [
+   "Starting Euclidean MetricSpace validations...",
+   "Validating Euclidean Metric Space (n=2) space (dim=2)",
+   "  Euclidean Metric Space (n=2) validation passed.",
+   "",
+   "Validating Euclidean Metric Space (n=3) space (dim=3)",
+   "  Euclidean Metric Space (n=3) validation passed.",
+   "",
+   "Starting Euclidean WittSpace validations...",
+   "Validating Euclidean WittSpace (n=2) space (dim=2)",
+   "  Euclidean WittSpace (n=2) validation passed.",
+   "",
+   "Validating Euclidean WittSpace (n=3) space (dim=3)",
+   "  Euclidean WittSpace (n=3) validation passed.",
+   "",
+   "Starting Euclidean Quadratic validations...",
+   "Validating Euclidean Quadratic Space (n=2) space (dim=2)",
+   "  Euclidean Quadratic Space (n=2) validation passed.",
+   "",
+   "Validating Euclidean Quadratic Space (n=3) space (dim=3)",
+   "  Euclidean Quadratic Space (n=3) validation passed.",
+   ""
+  ]
+ },
+ "helpers": {
+  "bivector": {
+   "C": [
+    [
+     0.0,
+     0.3,
+     -0.7
+    ],
+    [
+     -0.3,
+     0.0,
+     0.45
+    ],
+    [
+     0.7,
+     -0.45,
+     0.0
+    ]
+   ],
+   "space_name": "Witt(2,1)",
+   "orientation": 1.0,
+   "from_dimensions_name": "Witt(3,2)",
+   "from_signature_name": "Witt(1,3)",
+   "foreign": [
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     -1.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0,
+     0.0
+    ]
+   ],
+   "transport": [
+    [
+     0.0,
+     -0.17677669529663687,
+     -0.30000000000000004
+    ],
+    [
+     0.17677669529663687,
+     0.0,
+     0.8131727983645297
+    ],
+    [
+     0.30000000000000004,
+     -0.8131727983645297,
+     0.0
+    ]
+   ],
+   "copy": [
+    [
+     0.0,
+     0.3,
+     -0.7
+    ],
+    [
+     -0.3,
+     0.0,
+     0.45
+    ],
+    [
+     0.7,
+     -0.45,
+     0.0
+    ]
+   ],
+   "log_unit_scale": -0.3253632323379967,
+   "log_unit_scale_zero": "-Infinity",
+   "pfaffian_w": [
+    0.0,
+    "-Infinity"
+   ],
+   "pfaffian_o": [
+    0.0,
+    "-Infinity"
+   ],
+   "determinant_w": [
+    0.0,
+    "-Infinity"
+   ],
+   "determinant_o": [
+    0.0,
+    "-Infinity"
+   ],
+   "pfaffian_error": 0.0,
+   "determinant_error": 0.0,
+   "scaled": [
+    {
+     "value": [
+      1.0,
+      0.3
+     ],
+     "log_scale": 0.1,
+     "result": 1.2214027581601699
+    },
+    {
+     "value": [
+      -1.0,
+      2.0
+     ],
+     "log_scale": 0.5,
+     "result": -4.4816890703380645
+    },
+    {
+     "value": [
+      0.0,
+      "-Infinity"
+     ],
+     "log_scale": 0.2,
+     "result": 0.0
+    },
+    {
+     "value": [
+      1.0,
+      -1.0
+     ],
+     "log_scale": "-Infinity",
+     "result": "Infinity"
+    }
+   ],
+   "scaled_error": [
+    {
+     "expected": [
+      1.0,
+      0.3
+     ],
+     "actual": [
+      1.0,
+      0.3
+     ],
+     "orientation": 1,
+     "log_scale": 0.1,
+     "result": 0.0
+    },
+    {
+     "expected": [
+      1.0,
+      0.3
+     ],
+     "actual": [
+      -1.0,
+      0.3
+     ],
+     "orientation": -1,
+     "log_scale": 0.1,
+     "result": 0.0
+    },
+    {
+     "expected": [
+      1.0,
+      0.3
+     ],
+     "actual": [
+      1.0,
+      0.31
+     ],
+     "orientation": 1,
+     "log_scale": 0.0,
+     "result": 0.013566306556174634
+    },
+    {
+     "expected": [
+      0.0,
+      "-Infinity"
+     ],
+     "actual": [
+      0.0,
+      "-Infinity"
+     ],
+     "orientation": 1,
+     "log_scale": "-Infinity",
+     "result": 0.0
+    },
+    {
+     "expected": [
+      1.0,
+      0.0
+     ],
+     "actual": [
+      0.0,
+      "-Infinity"
+     ],
+     "orientation": 1,
+     "log_scale": "-Infinity",
+     "result": 1.0
+    },
+    {
+     "expected": [
+      1.0,
+      0.0
+     ],
+     "actual": [
+      1.0,
+      "Infinity"
+     ],
+     "orientation": 1,
+     "log_scale": 0.0,
+     "result": 1.0
+    }
+   ],
+   "skew_storage": [
+    0.0,
+    2.0
+   ],
+   "bad_storage": [
+    [
+     0.0,
+     0.3,
+     -0.7
+    ],
+    [
+     -0.3,
+     1e-300,
+     0.45
+    ],
+    [
+     0.71,
+     -0.45,
+     0.0
+    ]
+   ],
+   "enumeration": [
+    0.0,
+    0.0
+   ],
+   "blade_error_canonical": 2.292613091785576,
+   "blade_error_identity": 0.9871377282672821,
+   "transport_subspace": {
+    "basis": [
+     [
+      0.4242640687119285,
+      0.5656854249492381
+     ],
+     [
+      0.8,
+      -0.6
+     ],
+     [
+      -0.4242640687119285,
+      -0.5656854249492381
+     ]
+    ],
+    "weight": -0.3,
+    "scalar_weight": 2.5,
+    "scalar_dims": 0
+   }
+  },
+  "similitude": {
+   "N": [
+    [
+     1.0,
+     0.2
+    ],
+    [
+     0.3,
+     -1.0
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "scale": 1.7,
+   "space_name": "Witt(2,1)",
+   "with_column": [
+    [
+     0.5,
+     0.2
+    ],
+    [
+     0.5,
+     -1.0
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "with_column_empty": [
+    [
+     2.0
+    ],
+    [
+     2.0
+    ],
+    [
+     2.0
+    ]
+   ],
+   "column_matrix": [
+    [
+     0.4
+    ],
+    [
+     -0.2
+    ],
+    [
+     0.9
+    ]
+   ],
+   "enumerated": [
+    [
+     1.0,
+     0.2
+    ],
+    [
+     0.3,
+     -1.0
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "mismatch_transport": 2.154165645855355e-16,
+   "mismatch_perturbed": 0.0009999999999998899,
+   "mismatch_count": 2.0,
+   "X": [
+    [
+     1.0,
+     0.5
+    ],
+    [
+     0.2,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "B": [
+    [
+     1.0,
+     0.0
+    ],
+    [
+     0.1,
+     1.0
+    ],
+    [
+     0.0,
+     0.2
+    ]
+   ],
+   "A": [
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.3,
+     0.0,
+     1.0
+    ]
+   ],
+   "pinv_residual": 0.6800971894064838,
+   "span_residual": 1.3716254839207584,
+   "span_residual_count": 1.0,
+   "span_residual_empty": 0.0,
+   "invariance_residual": 0.137353036987474,
+   "invariance_residual_empty": 0.0,
+   "stack": [
+    [
+     1.0,
+     0.0,
+     1.0,
+     0.5
+    ],
+    [
+     0.1,
+     1.0,
+     0.2,
+     -0.3
+    ],
+    [
+     0.0,
+     0.2,
+     0.0,
+     1.0
+    ]
+   ],
+   "stack_empty_shape": [
+    0,
+    0
+   ],
+   "theta": 0.7,
+   "eigenvalue_list_error": 2.0,
+   "eigenvalue_list_error_self": 0.0,
+   "eigenpair_identity": 0.0,
+   "eigenpair_canonical": 1.4842241175724395,
+   "eigenpair_far": 1.0,
+   "eigenpair_lonely": 1.0,
+   "eigenspace_errors": 2.0,
+   "invariant_list_errors": 0.004849036346313124,
+   "invariant_list_errors_count": 1.0,
+   "similarity_self_bits": [
+    0.0,
+    0.0
+   ],
+   "v": [
+    0.4,
+    -0.2,
+    0.9
+   ],
+   "witt_norm_sq": 0.65,
+   "canonical_norm_sq": -0.61,
+   "witt_norm_sq_zero": "NaN",
+   "constants": [
+    1e-06,
+    0.1,
+    0.1
+   ]
+  },
+  "metric": {
+   "Ma": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     -0.5,
+     0.25
+    ],
+    [
+     3.0,
+     0.0
+    ]
+   ],
+   "Mb": [
+    [
+     1.001,
+     2.0
+    ],
+    [
+     -0.5,
+     0.248
+    ],
+    [
+     3.0,
+     0.0
+    ]
+   ],
+   "near_null": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.3,
+     -0.49
+    ],
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "fro_matrix": 3.783186487605389,
+   "fro_vector": 3.2015621187164243,
+   "dist_matrix": {
+    "value": 0.002236067977499742,
+    "scale": 3.7833193098124824
+   },
+   "dist_vector": {
+    "value": 0.0009999999999998899,
+    "scale": 3.201874607163747
+   },
+   "conditioning": 5.0,
+   "conditioning_near": 112.0049999999999,
+   "conditioning_identity": 1.0,
+   "sim_dist": {
+    "value": 0.003000000000000743,
+    "scale": 178.59784433189557
+   },
+   "sim_dist_near": {
+    "value": 153.36351992178723,
+    "scale": 15028.130450475208
+   },
+   "kvector_same": {
+    "value": 0.8544003745317532,
+    "scale": 1.0
+   },
+   "kvector_grades": {
+    "value": 1.5297058540778354,
+    "scale": 1.5
+   },
+   "kvector_scalars": {
+    "value": 2.5,
+    "scale": 2.0
+   },
+   "failures": [
+    {
+     "text": "WittSpace (2, 1): Space: norm squared trial 3: error 2.500e-09 > tolerance 1e-10 (scale 4.00e+01, relative 6.25e-11)",
+     "relative": 6.25e-11,
+     "conditioning": true
+    },
+    {
+     "text": "S: C trial 0: error nan > tolerance 1e-10 (scale 1.00e+00, relative nan)",
+     "relative": "NaN",
+     "conditioning": false
+    },
+    {
+     "text": "S: C trial 7: error 3.000e-06 > tolerance 1e-06 (scale inf, relative 0.00e+00)",
+     "relative": 0.0,
+     "conditioning": true
+    }
+   ],
+   "report": {
+    "space": "WittSpace (2, 1)",
+    "names": [
+     "a",
+     "b",
+     "c"
+    ],
+    "max": [
+     3e-10,
+     "NaN",
+     2e-11
+    ],
+    "tol": [
+     1e-10,
+     1e-10,
+     1e-10
+    ],
+    "failures": [
+     "WittSpace (2, 1): a trial 1: error 3.000e-10 > tolerance 1e-10 (scale 1.00e+00, relative 3.00e-10)",
+     "WittSpace (2, 1): b trial 0: error 5.000e-10 > tolerance 1e-10 (scale 1.00e+02, relative 5.00e-12)",
+     "WittSpace (2, 1): b trial 1: error nan > tolerance 1e-10 (scale 1.00e+00, relative nan)"
+    ],
+    "unexpected": 2,
+    "passed": false,
+    "exceptions": [
+     {
+      "space": "WittSpace (2, 1)",
+      "check": "b",
+      "trial": 1,
+      "message": "ZeroDivisionError: division by zero"
+     }
+    ]
+   },
+   "total": {
+    "space": "Total",
+    "names": [
+     "WittSpace (2, 1) | a",
+     "WittSpace (2, 1) | b",
+     "WittSpace (2, 1) | c"
+    ],
+    "max": [
+     3e-10,
+     "NaN",
+     2e-11
+    ],
+    "tol": [
+     1e-10,
+     1e-10,
+     1e-10
+    ],
+    "failures": [
+     "WittSpace (2, 1): a trial 1: error 3.000e-10 > tolerance 1e-10 (scale 1.00e+00, relative 3.00e-10)",
+     "WittSpace (2, 1): b trial 0: error 5.000e-10 > tolerance 1e-10 (scale 1.00e+02, relative 5.00e-12)",
+     "WittSpace (2, 1): b trial 1: error nan > tolerance 1e-10 (scale 1.00e+00, relative nan)"
+    ],
+    "unexpected": 2,
+    "passed": false,
+    "exceptions": [
+     {
+      "space": "WittSpace (2, 1)",
+      "check": "b",
+      "trial": 1,
+      "message": "ZeroDivisionError: division by zero"
+     }
+    ]
+   },
+   "custom_lines": [
+    "Starting Witt MetricSpace validations...",
+    "Validating WittSpace (2, 1) space (dim=3)",
+    "  WittSpace (2, 1) validation FAILED: 2 comparisons, 1 exceptions (1 absolute-tolerance misses within relative tolerance); worst WittSpace (2, 1): Custom: raises trial 0: error nan > tolerance 1e-10 (scale 1.00e+00, relative nan)",
+    ""
+   ],
+   "custom_raise": "2 failed comparisons, 1 exceptions; first: WittSpace (2, 1): Custom: absolute trial 0: error 3.000e-09 > tolerance 1e-10 (scale 2.00e+00, relative 1.50e-09)",
+   "metric_space_names": [
+    "WittSpace (2, 1)",
+    "WittSpace (3, 2)",
+    "WittSpace (3, 1)",
+    "WittSpace (4, 1)"
+   ],
+   "metric_space_dims": [
+    3,
+    5,
+    4,
+    5
+   ],
+   "quadratic_space_names": [
+    "WittSpace (1, 1)",
+    "WittSpace (2, 2)",
+    "WittSpace (2, 1)",
+    "WittSpace (3, 2)",
+    "WittSpace (3, 1)",
+    "WittSpace (4, 1)"
+   ],
+   "trials_constant": 100
+  },
+  "euclidean": {
+   "default_tolerance": 1e-12,
+   "overrides": {
+    "Witt": {
+     "keys": [],
+     "values": []
+    },
+    "Canonical": {
+     "keys": [
+      "Bivector: exp",
+      "Subspace: gap distance",
+      "Subspace: geodesic distance"
+     ],
+     "values": [
+      1e-11,
+      1e-07,
+      1e-07
+     ]
+    },
+    "Sylvester": {
+     "keys": [
+      "Bivector: exp",
+      "Subspace: gap distance",
+      "Subspace: geodesic distance"
+     ],
+     "values": [
+      1e-11,
+      1e-07,
+      1e-07
+     ]
+    }
+   },
+   "spaces": {
+    "Canonical": {
+     "names": [
+      "Euclidean Metric Space",
+      "Euclidean Metric Space",
+      "Euclidean Metric Space"
+     ],
+     "dims": [
+      2,
+      3,
+      4
+     ],
+     "classes": [
+      "CanonicalQuadraticSpace",
+      "CanonicalQuadraticSpace",
+      "CanonicalQuadraticSpace"
+     ]
+    },
+    "Witt": {
+     "names": [
+      "Euclidean WittSpace",
+      "Euclidean WittSpace",
+      "Euclidean WittSpace"
+     ],
+     "dims": [
+      2,
+      3,
+      4
+     ],
+     "classes": [
+      "WittQuadraticSpace",
+      "WittQuadraticSpace",
+      "WittQuadraticSpace"
+     ]
+    },
+    "Sylvester": {
+     "names": [
+      "Euclidean Quadratic Space",
+      "Euclidean Quadratic Space",
+      "Euclidean Quadratic Space"
+     ],
+     "dims": [
+      2,
+      3,
+      4
+     ],
+     "classes": [
+      "SylvesterQuadraticSpace",
+      "SylvesterQuadraticSpace",
+      "SylvesterQuadraticSpace"
+     ]
+    }
+   },
+   "checker": {
+    "names": [
+     "Subspace: gap distance",
+     "Space: norm squared",
+     "Bivector: exp"
+    ],
+    "tol": [
+     1e-07,
+     1e-12,
+     1e-11
+    ],
+    "max": [
+     5e-08,
+     5e-08,
+     5e-12
+    ],
+    "failures": 1
+   }
+  }
+ },
+ "cli": {
+  "cross-bivectors-witt": 0,
+  "cross-similitudes-witt": 0,
+  "witt-metric-quadratic": 0,
+  "euclidean-metric-quadratic": 0
+ }
+}

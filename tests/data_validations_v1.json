@@ -1,0 +1,5638 @@
+{
+ "benchmarks": {
+  "GrassmannSpaceAccuracyEvaluator": [
+   {
+    "dimensions": 2,
+    "name": "Metric Matrix Identity Structure (\u2016M - I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Inner Product Formula (|\u27e8u,v\u27e9 - \u03a3u\u1d62v\u1d62|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Norm Squared Consistency (|\u2016v\u2016\u00b2 - \u27e8v,v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Distance Squared Formula (|d\u00b2 - \u27e8u-v,u-v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Distance/Norm Relation (|d-\u221ad\u00b2| + |\u2016v\u2016-\u221a\u2016v\u2016\u00b2|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Null Vector Detection (wrong decisions per trial)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Basis Vector Structure (max |e\u1d62\u2c7c - \u03b4\u1d62\u2c7c|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Basis Column Vectors Structure (max |M\u1d62\u2c7c - \u03b4|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Concatenate Bases Consistency (\u03a3|combined - subspace|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Metric-Weighted Vector (\u2016M\u00b7v - result\u2016\u2082)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Metric-Weighted Columns (\u2016M\u00b7B - result\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Metric Gram Matrix (\u2016G - B\u1d40MB\u2016_F)",
+    "note": "",
+    "max_error": 1.5700924586837752e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Reciprocal Frame (\u2016A\u1d40M\u00b7A_recip - I\u2016_F)",
+    "note": "",
+    "max_error": 1.255924003138568e-14,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Metric Orthonormality (\u2016Gram-I\u2016_F + predicate mismatch)",
+    "note": "",
+    "max_error": 7.379434555813742e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Align Bases (isometry + alignment + mapping error)",
+    "note": "",
+    "max_error": 3.2743056558900036e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Isometry Map (\u2016R\u1d40MR - M\u2016_F + predicate errors)",
+    "note": "",
+    "max_error": 3.164352107192744e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Isometry Map Rejection (false-positive rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Anti-Isometry Rejection of -I",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Anti-Isometry Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similarity Map Ratio (relative residual + |\u03c3-scale\u00b2|/scale\u00b2)",
+    "note": "",
+    "max_error": 1.0061915617843898e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similarity Map Ratio Robustness (NaN rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Estimate Similarity Scale (|s-est|/s + |s\u00b2-est\u00b2|/s\u00b2)",
+    "note": "",
+    "max_error": 5.892470492003562e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "IsBivectorExp (det sign, \u2212I parity, reflection products)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Frame Rotation (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 4.607770064516931e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Frame Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Subspace Rotation (isometry + span-mapping error)",
+    "note": "",
+    "max_error": 6.288507207086981e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Subspace Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Frame Rotation via Newton (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 2.023007030959028e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Frame Rotation via Newton (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Frame Rotation/Isometry (+ViaNewton) reconstruction (isometry variants were untested)",
+    "note": "",
+    "max_error": 1.1630640689975215e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Frame Rotation/Isometry (improper rotation rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Scalar & Pseudoscalar Construction",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Subspace & Vector Construction",
+    "note": "",
+    "max_error": 1.2552809026223397e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Hyperplane From Grassmann Normal",
+    "note": "",
+    "max_error": 1.7657243021459337e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Bivector Subspace From Matrix Reconstruction",
+    "note": "",
+    "max_error": 4.440892098500626e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similitude From Bivector Isometry Generator Matrix (\u2016R - exp(L)\u2016)",
+    "note": "",
+    "max_error": 7.768333063351632e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similitude From Isometry Matrix Roundtrip",
+    "note": "",
+    "max_error": 2.242025235105681e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Isometry Factorization Stress (improper, permutations, \u2212I, large angles; + parity)",
+    "note": "",
+    "max_error": 3.475129627108734e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similitude From Similarity Matrix Extraction",
+    "note": "",
+    "max_error": 5.38506857189241e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similitude From Bivector Subspace (\u2016R - s\u00b7exp(C)\u2016)",
+    "note": "",
+    "max_error": 1.6055365375859469e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similitude From Bivector \u2014 angles up to 3.1 rad (worst case per trial)",
+    "note": "",
+    "max_error": 1.2824878117884031e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Identity Similitude (\u2016R - scale\u00b7I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Bivector From Rotor Matrix Roundtrip (\u2016exp(log(R)) - R\u2016_F/\u221an)",
+    "note": "",
+    "max_error": 4.440892098500626e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Bivector From Rotor Matrix (principal log recovers C, relative)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Bivector From Rotor Similitude Roundtrip",
+    "note": "",
+    "max_error": 7.850462293418876e-17,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Standard Eigenspaces (random maps: structure + residual)",
+    "note": "",
+    "max_error": 1.9035030930591267e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Standard Eigenspaces (defective map: structure + residual)",
+    "note": "",
+    "max_error": 2.2031038157435774e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Invariant Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 4.981598289352654e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Invariant Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 3.5672933868044357e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Generalized Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 4.1971804357969006e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Generalized Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 4.2222851062599405e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "GA Text/LaTeX Export Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Inverse Pseudoscalar Weight (\u00b11)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Same-Metric Reflexivity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similarity Map Detection (2\u00b7I, s\u00b7Q accepted with \u03c3; random rejected)",
+    "note": "",
+    "max_error": 3.54717791380494e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Zero Scalar/Vector Subspaces",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Basis Subspaces Structure",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Subspace From Rows/Columns/Enumerable Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Subspace From Empty Dictionary",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Subspace From Blade Terms (Pl\u00fccker coordinates reproduced, all grades)",
+    "note": "",
+    "max_error": 2.357565850453611e-17,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Bivector & Multivector Construction (coefficient deviations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Random Generators Dimension Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Random Generator Contracts (skew, orthogonal, RandomSimilitude; 10 = exception)",
+    "note": "",
+    "max_error": 5.319261611819572e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Tolerances Validity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Vector From Double Array",
+    "note": "",
+    "max_error": 2.220446049250313e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Basis Subspace From Explicit Indices",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similitude With Explicit Reflection Normals (\u2016R - s\u00b7\u03a0H(n\u1d62)\u2016)",
+    "note": "",
+    "max_error": 1.5218057482326683e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Rotation(plane, \u03b8) (vs plane rotation; zero angle; grade contract)",
+    "note": "",
+    "max_error": 1.501246935046125e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Reflection(subspace) = 2\u00b7P_S \u2212 I (all grades)",
+    "note": "",
+    "max_error": 8.84747236514412e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Composite Rotation / Reflection (order F_last\u22efF_0, zero angle, empty-list contract)",
+    "note": "",
+    "max_error": 2.733988943180809e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "RandomSimilitudeWithLog (proper, orthogonal, count, scale; contracts)",
+    "note": "",
+    "max_error": 4.684158779580027e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "SubspaceFromPoints (span of the points)",
+    "note": "",
+    "max_error": 9.554081165612504e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "GetAffineFlatAttitudeCenter (mean + attitude span)",
+    "note": "",
+    "max_error": 8.08840026709894e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "GetAffineFlatNormalDistance (normal direction + signed distance)",
+    "note": "",
+    "max_error": 1.3418679417760837e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "GetSubspaceSphere (circle and full sphere: center, radius, span)",
+    "note": "",
+    "max_error": 7.47540871394988e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Input Validation Contracts (unmet expectations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Kernel Determinism (bit mismatches vs documented lane order)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Cross-Representation: Grassmann vs Canonical/Sylvester/Witt (bit mismatches)",
+    "note": "",
+    "max_error": 12.0,
+    "display_tolerance": 1e-06,
+    "passed": false
+   },
+   {
+    "dimensions": 2,
+    "name": "Cross-Representation: decisions near thresholds (disagreements)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Cross-Representation: Sylvester exp and all logs (relative deviation)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Metric Matrix Identity Structure (\u2016M - I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Inner Product Formula (|\u27e8u,v\u27e9 - \u03a3u\u1d62v\u1d62|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Norm Squared Consistency (|\u2016v\u2016\u00b2 - \u27e8v,v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Distance Squared Formula (|d\u00b2 - \u27e8u-v,u-v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Distance/Norm Relation (|d-\u221ad\u00b2| + |\u2016v\u2016-\u221a\u2016v\u2016\u00b2|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Null Vector Detection (wrong decisions per trial)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Basis Vector Structure (max |e\u1d62\u2c7c - \u03b4\u1d62\u2c7c|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Basis Column Vectors Structure (max |M\u1d62\u2c7c - \u03b4|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Concatenate Bases Consistency (\u03a3|combined - subspace|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Metric-Weighted Vector (\u2016M\u00b7v - result\u2016\u2082)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Metric-Weighted Columns (\u2016M\u00b7B - result\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Metric Gram Matrix (\u2016G - B\u1d40MB\u2016_F)",
+    "note": "",
+    "max_error": 3.532708032038494e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Reciprocal Frame (\u2016A\u1d40M\u00b7A_recip - I\u2016_F)",
+    "note": "",
+    "max_error": 2.708526694249243e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Metric Orthonormality (\u2016Gram-I\u2016_F + predicate mismatch)",
+    "note": "",
+    "max_error": 1.4298560566962563e-13,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Align Bases (isometry + alignment + mapping error)",
+    "note": "",
+    "max_error": 4.242195835279973e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Isometry Map (\u2016R\u1d40MR - M\u2016_F + predicate errors)",
+    "note": "",
+    "max_error": 2.1367843656372477e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Isometry Map Rejection (false-positive rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Anti-Isometry Rejection of -I",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Anti-Isometry Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similarity Map Ratio (relative residual + |\u03c3-scale\u00b2|/scale\u00b2)",
+    "note": "",
+    "max_error": 1.1581017908936038e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similarity Map Ratio Robustness (NaN rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Estimate Similarity Scale (|s-est|/s + |s\u00b2-est\u00b2|/s\u00b2)",
+    "note": "",
+    "max_error": 3.9521394190411335e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "IsBivectorExp (det sign, \u2212I parity, reflection products)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Frame Rotation (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 6.255983595358392e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Frame Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Subspace Rotation (isometry + span-mapping error)",
+    "note": "",
+    "max_error": 5.303219380433677e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Subspace Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Frame Rotation via Newton (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 2.556948341545623e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Frame Rotation via Newton (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Frame Rotation/Isometry (+ViaNewton) reconstruction (isometry variants were untested)",
+    "note": "",
+    "max_error": 1.4333009018641474e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Frame Rotation/Isometry (improper rotation rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Scalar & Pseudoscalar Construction",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Subspace & Vector Construction",
+    "note": "",
+    "max_error": 1.8106227742282965e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Hyperplane From Grassmann Normal",
+    "note": "",
+    "max_error": 2.163424593734301e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Bivector Subspace From Matrix Reconstruction",
+    "note": "",
+    "max_error": 1.1999164498601671e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similitude From Bivector Isometry Generator Matrix (\u2016R - exp(L)\u2016)",
+    "note": "",
+    "max_error": 1.9150984828095527e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similitude From Isometry Matrix Roundtrip",
+    "note": "",
+    "max_error": 6.580801031179828e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Isometry Factorization Stress (improper, permutations, \u2212I, large angles; + parity)",
+    "note": "",
+    "max_error": 5.059641758304648e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similitude From Similarity Matrix Extraction",
+    "note": "",
+    "max_error": 9.35545459593271e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similitude From Bivector Subspace (\u2016R - s\u00b7exp(C)\u2016)",
+    "note": "",
+    "max_error": 1.6587526690169857e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similitude From Bivector \u2014 angles up to 3.1 rad (worst case per trial)",
+    "note": "",
+    "max_error": 9.427530358206258e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Identity Similitude (\u2016R - scale\u00b7I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Bivector From Rotor Matrix Roundtrip (\u2016exp(log(R)) - R\u2016_F/\u221an)",
+    "note": "",
+    "max_error": 6.84575016440293e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Bivector From Rotor Matrix (principal log recovers C, relative)",
+    "note": "",
+    "max_error": 8.233634315563858e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Bivector From Rotor Similitude Roundtrip",
+    "note": "",
+    "max_error": 3.598390223711746e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Standard Eigenspaces (random maps: structure + residual)",
+    "note": "",
+    "max_error": 1.3268140728437438e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Standard Eigenspaces (defective map: structure + residual)",
+    "note": "",
+    "max_error": 1.1199715040690434e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Invariant Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 1.3554955841345553e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Invariant Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 7.246797849910768e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Generalized Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 1.1848846548505929e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Generalized Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 6.970560556238834e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "GA Text/LaTeX Export Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Inverse Pseudoscalar Weight (\u00b11)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Same-Metric Reflexivity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similarity Map Detection (2\u00b7I, s\u00b7Q accepted with \u03c3; random rejected)",
+    "note": "",
+    "max_error": 3.779211484583147e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Zero Scalar/Vector Subspaces",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Basis Subspaces Structure",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Subspace From Rows/Columns/Enumerable Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Subspace From Empty Dictionary",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Subspace From Blade Terms (Pl\u00fccker coordinates reproduced, all grades)",
+    "note": "",
+    "max_error": 2.936584746875056e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Bivector & Multivector Construction (coefficient deviations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Random Generators Dimension Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Random Generator Contracts (skew, orthogonal, RandomSimilitude; 10 = exception)",
+    "note": "",
+    "max_error": 9.68847842489091e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Tolerances Validity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Vector From Double Array",
+    "note": "",
+    "max_error": 2.220446049250313e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Basis Subspace From Explicit Indices",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similitude With Explicit Reflection Normals (\u2016R - s\u00b7\u03a0H(n\u1d62)\u2016)",
+    "note": "",
+    "max_error": 1.2319927459388672e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Rotation(plane, \u03b8) (vs plane rotation; zero angle; grade contract)",
+    "note": "",
+    "max_error": 8.850872948317922e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Reflection(subspace) = 2\u00b7P_S \u2212 I (all grades)",
+    "note": "",
+    "max_error": 9.811076724670792e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Composite Rotation / Reflection (order F_last\u22efF_0, zero angle, empty-list contract)",
+    "note": "",
+    "max_error": 2.0468852883267784e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "RandomSimilitudeWithLog (proper, orthogonal, count, scale; contracts)",
+    "note": "",
+    "max_error": 2.3582125133046783e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "SubspaceFromPoints (span of the points)",
+    "note": "",
+    "max_error": 9.450632315840988e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "GetAffineFlatAttitudeCenter (mean + attitude span)",
+    "note": "",
+    "max_error": 9.62786798306942e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "GetAffineFlatNormalDistance (normal direction + signed distance)",
+    "note": "",
+    "max_error": 1.1071971638291025e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "GetSubspaceSphere (circle and full sphere: center, radius, span)",
+    "note": "",
+    "max_error": 4.234079444667026e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Input Validation Contracts (unmet expectations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Kernel Determinism (bit mismatches vs documented lane order)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Cross-Representation: Grassmann vs Canonical/Sylvester/Witt (bit mismatches)",
+    "note": "",
+    "max_error": 18.0,
+    "display_tolerance": 1e-06,
+    "passed": false
+   },
+   {
+    "dimensions": 3,
+    "name": "Cross-Representation: decisions near thresholds (disagreements)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Cross-Representation: Sylvester exp and all logs (relative deviation)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Metric Matrix Identity Structure (\u2016M - I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Inner Product Formula (|\u27e8u,v\u27e9 - \u03a3u\u1d62v\u1d62|)",
+    "note": "",
+    "max_error": 2.220446049250313e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Norm Squared Consistency (|\u2016v\u2016\u00b2 - \u27e8v,v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Distance Squared Formula (|d\u00b2 - \u27e8u-v,u-v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Distance/Norm Relation (|d-\u221ad\u00b2| + |\u2016v\u2016-\u221a\u2016v\u2016\u00b2|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Null Vector Detection (wrong decisions per trial)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Basis Vector Structure (max |e\u1d62\u2c7c - \u03b4\u1d62\u2c7c|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Basis Column Vectors Structure (max |M\u1d62\u2c7c - \u03b4|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Concatenate Bases Consistency (\u03a3|combined - subspace|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Metric-Weighted Vector (\u2016M\u00b7v - result\u2016\u2082)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Metric-Weighted Columns (\u2016M\u00b7B - result\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Metric Gram Matrix (\u2016G - B\u1d40MB\u2016_F)",
+    "note": "",
+    "max_error": 6.131407058289218e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Reciprocal Frame (\u2016A\u1d40M\u00b7A_recip - I\u2016_F)",
+    "note": "",
+    "max_error": 6.270787698391788e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Metric Orthonormality (\u2016Gram-I\u2016_F + predicate mismatch)",
+    "note": "",
+    "max_error": 1.1775693440128313e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Align Bases (isometry + alignment + mapping error)",
+    "note": "",
+    "max_error": 5.177915465685417e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Isometry Map (\u2016R\u1d40MR - M\u2016_F + predicate errors)",
+    "note": "",
+    "max_error": 2.6031738238597108e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Isometry Map Rejection (false-positive rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Anti-Isometry Rejection of -I",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Anti-Isometry Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similarity Map Ratio (relative residual + |\u03c3-scale\u00b2|/scale\u00b2)",
+    "note": "",
+    "max_error": 1.469282631200464e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similarity Map Ratio Robustness (NaN rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Estimate Similarity Scale (|s-est|/s + |s\u00b2-est\u00b2|/s\u00b2)",
+    "note": "",
+    "max_error": 7.099567714003665e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "IsBivectorExp (det sign, \u2212I parity, reflection products)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Frame Rotation (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 6.595543164572849e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Frame Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Subspace Rotation (isometry + span-mapping error)",
+    "note": "",
+    "max_error": 8.638542451744655e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Subspace Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Frame Rotation via Newton (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 2.8906285233926482e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Frame Rotation via Newton (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Frame Rotation/Isometry (+ViaNewton) reconstruction (isometry variants were untested)",
+    "note": "",
+    "max_error": 1.494029024075256e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Frame Rotation/Isometry (improper rotation rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Scalar & Pseudoscalar Construction",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Subspace & Vector Construction",
+    "note": "",
+    "max_error": 2.4927477118225524e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Hyperplane From Grassmann Normal",
+    "note": "",
+    "max_error": 3.3306690738754696e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Bivector Subspace From Matrix Reconstruction",
+    "note": "",
+    "max_error": 1.2131001531706484e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similitude From Bivector Isometry Generator Matrix (\u2016R - exp(L)\u2016)",
+    "note": "",
+    "max_error": 2.227393353599549e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similitude From Isometry Matrix Roundtrip",
+    "note": "",
+    "max_error": 1.3998704648521812e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Isometry Factorization Stress (improper, permutations, \u2212I, large angles; + parity)",
+    "note": "",
+    "max_error": 5.340517005601784e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similitude From Similarity Matrix Extraction",
+    "note": "",
+    "max_error": 1.3848092265272429e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similitude From Bivector Subspace (\u2016R - s\u00b7exp(C)\u2016)",
+    "note": "",
+    "max_error": 1.5069198440259304e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similitude From Bivector \u2014 angles up to 3.1 rad (worst case per trial)",
+    "note": "",
+    "max_error": 1.2962537282957962e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Identity Similitude (\u2016R - scale\u00b7I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Bivector From Rotor Matrix Roundtrip (\u2016exp(log(R)) - R\u2016_F/\u221an)",
+    "note": "",
+    "max_error": 1.2678063666573761e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Bivector From Rotor Matrix (principal log recovers C, relative)",
+    "note": "",
+    "max_error": 2.4161702852710095e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Bivector From Rotor Similitude Roundtrip",
+    "note": "",
+    "max_error": 3.7168643608663635e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Standard Eigenspaces (random maps: structure + residual)",
+    "note": "",
+    "max_error": 2.4014619699998353e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Standard Eigenspaces (defective map: structure + residual)",
+    "note": "",
+    "max_error": 1.4495221638909767e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Invariant Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 1.197399081041546e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Invariant Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 1.0026353080163439e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Generalized Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 1.663941156864918e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Generalized Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 1.103390643598235e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "GA Text/LaTeX Export Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Inverse Pseudoscalar Weight (\u00b11)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Same-Metric Reflexivity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similarity Map Detection (2\u00b7I, s\u00b7Q accepted with \u03c3; random rejected)",
+    "note": "",
+    "max_error": 2.5187196842026475e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Zero Scalar/Vector Subspaces",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Basis Subspaces Structure",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Subspace From Rows/Columns/Enumerable Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Subspace From Empty Dictionary",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Subspace From Blade Terms (Pl\u00fccker coordinates reproduced, all grades)",
+    "note": "",
+    "max_error": 5.493278181299742e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Bivector & Multivector Construction (coefficient deviations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Random Generators Dimension Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Random Generator Contracts (skew, orthogonal, RandomSimilitude; 10 = exception)",
+    "note": "",
+    "max_error": 1.4829551366254872e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Tolerances Validity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Vector From Double Array",
+    "note": "",
+    "max_error": 2.220446049250313e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Basis Subspace From Explicit Indices",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similitude With Explicit Reflection Normals (\u2016R - s\u00b7\u03a0H(n\u1d62)\u2016)",
+    "note": "",
+    "max_error": 1.6256373373907505e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Rotation(plane, \u03b8) (vs plane rotation; zero angle; grade contract)",
+    "note": "",
+    "max_error": 9.424086117162575e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Reflection(subspace) = 2\u00b7P_S \u2212 I (all grades)",
+    "note": "",
+    "max_error": 1.105005230621069e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Composite Rotation / Reflection (order F_last\u22efF_0, zero angle, empty-list contract)",
+    "note": "",
+    "max_error": 2.0388600826589422e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "RandomSimilitudeWithLog (proper, orthogonal, count, scale; contracts)",
+    "note": "",
+    "max_error": 3.004220636381213e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "SubspaceFromPoints (span of the points)",
+    "note": "",
+    "max_error": 8.82671881868849e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "GetAffineFlatAttitudeCenter (mean + attitude span)",
+    "note": "",
+    "max_error": 1.0980879045536306e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "GetAffineFlatNormalDistance (normal direction + signed distance)",
+    "note": "",
+    "max_error": 9.754653997014302e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "GetSubspaceSphere (circle and full sphere: center, radius, span)",
+    "note": "",
+    "max_error": 4.455352072189045e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Input Validation Contracts (unmet expectations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Kernel Determinism (bit mismatches vs documented lane order)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Cross-Representation: Grassmann vs Canonical/Sylvester/Witt (bit mismatches)",
+    "note": "",
+    "max_error": 24.0,
+    "display_tolerance": 1e-06,
+    "passed": false
+   },
+   {
+    "dimensions": 4,
+    "name": "Cross-Representation: decisions near thresholds (disagreements)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Cross-Representation: Sylvester exp and all logs (relative deviation)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Metric Matrix Identity Structure (\u2016M - I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Inner Product Formula (|\u27e8u,v\u27e9 - \u03a3u\u1d62v\u1d62|)",
+    "note": "",
+    "max_error": 4.440892098500626e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Norm Squared Consistency (|\u2016v\u2016\u00b2 - \u27e8v,v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Distance Squared Formula (|d\u00b2 - \u27e8u-v,u-v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Distance/Norm Relation (|d-\u221ad\u00b2| + |\u2016v\u2016-\u221a\u2016v\u2016\u00b2|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Null Vector Detection (wrong decisions per trial)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Basis Vector Structure (max |e\u1d62\u2c7c - \u03b4\u1d62\u2c7c|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Basis Column Vectors Structure (max |M\u1d62\u2c7c - \u03b4|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Concatenate Bases Consistency (\u03a3|combined - subspace|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Metric-Weighted Vector (\u2016M\u00b7v - result\u2016\u2082)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Metric-Weighted Columns (\u2016M\u00b7B - result\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Metric Gram Matrix (\u2016G - B\u1d40MB\u2016_F)",
+    "note": "",
+    "max_error": 6.392826715929123e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Reciprocal Frame (\u2016A\u1d40M\u00b7A_recip - I\u2016_F)",
+    "note": "",
+    "max_error": 2.8567293335972044e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Metric Orthonormality (\u2016Gram-I\u2016_F + predicate mismatch)",
+    "note": "",
+    "max_error": 6.631092522563011e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Align Bases (isometry + alignment + mapping error)",
+    "note": "",
+    "max_error": 5.843925615897093e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Isometry Map (\u2016R\u1d40MR - M\u2016_F + predicate errors)",
+    "note": "",
+    "max_error": 5.486704254845077e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Isometry Map Rejection (false-positive rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Anti-Isometry Rejection of -I",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Anti-Isometry Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similarity Map Ratio (relative residual + |\u03c3-scale\u00b2|/scale\u00b2)",
+    "note": "",
+    "max_error": 1.5642080834604827e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similarity Map Ratio Robustness (NaN rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Estimate Similarity Scale (|s-est|/s + |s\u00b2-est\u00b2|/s\u00b2)",
+    "note": "",
+    "max_error": 6.144661551604317e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "IsBivectorExp (det sign, \u2212I parity, reflection products)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Frame Rotation (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 7.752567755023668e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Frame Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Subspace Rotation (isometry + span-mapping error)",
+    "note": "",
+    "max_error": 1.303539247559023e-14,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Subspace Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Frame Rotation via Newton (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 5.144709034645881e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Frame Rotation via Newton (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Frame Rotation/Isometry (+ViaNewton) reconstruction (isometry variants were untested)",
+    "note": "",
+    "max_error": 3.3381261420235737e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Frame Rotation/Isometry (improper rotation rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Scalar & Pseudoscalar Construction",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Subspace & Vector Construction",
+    "note": "",
+    "max_error": 1.7525353158582696e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Hyperplane From Grassmann Normal",
+    "note": "",
+    "max_error": 5.828670879282072e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Bivector Subspace From Matrix Reconstruction",
+    "note": "",
+    "max_error": 1.0457034415039548e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similitude From Bivector Isometry Generator Matrix (\u2016R - exp(L)\u2016)",
+    "note": "",
+    "max_error": 3.01848114313978e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similitude From Isometry Matrix Roundtrip",
+    "note": "",
+    "max_error": 9.094121339119773e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Isometry Factorization Stress (improper, permutations, \u2212I, large angles; + parity)",
+    "note": "",
+    "max_error": 4.3017164875729134e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similitude From Similarity Matrix Extraction",
+    "note": "",
+    "max_error": 1.725264259791127e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similitude From Bivector Subspace (\u2016R - s\u00b7exp(C)\u2016)",
+    "note": "",
+    "max_error": 1.7417810771886418e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similitude From Bivector \u2014 angles up to 3.1 rad (worst case per trial)",
+    "note": "",
+    "max_error": 8.198529106217034e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Identity Similitude (\u2016R - scale\u00b7I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Bivector From Rotor Matrix Roundtrip (\u2016exp(log(R)) - R\u2016_F/\u221an)",
+    "note": "",
+    "max_error": 1.5570513036644817e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Bivector From Rotor Matrix (principal log recovers C, relative)",
+    "note": "",
+    "max_error": 1.7564107318744609e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Bivector From Rotor Similitude Roundtrip",
+    "note": "",
+    "max_error": 5.742906278065845e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Standard Eigenspaces (random maps: structure + residual)",
+    "note": "",
+    "max_error": 1.5533687402502835e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Standard Eigenspaces (defective map: structure + residual)",
+    "note": "",
+    "max_error": 2.3692156503728964e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Invariant Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 1.7253024650482915e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Invariant Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 1.4241485160824575e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Generalized Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 1.5519687529426126e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Generalized Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 1.3899243653988356e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "GA Text/LaTeX Export Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Inverse Pseudoscalar Weight (\u00b11)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Same-Metric Reflexivity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similarity Map Detection (2\u00b7I, s\u00b7Q accepted with \u03c3; random rejected)",
+    "note": "",
+    "max_error": 4.762482618243119e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Zero Scalar/Vector Subspaces",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Basis Subspaces Structure",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Subspace From Rows/Columns/Enumerable Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Subspace From Empty Dictionary",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Subspace From Blade Terms (Pl\u00fccker coordinates reproduced, all grades)",
+    "note": "",
+    "max_error": 4.94070015572747e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Bivector & Multivector Construction (coefficient deviations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Random Generators Dimension Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Random Generator Contracts (skew, orthogonal, RandomSimilitude; 10 = exception)",
+    "note": "",
+    "max_error": 1.9170347042586666e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Tolerances Validity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Vector From Double Array",
+    "note": "",
+    "max_error": 2.220446049250313e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Basis Subspace From Explicit Indices",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similitude With Explicit Reflection Normals (\u2016R - s\u00b7\u03a0H(n\u1d62)\u2016)",
+    "note": "",
+    "max_error": 1.082770243230608e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Rotation(plane, \u03b8) (vs plane rotation; zero angle; grade contract)",
+    "note": "",
+    "max_error": 1.0500056273625006e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Reflection(subspace) = 2\u00b7P_S \u2212 I (all grades)",
+    "note": "",
+    "max_error": 8.914159308062408e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Composite Rotation / Reflection (order F_last\u22efF_0, zero angle, empty-list contract)",
+    "note": "",
+    "max_error": 2.276710079215603e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "RandomSimilitudeWithLog (proper, orthogonal, count, scale; contracts)",
+    "note": "",
+    "max_error": 1.9524398831663324e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "SubspaceFromPoints (span of the points)",
+    "note": "",
+    "max_error": 9.739792517965566e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "GetAffineFlatAttitudeCenter (mean + attitude span)",
+    "note": "",
+    "max_error": 1.1347644401935142e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "GetAffineFlatNormalDistance (normal direction + signed distance)",
+    "note": "",
+    "max_error": 6.357676210333154e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "GetSubspaceSphere (circle and full sphere: center, radius, span)",
+    "note": "",
+    "max_error": 1.8016161346945102e-14,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Input Validation Contracts (unmet expectations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Kernel Determinism (bit mismatches vs documented lane order)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Cross-Representation: Grassmann vs Canonical/Sylvester/Witt (bit mismatches)",
+    "note": "",
+    "max_error": 30.0,
+    "display_tolerance": 1e-06,
+    "passed": false
+   },
+   {
+    "dimensions": 5,
+    "name": "Cross-Representation: decisions near thresholds (disagreements)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Cross-Representation: Sylvester exp and all logs (relative deviation)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   }
+  ],
+  "EuclideanSpaceAccuracyEvaluator": [
+   {
+    "dimensions": 2,
+    "name": "Metric Matrix Identity Structure (\u2016M - I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Metric Matrix Inverse (\u2016M\u00b7M\u207b\u00b9 - I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Metric Determinant Data (value / inverse / log)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Inner Product Formula (|\u27e8u,v\u27e9 - \u03a3u\u1d62v\u1d62|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Norm Squared Consistency (|\u2016v\u2016\u00b2 - \u27e8v,v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Distance Squared Formula (|d\u00b2 - \u27e8u-v,u-v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Distance/Norm Relation (|d-\u221ad\u00b2| + |\u2016v\u2016-\u221a\u2016v\u2016\u00b2|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Null Vector Detection (wrong decisions per trial)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Basis Vector Structure (max |e\u1d62\u2c7c - \u03b4\u1d62\u2c7c|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Basis Column Vectors Structure (max |M\u1d62\u2c7c - \u03b4|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Concatenate Bases Consistency (\u03a3|combined - subspace|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Metric-Weighted Vector (\u2016M\u00b7v - result\u2016\u2082)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Metric-Weighted Columns (\u2016M\u00b7B - result\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Metric Gram Matrix (\u2016G - B\u1d40MB\u2016_F)",
+    "note": "",
+    "max_error": 1.5700924586837752e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Reciprocal Frame (\u2016A\u1d40M\u00b7A_recip - I\u2016_F)",
+    "note": "",
+    "max_error": 1.255924003138568e-14,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Metric Orthonormality (\u2016Gram-I\u2016_F + predicate mismatch)",
+    "note": "",
+    "max_error": 7.379434555813742e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Align Bases (isometry + alignment + mapping error)",
+    "note": "",
+    "max_error": 3.2743056558900036e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Isometry Map (\u2016R\u1d40MR - M\u2016_F + predicate errors)",
+    "note": "",
+    "max_error": 3.164352107192744e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Isometry Map Rejection (false-positive rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Anti-Isometry Rejection of -I",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Anti-Isometry Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similarity Map Ratio (relative residual + |\u03c3-scale\u00b2|/scale\u00b2)",
+    "note": "",
+    "max_error": 1.0263659438712267e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similarity Map Ratio Robustness (NaN rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Estimate Similarity Scale (|s-est|/s + |s\u00b2-est\u00b2|/s\u00b2)",
+    "note": "",
+    "max_error": 5.892470492003562e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "IsBivectorExp (det sign, \u2212I parity, reflection products)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Frame Rotation (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 4.607770064516931e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Frame Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Subspace Rotation (isometry + span-mapping error)",
+    "note": "",
+    "max_error": 6.288507207086981e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Subspace Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Frame Rotation via Newton (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 2.023007030959028e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Frame Rotation via Newton (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Frame Rotation/Isometry (+ViaNewton) reconstruction (isometry variants were untested)",
+    "note": "",
+    "max_error": 1.1630640689975215e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Optimal Frame Rotation/Isometry (improper rotation rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Scalar & Pseudoscalar Construction",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Subspace & Vector Construction",
+    "note": "",
+    "max_error": 1.2552809026223397e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Hyperplane From Euclidean Normal",
+    "note": "",
+    "max_error": 1.7657243021459337e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Bivector Subspace From Matrix Reconstruction",
+    "note": "",
+    "max_error": 4.440892098500626e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similitude From Bivector Isometry Generator Matrix (\u2016R - exp(L)\u2016)",
+    "note": "",
+    "max_error": 7.768333063351632e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similitude From Isometry Matrix Roundtrip",
+    "note": "",
+    "max_error": 2.242025235105681e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Isometry Factorization Stress (improper, permutations, \u2212I, large angles; + parity)",
+    "note": "",
+    "max_error": 3.475129627108734e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similitude From Similarity Matrix Extraction",
+    "note": "",
+    "max_error": 5.38506857189241e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similitude From Bivector Subspace (\u2016R - s\u00b7exp(C)\u2016)",
+    "note": "",
+    "max_error": 1.6394151133656488e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similitude From Bivector \u2014 angles up to 3.1 rad (worst case per trial)",
+    "note": "",
+    "max_error": 1.2824878117884031e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Identity Similitude (\u2016R - scale\u00b7I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Bivector From Rotor Matrix Roundtrip (\u2016exp(log(R)) - R\u2016_F/\u221an)",
+    "note": "",
+    "max_error": 4.440892098500626e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Bivector From Rotor Matrix (principal log recovers C, relative)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Bivector From Rotor Similitude Roundtrip",
+    "note": "",
+    "max_error": 3.510833468576701e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Bivector \u2194 Generator Conversion (identity, symmetric part discarded, rotor log)",
+    "note": "",
+    "max_error": 1.5700924586837752e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Standard Eigenspaces (random maps: structure + residual)",
+    "note": "",
+    "max_error": 2.0581708661232869e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Standard Eigenspaces (defective map: structure + residual)",
+    "note": "",
+    "max_error": 2.2907879774377275e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Invariant Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 4.1971804357969006e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Invariant Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 3.040470972244059e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Generalized Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 3.806439670187867e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Generalized Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 4.2222851062599405e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Metric Coordinate Transform (L\u1d40L = M)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "GA Text/LaTeX Export Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Validity & Metric Matrix Item Accessors",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Metric Matrix Accessor Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Inverse Pseudoscalar Weight (\u00b11)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Same-Metric Reflexivity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similarity Map Detection (2\u00b7I, s\u00b7Q accepted with \u03c3; random rejected)",
+    "note": "",
+    "max_error": 4.2116435943001815e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Zero Scalar/Vector Subspaces",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Basis Subspaces Structure",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Subspace From Rows/Columns/Enumerable Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Subspace From Empty Dictionary",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Subspace From Blade Terms (Pl\u00fccker coordinates reproduced, all grades)",
+    "note": "",
+    "max_error": 8.206707576792275e-17,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Bivector & Multivector Construction (coefficient deviations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Random Generators Dimension Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Random Generator Contracts (skew, orthogonal, RandomSimilitude; 10 = exception)",
+    "note": "",
+    "max_error": 4.927663326860134e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Storage Kind Is Euclidean",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Tolerances Validity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Vector From Double Array",
+    "note": "",
+    "max_error": 2.220446049250313e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Basis Subspace From Explicit Indices",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Similitude With Explicit Reflection Normals (\u2016R - s\u00b7\u03a0H(n\u1d62)\u2016)",
+    "note": "",
+    "max_error": 1.1350565122790588e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Derived & Classification Properties Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Rotation(plane, \u03b8) (vs plane rotation; zero angle; grade contract)",
+    "note": "",
+    "max_error": 1.8791980060729193e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Reflection(subspace) = 2\u00b7P_S \u2212 I (all grades)",
+    "note": "",
+    "max_error": 1.3190045081362403e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Composite Rotation / Reflection (order F_last\u22efF_0, zero angle, empty-list contract)",
+    "note": "",
+    "max_error": 2.1112422953248055e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "RandomSimilitudeWithLog (proper, orthogonal, count, scale; contracts)",
+    "note": "",
+    "max_error": 3.7542659870211214e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "SubspaceFromPoints (span of the points)",
+    "note": "",
+    "max_error": 9.791203303311803e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "GetAffineFlatAttitudeCenter (mean + attitude span)",
+    "note": "",
+    "max_error": 7.581077015868176e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "GetAffineFlatNormalDistance (normal direction + signed distance)",
+    "note": "",
+    "max_error": 6.753546171288852e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "GetSubspaceSphere (circle and full sphere: center, radius, span)",
+    "note": "",
+    "max_error": 3.1124979024671053e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Input Validation Contracts (unmet expectations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Kernel Determinism (bit mismatches vs documented lane order)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Storage Paths: dense vs sparse (bit mismatches)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Storage Paths: generator dense vs sparse (relative deviation)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Cross-Representation: Euclidean vs Canonical/Sylvester/Witt (bit mismatches)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Cross-Representation: decisions near thresholds (disagreements)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 2,
+    "name": "Cross-Representation: Sylvester exp and all logs (relative deviation)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Metric Matrix Identity Structure (\u2016M - I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Metric Matrix Inverse (\u2016M\u00b7M\u207b\u00b9 - I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Metric Determinant Data (value / inverse / log)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Inner Product Formula (|\u27e8u,v\u27e9 - \u03a3u\u1d62v\u1d62|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Norm Squared Consistency (|\u2016v\u2016\u00b2 - \u27e8v,v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Distance Squared Formula (|d\u00b2 - \u27e8u-v,u-v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Distance/Norm Relation (|d-\u221ad\u00b2| + |\u2016v\u2016-\u221a\u2016v\u2016\u00b2|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Null Vector Detection (wrong decisions per trial)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Basis Vector Structure (max |e\u1d62\u2c7c - \u03b4\u1d62\u2c7c|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Basis Column Vectors Structure (max |M\u1d62\u2c7c - \u03b4|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Concatenate Bases Consistency (\u03a3|combined - subspace|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Metric-Weighted Vector (\u2016M\u00b7v - result\u2016\u2082)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Metric-Weighted Columns (\u2016M\u00b7B - result\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Metric Gram Matrix (\u2016G - B\u1d40MB\u2016_F)",
+    "note": "",
+    "max_error": 3.532708032038494e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Reciprocal Frame (\u2016A\u1d40M\u00b7A_recip - I\u2016_F)",
+    "note": "",
+    "max_error": 2.708526694249243e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Metric Orthonormality (\u2016Gram-I\u2016_F + predicate mismatch)",
+    "note": "",
+    "max_error": 1.4298560566962563e-13,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Align Bases (isometry + alignment + mapping error)",
+    "note": "",
+    "max_error": 4.242195835279973e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Isometry Map (\u2016R\u1d40MR - M\u2016_F + predicate errors)",
+    "note": "",
+    "max_error": 2.1367843656372477e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Isometry Map Rejection (false-positive rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Anti-Isometry Rejection of -I",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Anti-Isometry Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similarity Map Ratio (relative residual + |\u03c3-scale\u00b2|/scale\u00b2)",
+    "note": "",
+    "max_error": 1.1214933930975392e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similarity Map Ratio Robustness (NaN rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Estimate Similarity Scale (|s-est|/s + |s\u00b2-est\u00b2|/s\u00b2)",
+    "note": "",
+    "max_error": 3.9521394190411335e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "IsBivectorExp (det sign, \u2212I parity, reflection products)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Frame Rotation (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 6.255983595358392e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Frame Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Subspace Rotation (isometry + span-mapping error)",
+    "note": "",
+    "max_error": 5.303219380433677e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Subspace Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Frame Rotation via Newton (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 2.556948341545623e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Frame Rotation via Newton (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Frame Rotation/Isometry (+ViaNewton) reconstruction (isometry variants were untested)",
+    "note": "",
+    "max_error": 1.4333009018641474e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Optimal Frame Rotation/Isometry (improper rotation rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Scalar & Pseudoscalar Construction",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Subspace & Vector Construction",
+    "note": "",
+    "max_error": 1.8106227742282965e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Hyperplane From Euclidean Normal",
+    "note": "",
+    "max_error": 2.163424593734301e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Bivector Subspace From Matrix Reconstruction",
+    "note": "",
+    "max_error": 1.1999164498601671e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similitude From Bivector Isometry Generator Matrix (\u2016R - exp(L)\u2016)",
+    "note": "",
+    "max_error": 1.9150984828095527e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similitude From Isometry Matrix Roundtrip",
+    "note": "",
+    "max_error": 6.580801031179828e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Isometry Factorization Stress (improper, permutations, \u2212I, large angles; + parity)",
+    "note": "",
+    "max_error": 5.059641758304648e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similitude From Similarity Matrix Extraction",
+    "note": "",
+    "max_error": 9.35545459593271e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similitude From Bivector Subspace (\u2016R - s\u00b7exp(C)\u2016)",
+    "note": "",
+    "max_error": 1.3891536023785732e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similitude From Bivector \u2014 angles up to 3.1 rad (worst case per trial)",
+    "note": "",
+    "max_error": 9.427530358206258e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Identity Similitude (\u2016R - scale\u00b7I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Bivector From Rotor Matrix Roundtrip (\u2016exp(log(R)) - R\u2016_F/\u221an)",
+    "note": "",
+    "max_error": 6.84575016440293e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Bivector From Rotor Matrix (principal log recovers C, relative)",
+    "note": "",
+    "max_error": 8.233634315563858e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Bivector From Rotor Similitude Roundtrip",
+    "note": "",
+    "max_error": 2.024635595269873e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Bivector \u2194 Generator Conversion (identity, symmetric part discarded, rotor log)",
+    "note": "",
+    "max_error": 8.886119947416679e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Standard Eigenspaces (random maps: structure + residual)",
+    "note": "",
+    "max_error": 1.2139886789985826e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Standard Eigenspaces (defective map: structure + residual)",
+    "note": "",
+    "max_error": 1.2331290581777999e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Invariant Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 8.975201022758065e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Invariant Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 6.747693686423111e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Generalized Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 7.968720981436578e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Generalized Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 6.477952420377882e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Metric Coordinate Transform (L\u1d40L = M)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "GA Text/LaTeX Export Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Validity & Metric Matrix Item Accessors",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Metric Matrix Accessor Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Inverse Pseudoscalar Weight (\u00b11)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Same-Metric Reflexivity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similarity Map Detection (2\u00b7I, s\u00b7Q accepted with \u03c3; random rejected)",
+    "note": "",
+    "max_error": 4.143115452716517e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Zero Scalar/Vector Subspaces",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Basis Subspaces Structure",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Subspace From Rows/Columns/Enumerable Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Subspace From Empty Dictionary",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Subspace From Blade Terms (Pl\u00fccker coordinates reproduced, all grades)",
+    "note": "",
+    "max_error": 5.301338603568562e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Bivector & Multivector Construction (coefficient deviations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Random Generators Dimension Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Random Generator Contracts (skew, orthogonal, RandomSimilitude; 10 = exception)",
+    "note": "",
+    "max_error": 7.863683737025993e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Storage Kind Is Euclidean",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Tolerances Validity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Vector From Double Array",
+    "note": "",
+    "max_error": 2.220446049250313e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Basis Subspace From Explicit Indices",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Similitude With Explicit Reflection Normals (\u2016R - s\u00b7\u03a0H(n\u1d62)\u2016)",
+    "note": "",
+    "max_error": 1.153171302722795e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Derived & Classification Properties Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Rotation(plane, \u03b8) (vs plane rotation; zero angle; grade contract)",
+    "note": "",
+    "max_error": 1.2917244792081505e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Reflection(subspace) = 2\u00b7P_S \u2212 I (all grades)",
+    "note": "",
+    "max_error": 9.251719168883214e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Composite Rotation / Reflection (order F_last\u22efF_0, zero angle, empty-list contract)",
+    "note": "",
+    "max_error": 1.941206681154606e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "RandomSimilitudeWithLog (proper, orthogonal, count, scale; contracts)",
+    "note": "",
+    "max_error": 2.0946702510526683e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "SubspaceFromPoints (span of the points)",
+    "note": "",
+    "max_error": 8.241022944296189e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "GetAffineFlatAttitudeCenter (mean + attitude span)",
+    "note": "",
+    "max_error": 1.076530592700354e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "GetAffineFlatNormalDistance (normal direction + signed distance)",
+    "note": "",
+    "max_error": 5.673060961660436e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "GetSubspaceSphere (circle and full sphere: center, radius, span)",
+    "note": "",
+    "max_error": 7.202393913202539e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Input Validation Contracts (unmet expectations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Kernel Determinism (bit mismatches vs documented lane order)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Storage Paths: dense vs sparse (bit mismatches)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Storage Paths: generator dense vs sparse (relative deviation)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Cross-Representation: Euclidean vs Canonical/Sylvester/Witt (bit mismatches)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Cross-Representation: decisions near thresholds (disagreements)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 3,
+    "name": "Cross-Representation: Sylvester exp and all logs (relative deviation)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Metric Matrix Identity Structure (\u2016M - I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Metric Matrix Inverse (\u2016M\u00b7M\u207b\u00b9 - I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Metric Determinant Data (value / inverse / log)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Inner Product Formula (|\u27e8u,v\u27e9 - \u03a3u\u1d62v\u1d62|)",
+    "note": "",
+    "max_error": 2.220446049250313e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Norm Squared Consistency (|\u2016v\u2016\u00b2 - \u27e8v,v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Distance Squared Formula (|d\u00b2 - \u27e8u-v,u-v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Distance/Norm Relation (|d-\u221ad\u00b2| + |\u2016v\u2016-\u221a\u2016v\u2016\u00b2|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Null Vector Detection (wrong decisions per trial)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Basis Vector Structure (max |e\u1d62\u2c7c - \u03b4\u1d62\u2c7c|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Basis Column Vectors Structure (max |M\u1d62\u2c7c - \u03b4|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Concatenate Bases Consistency (\u03a3|combined - subspace|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Metric-Weighted Vector (\u2016M\u00b7v - result\u2016\u2082)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Metric-Weighted Columns (\u2016M\u00b7B - result\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Metric Gram Matrix (\u2016G - B\u1d40MB\u2016_F)",
+    "note": "",
+    "max_error": 6.131407058289218e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Reciprocal Frame (\u2016A\u1d40M\u00b7A_recip - I\u2016_F)",
+    "note": "",
+    "max_error": 6.270787698391788e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Metric Orthonormality (\u2016Gram-I\u2016_F + predicate mismatch)",
+    "note": "",
+    "max_error": 1.1775693440128313e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Align Bases (isometry + alignment + mapping error)",
+    "note": "",
+    "max_error": 5.177915465685417e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Isometry Map (\u2016R\u1d40MR - M\u2016_F + predicate errors)",
+    "note": "",
+    "max_error": 2.6031738238597108e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Isometry Map Rejection (false-positive rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Anti-Isometry Rejection of -I",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Anti-Isometry Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similarity Map Ratio (relative residual + |\u03c3-scale\u00b2|/scale\u00b2)",
+    "note": "",
+    "max_error": 1.3205079639454472e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similarity Map Ratio Robustness (NaN rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Estimate Similarity Scale (|s-est|/s + |s\u00b2-est\u00b2|/s\u00b2)",
+    "note": "",
+    "max_error": 7.099567714003665e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "IsBivectorExp (det sign, \u2212I parity, reflection products)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Frame Rotation (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 6.595543164572849e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Frame Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Subspace Rotation (isometry + span-mapping error)",
+    "note": "",
+    "max_error": 1.4321638465889703e-14,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Subspace Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Frame Rotation via Newton (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 2.8906285233926482e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Frame Rotation via Newton (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Frame Rotation/Isometry (+ViaNewton) reconstruction (isometry variants were untested)",
+    "note": "",
+    "max_error": 1.494029024075256e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Optimal Frame Rotation/Isometry (improper rotation rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Scalar & Pseudoscalar Construction",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Subspace & Vector Construction",
+    "note": "",
+    "max_error": 2.4927477118225524e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Hyperplane From Euclidean Normal",
+    "note": "",
+    "max_error": 3.3306690738754696e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Bivector Subspace From Matrix Reconstruction",
+    "note": "",
+    "max_error": 1.2131001531706484e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similitude From Bivector Isometry Generator Matrix (\u2016R - exp(L)\u2016)",
+    "note": "",
+    "max_error": 2.227393353599549e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similitude From Isometry Matrix Roundtrip",
+    "note": "",
+    "max_error": 1.3998704648521812e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Isometry Factorization Stress (improper, permutations, \u2212I, large angles; + parity)",
+    "note": "",
+    "max_error": 5.340517005601784e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similitude From Similarity Matrix Extraction",
+    "note": "",
+    "max_error": 1.4904252527817463e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similitude From Bivector Subspace (\u2016R - s\u00b7exp(C)\u2016)",
+    "note": "",
+    "max_error": 1.9729987435424715e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similitude From Bivector \u2014 angles up to 3.1 rad (worst case per trial)",
+    "note": "",
+    "max_error": 1.2962537282957962e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Identity Similitude (\u2016R - scale\u00b7I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Bivector From Rotor Matrix Roundtrip (\u2016exp(log(R)) - R\u2016_F/\u221an)",
+    "note": "",
+    "max_error": 1.2678063666573761e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Bivector From Rotor Matrix (principal log recovers C, relative)",
+    "note": "",
+    "max_error": 2.4161702852710095e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Bivector From Rotor Similitude Roundtrip",
+    "note": "",
+    "max_error": 3.2682116626025937e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Bivector \u2194 Generator Conversion (identity, symmetric part discarded, rotor log)",
+    "note": "",
+    "max_error": 1.278049045932691e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Standard Eigenspaces (random maps: structure + residual)",
+    "note": "",
+    "max_error": 1.8368686008107878e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Standard Eigenspaces (defective map: structure + residual)",
+    "note": "",
+    "max_error": 2.0366711836172994e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Invariant Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 1.3742665674731047e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Invariant Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 1.138515504720301e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Generalized Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 1.3280301324960012e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Generalized Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 1.2227428901470185e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Metric Coordinate Transform (L\u1d40L = M)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "GA Text/LaTeX Export Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Validity & Metric Matrix Item Accessors",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Metric Matrix Accessor Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Inverse Pseudoscalar Weight (\u00b11)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Same-Metric Reflexivity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similarity Map Detection (2\u00b7I, s\u00b7Q accepted with \u03c3; random rejected)",
+    "note": "",
+    "max_error": 3.4375350287854676e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Zero Scalar/Vector Subspaces",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Basis Subspaces Structure",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Subspace From Rows/Columns/Enumerable Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Subspace From Empty Dictionary",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Subspace From Blade Terms (Pl\u00fccker coordinates reproduced, all grades)",
+    "note": "",
+    "max_error": 3.296477667290772e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Bivector & Multivector Construction (coefficient deviations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Random Generators Dimension Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Random Generator Contracts (skew, orthogonal, RandomSimilitude; 10 = exception)",
+    "note": "",
+    "max_error": 1.2704640017724622e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Storage Kind Is Euclidean",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Tolerances Validity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Vector From Double Array",
+    "note": "",
+    "max_error": 2.220446049250313e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Basis Subspace From Explicit Indices",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Similitude With Explicit Reflection Normals (\u2016R - s\u00b7\u03a0H(n\u1d62)\u2016)",
+    "note": "",
+    "max_error": 1.3123437427354537e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Derived & Classification Properties Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Rotation(plane, \u03b8) (vs plane rotation; zero angle; grade contract)",
+    "note": "",
+    "max_error": 9.251427618380703e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Reflection(subspace) = 2\u00b7P_S \u2212 I (all grades)",
+    "note": "",
+    "max_error": 1.2799552939613207e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Composite Rotation / Reflection (order F_last\u22efF_0, zero angle, empty-list contract)",
+    "note": "",
+    "max_error": 1.967033499608315e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "RandomSimilitudeWithLog (proper, orthogonal, count, scale; contracts)",
+    "note": "",
+    "max_error": 2.760043607963175e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "SubspaceFromPoints (span of the points)",
+    "note": "",
+    "max_error": 1.0751822083033655e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "GetAffineFlatAttitudeCenter (mean + attitude span)",
+    "note": "",
+    "max_error": 1.3913103616530348e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "GetAffineFlatNormalDistance (normal direction + signed distance)",
+    "note": "",
+    "max_error": 5.808040725525489e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "GetSubspaceSphere (circle and full sphere: center, radius, span)",
+    "note": "",
+    "max_error": 5.12860021546956e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Input Validation Contracts (unmet expectations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Kernel Determinism (bit mismatches vs documented lane order)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Storage Paths: dense vs sparse (bit mismatches)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Storage Paths: generator dense vs sparse (relative deviation)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Cross-Representation: Euclidean vs Canonical/Sylvester/Witt (bit mismatches)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Cross-Representation: decisions near thresholds (disagreements)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 4,
+    "name": "Cross-Representation: Sylvester exp and all logs (relative deviation)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Metric Matrix Identity Structure (\u2016M - I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Metric Matrix Inverse (\u2016M\u00b7M\u207b\u00b9 - I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Metric Determinant Data (value / inverse / log)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Inner Product Formula (|\u27e8u,v\u27e9 - \u03a3u\u1d62v\u1d62|)",
+    "note": "",
+    "max_error": 4.440892098500626e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Norm Squared Consistency (|\u2016v\u2016\u00b2 - \u27e8v,v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Distance Squared Formula (|d\u00b2 - \u27e8u-v,u-v\u27e9|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Distance/Norm Relation (|d-\u221ad\u00b2| + |\u2016v\u2016-\u221a\u2016v\u2016\u00b2|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Null Vector Detection (wrong decisions per trial)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Basis Vector Structure (max |e\u1d62\u2c7c - \u03b4\u1d62\u2c7c|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Basis Column Vectors Structure (max |M\u1d62\u2c7c - \u03b4|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Concatenate Bases Consistency (\u03a3|combined - subspace|)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Metric-Weighted Vector (\u2016M\u00b7v - result\u2016\u2082)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Metric-Weighted Columns (\u2016M\u00b7B - result\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Metric Gram Matrix (\u2016G - B\u1d40MB\u2016_F)",
+    "note": "",
+    "max_error": 6.392826715929123e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Reciprocal Frame (\u2016A\u1d40M\u00b7A_recip - I\u2016_F)",
+    "note": "",
+    "max_error": 2.8567293335972044e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Metric Orthonormality (\u2016Gram-I\u2016_F + predicate mismatch)",
+    "note": "",
+    "max_error": 6.631092522563011e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Align Bases (isometry + alignment + mapping error)",
+    "note": "",
+    "max_error": 5.843925615897093e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Isometry Map (\u2016R\u1d40MR - M\u2016_F + predicate errors)",
+    "note": "",
+    "max_error": 5.486704254845077e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Isometry Map Rejection (false-positive rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Anti-Isometry Rejection of -I",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Anti-Isometry Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similarity Map Ratio (relative residual + |\u03c3-scale\u00b2|/scale\u00b2)",
+    "note": "",
+    "max_error": 1.4119298899428441e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similarity Map Ratio Robustness (NaN rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Estimate Similarity Scale (|s-est|/s + |s\u00b2-est\u00b2|/s\u00b2)",
+    "note": "",
+    "max_error": 6.144661551604317e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "IsBivectorExp (det sign, \u2212I parity, reflection products)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Frame Rotation (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 7.752567755023668e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Frame Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Subspace Rotation (isometry + span-mapping error)",
+    "note": "",
+    "max_error": 7.766761467563152e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Subspace Rotation (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Frame Rotation via Newton (isometry + reconstruction error)",
+    "note": "",
+    "max_error": 5.144709034645881e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Frame Rotation via Newton (improper result rate, det \u2264 0)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Frame Rotation/Isometry (+ViaNewton) reconstruction (isometry variants were untested)",
+    "note": "",
+    "max_error": 3.3381261420235737e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Optimal Frame Rotation/Isometry (improper rotation rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Scalar & Pseudoscalar Construction",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Subspace & Vector Construction",
+    "note": "",
+    "max_error": 1.7525353158582696e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Hyperplane From Euclidean Normal",
+    "note": "",
+    "max_error": 5.828670879282072e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Bivector Subspace From Matrix Reconstruction",
+    "note": "",
+    "max_error": 1.0457034415039548e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similitude From Bivector Isometry Generator Matrix (\u2016R - exp(L)\u2016)",
+    "note": "",
+    "max_error": 3.01848114313978e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similitude From Isometry Matrix Roundtrip",
+    "note": "",
+    "max_error": 9.094121339119773e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Isometry Factorization Stress (improper, permutations, \u2212I, large angles; + parity)",
+    "note": "",
+    "max_error": 4.3017164875729134e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similitude From Similarity Matrix Extraction",
+    "note": "",
+    "max_error": 1.7368396713472522e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similitude From Bivector Subspace (\u2016R - s\u00b7exp(C)\u2016)",
+    "note": "",
+    "max_error": 1.795974460261042e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similitude From Bivector \u2014 angles up to 3.1 rad (worst case per trial)",
+    "note": "",
+    "max_error": 8.198529106217034e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Identity Similitude (\u2016R - scale\u00b7I\u2016_F)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Bivector From Rotor Matrix Roundtrip (\u2016exp(log(R)) - R\u2016_F/\u221an)",
+    "note": "",
+    "max_error": 1.5570513036644817e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Bivector From Rotor Matrix (principal log recovers C, relative)",
+    "note": "",
+    "max_error": 1.7564107318744609e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Bivector From Rotor Similitude Roundtrip",
+    "note": "",
+    "max_error": 6.664069777143006e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Bivector \u2194 Generator Conversion (identity, symmetric part discarded, rotor log)",
+    "note": "",
+    "max_error": 3.3746548852476672e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Standard Eigenspaces (random maps: structure + residual)",
+    "note": "",
+    "max_error": 2.1971572115127344e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Standard Eigenspaces (defective map: structure + residual)",
+    "note": "",
+    "max_error": 2.7757664674866777e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Invariant Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 1.5519687529426126e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Invariant Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 1.3899243653988356e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Generalized Eigenspaces (random maps: structure + invariance)",
+    "note": "",
+    "max_error": 1.4565224732434669e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Generalized Eigenspaces (defective map: structure + invariance)",
+    "note": "",
+    "max_error": 1.4769568909174117e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Metric Coordinate Transform (L\u1d40L = M)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "GA Text/LaTeX Export Robustness (exception rate)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Validity & Metric Matrix Item Accessors",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Metric Matrix Accessor Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Inverse Pseudoscalar Weight (\u00b11)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Same-Metric Reflexivity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similarity Map Detection (2\u00b7I, s\u00b7Q accepted with \u03c3; random rejected)",
+    "note": "",
+    "max_error": 5.321304319900143e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Zero Scalar/Vector Subspaces",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Basis Subspaces Structure",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Subspace From Rows/Columns/Enumerable Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Subspace From Empty Dictionary",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Subspace From Blade Terms (Pl\u00fccker coordinates reproduced, all grades)",
+    "note": "",
+    "max_error": 6.890784894003603e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Bivector & Multivector Construction (coefficient deviations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Random Generators Dimension Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Random Generator Contracts (skew, orthogonal, RandomSimilitude; 10 = exception)",
+    "note": "",
+    "max_error": 2.00431754348462e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Storage Kind Is Euclidean",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Tolerances Validity",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Vector From Double Array",
+    "note": "",
+    "max_error": 2.220446049250313e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Basis Subspace From Explicit Indices",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Similitude With Explicit Reflection Normals (\u2016R - s\u00b7\u03a0H(n\u1d62)\u2016)",
+    "note": "",
+    "max_error": 1.2810221115364116e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Derived & Classification Properties Consistency",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Rotation(plane, \u03b8) (vs plane rotation; zero angle; grade contract)",
+    "note": "",
+    "max_error": 1.107356103872057e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Reflection(subspace) = 2\u00b7P_S \u2212 I (all grades)",
+    "note": "",
+    "max_error": 1.25229742919486e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Composite Rotation / Reflection (order F_last\u22efF_0, zero angle, empty-list contract)",
+    "note": "",
+    "max_error": 2.0734910677670057e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "RandomSimilitudeWithLog (proper, orthogonal, count, scale; contracts)",
+    "note": "",
+    "max_error": 2.3140100653540227e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "SubspaceFromPoints (span of the points)",
+    "note": "",
+    "max_error": 1.0041295678092312e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "GetAffineFlatAttitudeCenter (mean + attitude span)",
+    "note": "",
+    "max_error": 1.1347644401935142e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "GetAffineFlatNormalDistance (normal direction + signed distance)",
+    "note": "",
+    "max_error": 6.357676210333154e-16,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "GetSubspaceSphere (circle and full sphere: center, radius, span)",
+    "note": "",
+    "max_error": 6.889219529555388e-15,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Input Validation Contracts (unmet expectations)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Kernel Determinism (bit mismatches vs documented lane order)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Storage Paths: dense vs sparse (bit mismatches)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Storage Paths: generator dense vs sparse (relative deviation)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Cross-Representation: Euclidean vs Canonical/Sylvester/Witt (bit mismatches)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Cross-Representation: decisions near thresholds (disagreements)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   },
+   {
+    "dimensions": 5,
+    "name": "Cross-Representation: Sylvester exp and all logs (relative deviation)",
+    "note": "",
+    "max_error": 0.0,
+    "display_tolerance": 1e-06,
+    "passed": true
+   }
+  ]
+ },
+ "spaces": {
+  "canonical": [
+   "Euclidean",
+   "Euclidean",
+   "Euclidean",
+   "Euclidean",
+   "Euclidean",
+   "Euclidean",
+   "AntiEuclidean",
+   "AntiEuclidean",
+   "AntiEuclidean",
+   "AntiEuclidean",
+   "AntiEuclidean",
+   "AntiEuclidean",
+   "Minkowski",
+   "Minkowski",
+   "Minkowski",
+   "Minkowski",
+   "Minkowski",
+   "Lorentzian",
+   "Lorentzian",
+   "Lorentzian",
+   "Lorentzian",
+   "Lorentzian",
+   "Witt-ordered(2,2)",
+   "Witt-ordered(2,3)",
+   "Witt-ordered(3,3)",
+   "Witt-ordered(3,4)",
+   "Random Indefinite",
+   "Random Indefinite",
+   "Random Indefinite",
+   "Random Indefinite",
+   "Galilean",
+   "Galilean",
+   "Galilean",
+   "Galilean",
+   "Galilean",
+   "PGA-like (radical first)",
+   "PGA-like (radical first)",
+   "PGA-like (radical first)",
+   "PGA-like (radical first)",
+   "PGA-like (radical first)",
+   "Degenerate",
+   "Degenerate",
+   "Degenerate",
+   "Degenerate",
+   "Degenerate",
+   "Degenerate Indefinite",
+   "Degenerate Indefinite",
+   "Degenerate Indefinite",
+   "Degenerate Indefinite",
+   "Witt-ordered(2,2,1)",
+   "Witt-ordered(2,2,2)",
+   "Witt-ordered(3,3,1)"
+  ],
+  "witt": [
+   "Euclidean",
+   "Euclidean",
+   "Euclidean",
+   "Euclidean",
+   "Euclidean",
+   "Euclidean",
+   "Euclidean",
+   "AntiEuclidean Witt(0,2)",
+   "AntiEuclidean Witt(0,3)",
+   "AntiEuclidean Witt(0,4)",
+   "AntiEuclidean Witt(0,5)",
+   "AntiEuclidean Witt(0,6)",
+   "AntiEuclidean Witt(0,7)",
+   "AntiEuclidean Witt(0,8)",
+   "Minkowski",
+   "Minkowski",
+   "Minkowski",
+   "Minkowski",
+   "Minkowski",
+   "Minkowski",
+   "Minkowski",
+   "Lorentzian Witt(1,2)",
+   "Lorentzian Witt(1,3)",
+   "Lorentzian Witt(1,4)",
+   "Lorentzian Witt(1,5)",
+   "Lorentzian Witt(1,6)",
+   "Lorentzian Witt(1,7)",
+   "Split Witt(1,1)",
+   "Split Witt(2,2)",
+   "Split Witt(3,3)",
+   "Split Witt(4,4)",
+   "Witt(3,2)",
+   "Witt(2,3)",
+   "Witt(4,2)",
+   "Witt(2,4)",
+   "Witt(5,2)",
+   "Witt(2,5)",
+   "Witt(6,2)",
+   "Witt(2,6)",
+   "Witt(4,3)",
+   "Witt(5,3)"
+  ],
+  "sylvester": {
+   "n2": [
+    "Euclidean",
+    "Anti-Euclidean",
+    "Scaled Diagonal (positive definite)",
+    "Rotated Euclidean (M = I, dense frame)",
+    "Dense Positive Definite",
+    "Dense Negative Definite",
+    "Witt Null Pairs (1 pairs, from matrix)",
+    "Dense Positive Definite (from matrix)",
+    "Ill-Conditioned Positive Definite (\u03ba = 1e3)"
+   ],
+   "n3": [
+    "Euclidean",
+    "Anti-Euclidean",
+    "Minkowski",
+    "Lorentzian",
+    "Galilean",
+    "Random Signature (diagonal)",
+    "Scaled Diagonal (positive definite)",
+    "Scaled Diagonal (indefinite 1,2)",
+    "Rotated Euclidean (M = I, dense frame)",
+    "Dense Positive Definite",
+    "Dense Negative Definite",
+    "Dense Minkowski",
+    "Permuted Minkowski (diag(-1,+1,\u2026,+1))",
+    "Dense Galilean",
+    "Witt Null Pairs (1 pairs, from matrix)",
+    "Dense Positive Definite (from matrix)",
+    "Dense Indefinite (from matrix)",
+    "Dense Degenerate (from matrix)",
+    "Ill-Conditioned Positive Definite (\u03ba = 1e3)",
+    "Ill-Conditioned Minkowski (\u03ba = 1e3)",
+    "Small-Scale Minkowski (\u2016M\u2016 ~ 1e-2)",
+    "Large-Scale Minkowski (\u2016M\u2016 ~ 1e2)"
+   ],
+   "n4": [
+    "Euclidean",
+    "Anti-Euclidean",
+    "Minkowski",
+    "Lorentzian",
+    "Galilean",
+    "Random Signature (diagonal)",
+    "Scaled Diagonal (positive definite)",
+    "Scaled Diagonal (indefinite 3,1)",
+    "Rotated Euclidean (M = I, dense frame)",
+    "Dense Positive Definite",
+    "Dense Negative Definite",
+    "Dense Minkowski",
+    "Permuted Minkowski (diag(-1,+1,\u2026,+1))",
+    "Dense Galilean",
+    "Dense Indefinite (2,2)",
+    "Dense Degenerate Indefinite (2,1,1)",
+    "Witt Null Pairs (2 pairs, from matrix)",
+    "Conformal Null Basis (e0, einf; from matrix)",
+    "Dense Positive Definite (from matrix)",
+    "Dense Indefinite (from matrix)",
+    "Dense Degenerate (from matrix)",
+    "Ill-Conditioned Positive Definite (\u03ba = 1e3)",
+    "Ill-Conditioned Minkowski (\u03ba = 1e3)",
+    "Small-Scale Minkowski (\u2016M\u2016 ~ 1e-2)",
+    "Large-Scale Minkowski (\u2016M\u2016 ~ 1e2)"
+   ],
+   "n5": [
+    "Euclidean",
+    "Anti-Euclidean",
+    "Minkowski",
+    "Lorentzian",
+    "Galilean",
+    "Random Signature (diagonal)",
+    "Scaled Diagonal (positive definite)",
+    "Scaled Diagonal (indefinite 1,4)",
+    "Rotated Euclidean (M = I, dense frame)",
+    "Dense Positive Definite",
+    "Dense Negative Definite",
+    "Dense Minkowski",
+    "Permuted Minkowski (diag(-1,+1,\u2026,+1))",
+    "Dense Galilean",
+    "Dense Indefinite (3,2)",
+    "Dense Degenerate Indefinite (2,2,1)",
+    "Witt Null Pairs (2 pairs, from matrix)",
+    "Conformal Null Basis (e0, einf; from matrix)",
+    "Dense Positive Definite (from matrix)",
+    "Dense Indefinite (from matrix)",
+    "Dense Degenerate (from matrix)",
+    "Ill-Conditioned Positive Definite (\u03ba = 1e3)",
+    "Ill-Conditioned Minkowski (\u03ba = 1e3)",
+    "Small-Scale Minkowski (\u2016M\u2016 ~ 1e-2)",
+    "Large-Scale Minkowski (\u2016M\u2016 ~ 1e2)"
+   ]
+  }
+ }
+}

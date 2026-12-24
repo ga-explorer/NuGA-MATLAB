@@ -1,0 +1,6817 @@
+{
+ "spaces": {
+  "trials": 5,
+  "seed": 42,
+  "min": 2,
+  "max": 4,
+  "evaluators": [
+   {
+    "name": "Euclidean",
+    "dims": 2,
+    "p": 2,
+    "q": 0,
+    "rows": [
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Witt Layout / Hadamard Consistency [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Canonical]",
+      "max": 5.675435947014797e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Sylvester]",
+      "max": 5.675435947014797e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Witt ref]",
+      "max": 5.675435947014797e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Canonical]",
+      "max": 1.481528410914769e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Sylvester]",
+      "max": 1.481528410914769e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 1.041481514324134e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 1.041481514324134e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Canonical]",
+      "max": 3.7096921416682807e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Sylvester]",
+      "max": 3.71534850136601e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Canonical]",
+      "max": 1.582180923920414e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Sylvester]",
+      "max": 1.582180923920414e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Witt ref]",
+      "max": 1.582180923920414e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Base-Space Maps & Metric Orthogonalisation vs Hadamard Transport [Sylvester]",
+      "max": 4.187901867314171e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "Euclidean",
+    "dims": 3,
+    "p": 3,
+    "q": 0,
+    "rows": [
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Witt Layout / Hadamard Consistency [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Canonical]",
+      "max": 9.004042364940817e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Sylvester]",
+      "max": 9.004042364940817e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Witt ref]",
+      "max": 9.004042364940817e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Canonical]",
+      "max": 1.8811767209532798e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Sylvester]",
+      "max": 1.8811767209532798e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 1.9613721896286518e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 1.9613721896286518e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Canonical]",
+      "max": 3.8683299751407547e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Sylvester]",
+      "max": 4.1281586279452484e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Canonical]",
+      "max": 1.3100537863263867e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Sylvester]",
+      "max": 1.3100537863263867e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Witt ref]",
+      "max": 1.3100537863263867e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Base-Space Maps & Metric Orthogonalisation vs Hadamard Transport [Sylvester]",
+      "max": 4.167068745885398e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "Euclidean",
+    "dims": 4,
+    "p": 4,
+    "q": 0,
+    "rows": [
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Witt Layout / Hadamard Consistency [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Canonical]",
+      "max": 6.731534764269475e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Sylvester]",
+      "max": 6.731534764269475e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Witt ref]",
+      "max": 6.731534764269475e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Canonical]",
+      "max": 2.232593267606031e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Sylvester]",
+      "max": 2.232593267606031e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 1.0780177075815877e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 1.0780177075815877e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Canonical]",
+      "max": 5.523229407788148e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Sylvester]",
+      "max": 7.752213014327137e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Canonical]",
+      "max": 1.2432313896288042e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Sylvester]",
+      "max": 1.2432313896288042e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Witt ref]",
+      "max": 1.2432313896288042e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Base-Space Maps & Metric Orthogonalisation vs Hadamard Transport [Sylvester]",
+      "max": 2.5136602200693116e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "AntiEuclidean Witt(0,2)",
+    "dims": 2,
+    "p": 0,
+    "q": 2,
+    "rows": [
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Witt Layout / Hadamard Consistency [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Canonical]",
+      "max": 5.675435947014797e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Sylvester]",
+      "max": 5.675435947014797e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Witt ref]",
+      "max": 5.675435947014797e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Canonical]",
+      "max": 1.2008297171172269e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Sylvester]",
+      "max": 1.2008297171172269e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 7.021666937153402e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 7.021666937153402e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Canonical]",
+      "max": 3.2312511203151057e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Sylvester]",
+      "max": 3.9360147540934895e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Canonical]",
+      "max": 2.2449555009349703e-17,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Sylvester]",
+      "max": 2.2449555009349703e-17,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Witt ref]",
+      "max": 2.2449555009349703e-17,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Base-Space Maps & Metric Orthogonalisation vs Hadamard Transport [Sylvester]",
+      "max": 1.635527165834295e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "AntiEuclidean Witt(0,3)",
+    "dims": 3,
+    "p": 0,
+    "q": 3,
+    "rows": [
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Witt Layout / Hadamard Consistency [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Canonical]",
+      "max": 9.004042364940817e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Sylvester]",
+      "max": 9.004042364940817e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Witt ref]",
+      "max": 9.004042364940817e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Canonical]",
+      "max": 8.227880511430055e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Sylvester]",
+      "max": 8.227880511430055e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 8.671119018262734e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 8.671119018262734e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Canonical]",
+      "max": 4.0279714296328616e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Sylvester]",
+      "max": 6.166118463069838e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Canonical]",
+      "max": 7.808453351759551e-17,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Sylvester]",
+      "max": 7.808453351759551e-17,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Witt ref]",
+      "max": 7.808453351759551e-17,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Base-Space Maps & Metric Orthogonalisation vs Hadamard Transport [Sylvester]",
+      "max": 5.446207099518247e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "AntiEuclidean Witt(0,4)",
+    "dims": 4,
+    "p": 0,
+    "q": 4,
+    "rows": [
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Witt Layout / Hadamard Consistency [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Canonical]",
+      "max": 6.731534764269475e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Sylvester]",
+      "max": 6.731534764269475e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Witt ref]",
+      "max": 6.731534764269475e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Canonical]",
+      "max": 2.623955762579932e-13,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Sylvester]",
+      "max": 2.623955762579932e-13,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 8.3820000221454525e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 8.3820000221454525e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Canonical]",
+      "max": 7.750944904410301e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Sylvester]",
+      "max": 5.333211991847404e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Canonical]",
+      "max": 1.176187102503173e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Sylvester]",
+      "max": 1.176187102503173e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Witt ref]",
+      "max": 1.176187102503173e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Base-Space Maps & Metric Orthogonalisation vs Hadamard Transport [Sylvester]",
+      "max": 6.081722727051233e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "Minkowski",
+    "dims": 2,
+    "p": 1,
+    "q": 1,
+    "rows": [
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Canonical]",
+      "max": 1.6477639811835657e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Sylvester]",
+      "max": 1.9984014443252818e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Witt Layout / Hadamard Consistency [Witt ref]",
+      "max": 4.000000000000001,
+      "tol": 1e-07,
+      "passed": false
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Canonical]",
+      "max": 1.0310541445504474e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Sylvester]",
+      "max": 1.2655699001197634e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Witt ref]",
+      "max": 3.925231146709438e-17,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Canonical]",
+      "max": 6.036216876074672e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Sylvester]",
+      "max": 2.199780431333335e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Canonical]",
+      "max": 1.0168231850432663e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Sylvester]",
+      "max": 4.647440404394317e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Canonical]",
+      "max": 3.399629597848108e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Sylvester]",
+      "max": 1.1444526011027355e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Canonical]",
+      "max": 6.39051576792991e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Sylvester]",
+      "max": 5.73701927617654e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 4.264971879719219e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 1.1430445635548513e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 1.7554167342883506e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Canonical]",
+      "max": 2.5316840215447417e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 7.065416064076988e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Canonical]",
+      "max": 3.5283724098996326e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 3.1360845909854887e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Canonical]",
+      "max": 1.1088274358726105e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Sylvester]",
+      "max": 1.0226455175948648e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Canonical]",
+      "max": 2.421809447060571e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Canonical]",
+      "max": 2.42345271090192e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Sylvester]",
+      "max": 5.81088167040943e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Canonical]",
+      "max": 5.768888059150691e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Sylvester]",
+      "max": 2.482534153247273e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Witt ref]",
+      "max": 2.558937633260451e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Base-Space Maps & Metric Orthogonalisation vs Hadamard Transport [Sylvester]",
+      "max": 2.961302400415622e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 1
+   },
+   {
+    "name": "Minkowski",
+    "dims": 3,
+    "p": 2,
+    "q": 1,
+    "rows": [
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Canonical]",
+      "max": 1.5240354925476206e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Sylvester]",
+      "max": 1.753925779183509e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Witt Layout / Hadamard Consistency [Witt ref]",
+      "max": 4.000000000000001,
+      "tol": 1e-07,
+      "passed": false
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Canonical]",
+      "max": 1.3050068647064028e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Sylvester]",
+      "max": 3.6426944919930367e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Witt ref]",
+      "max": 2.0108442585421579e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Canonical]",
+      "max": 3.377442021270931e-10,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Sylvester]",
+      "max": 1.5862596837836646e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Canonical]",
+      "max": 3.443008153554133e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Sylvester]",
+      "max": 8.501289209316349e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Canonical]",
+      "max": 1.2452120543516271e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Sylvester]",
+      "max": 7.394544617257169e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Canonical]",
+      "max": 5.947770701447057e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Sylvester]",
+      "max": 6.6884638508188415e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 4.6870952296433616e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 1.5847782537103477e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 2.3545413723960747e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Canonical]",
+      "max": 1.7622824275982598e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 1.0031029893116857e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Canonical]",
+      "max": 1.572630706360156e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 1.304323505470288e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Canonical]",
+      "max": 8.655657939500479e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Sylvester]",
+      "max": 8.57462233587175e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Canonical]",
+      "max": 2.2682720934224462e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Canonical]",
+      "max": 7.819523305922468e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Sylvester]",
+      "max": 9.489098757329966e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Canonical]",
+      "max": 3.4336425473381077e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Sylvester]",
+      "max": 2.3344669636526937e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Witt ref]",
+      "max": 3.0582599668783266e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Base-Space Maps & Metric Orthogonalisation vs Hadamard Transport [Sylvester]",
+      "max": 3.2011499827967395e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 1
+   },
+   {
+    "name": "Minkowski",
+    "dims": 4,
+    "p": 3,
+    "q": 1,
+    "rows": [
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Canonical]",
+      "max": 1.4502786401544018e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Sylvester]",
+      "max": 1.608189289985359e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Witt Layout / Hadamard Consistency [Witt ref]",
+      "max": 4.000000000000001,
+      "tol": 1e-07,
+      "passed": false
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Canonical]",
+      "max": 1.6972393679222969e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Sylvester]",
+      "max": 3.022513574389733e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Witt ref]",
+      "max": 2.6618263073950123e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Canonical]",
+      "max": 8.57673091853144e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Sylvester]",
+      "max": 3.2763945535475364e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Canonical]",
+      "max": 4.479759670187319e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Sylvester]",
+      "max": 6.060855595533511e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Canonical]",
+      "max": 1.1420632751439396e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Sylvester]",
+      "max": 6.206192524243896e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Canonical]",
+      "max": 4.405469777824853e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Sylvester]",
+      "max": 4.90369615240822e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 5.494408575561364e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 2.2335910386506963e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 2.544646876818368e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Canonical]",
+      "max": 3.6943323830002555e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 3.2187003699416594e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Canonical]",
+      "max": 1.7796477188861515e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 1.815815744496952e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Canonical]",
+      "max": 2.3283094745954976e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Sylvester]",
+      "max": 2.306725000561919e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Canonical]",
+      "max": 2.6488745411607484e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Canonical]",
+      "max": 4.132852034043891e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Sylvester]",
+      "max": 4.2790902789451453e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Canonical]",
+      "max": 2.955349775880363e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Sylvester]",
+      "max": 1.8955773568425906e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Witt ref]",
+      "max": 1.8875832159447671e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Base-Space Maps & Metric Orthogonalisation vs Hadamard Transport [Sylvester]",
+      "max": 7.278026881154284e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 1
+   },
+   {
+    "name": "Lorentzian Witt(1,2)",
+    "dims": 3,
+    "p": 1,
+    "q": 2,
+    "rows": [
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Canonical]",
+      "max": 1.5240354925476206e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Sylvester]",
+      "max": 1.753925779183509e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Witt Layout / Hadamard Consistency [Witt ref]",
+      "max": 4.000000000000001,
+      "tol": 1e-07,
+      "passed": false
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Canonical]",
+      "max": 9.314985464287447e-17,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Sylvester]",
+      "max": 3.853958006248083e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Witt ref]",
+      "max": 3.7738105177665097e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Canonical]",
+      "max": 3.3774420212713187e-10,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Sylvester]",
+      "max": 1.5862596837836646e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Canonical]",
+      "max": 3.5202365045948044e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Sylvester]",
+      "max": 4.629723301007537e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Canonical]",
+      "max": 1.9957362317385124e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Sylvester]",
+      "max": 9.877627227192864e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Canonical]",
+      "max": 1.6878894766438667e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Sylvester]",
+      "max": 7.966058478619256e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 3.420281966393828e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 7.954758903005105e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 4.002966042486721e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Canonical]",
+      "max": 1.7745562294171612e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 9.352038547551385e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Canonical]",
+      "max": 4.910754447283014e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 4.285307330654968e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Canonical]",
+      "max": 1.4520302303877498e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Sylvester]",
+      "max": 1.458173922593957e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Canonical]",
+      "max": 1.8051394180588945e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Canonical]",
+      "max": 1.1443088859610066e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Sylvester]",
+      "max": 5.9327058593271035e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Canonical]",
+      "max": 4.842002394637361e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Sylvester]",
+      "max": 2.0893638283644462e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Witt ref]",
+      "max": 2.3876248941963676e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Base-Space Maps & Metric Orthogonalisation vs Hadamard Transport [Sylvester]",
+      "max": 3.1130442854398446e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 1
+   },
+   {
+    "name": "Lorentzian Witt(1,3)",
+    "dims": 4,
+    "p": 1,
+    "q": 3,
+    "rows": [
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Canonical]",
+      "max": 1.4502786401544018e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Sylvester]",
+      "max": 1.608189289985359e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Witt Layout / Hadamard Consistency [Witt ref]",
+      "max": 4.000000000000001,
+      "tol": 1e-07,
+      "passed": false
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Canonical]",
+      "max": 1.555180513239036e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Sylvester]",
+      "max": 5.683051160335341e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Witt ref]",
+      "max": 6.262318405654027e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Canonical]",
+      "max": 8.584533026574752e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Sylvester]",
+      "max": 3.2763945535475364e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Canonical]",
+      "max": 4.7293220663918e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Sylvester]",
+      "max": 1.0619686730127549e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Canonical]",
+      "max": 1.458361385710559e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Sylvester]",
+      "max": 4.527543345221084e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Canonical]",
+      "max": 8.333408943118236e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Sylvester]",
+      "max": 3.9083385621943635e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 4.882997294218585e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 9.963169907257816e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 3.091310900138e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Canonical]",
+      "max": 3.9104681262787666e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 3.4515126590988292e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Canonical]",
+      "max": 5.32740331009546e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 4.569381021269573e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Canonical]",
+      "max": 3.1892585248863255e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Sylvester]",
+      "max": 3.2266890993346366e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Canonical]",
+      "max": 3.7115724275314574e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Canonical]",
+      "max": 6.552594850554567e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Sylvester]",
+      "max": 8.612382179384771e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Canonical]",
+      "max": 3.161604921959143e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Sylvester]",
+      "max": 2.328409928137671e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Witt ref]",
+      "max": 2.1611062248624075e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Base-Space Maps & Metric Orthogonalisation vs Hadamard Transport [Sylvester]",
+      "max": 3.2859535836899247e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 1
+   },
+   {
+    "name": "Split Witt(1,1)",
+    "dims": 2,
+    "p": 1,
+    "q": 1,
+    "rows": [
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Canonical]",
+      "max": 1.6477639811835657e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Sylvester]",
+      "max": 1.9984014443252818e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Witt Layout / Hadamard Consistency [Witt ref]",
+      "max": 4.000000000000001,
+      "tol": 1e-07,
+      "passed": false
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Canonical]",
+      "max": 1.0310541445504474e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Sylvester]",
+      "max": 1.2655699001197634e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Witt ref]",
+      "max": 3.925231146709438e-17,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Canonical]",
+      "max": 6.036216876074672e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Sylvester]",
+      "max": 2.199780431333335e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Canonical]",
+      "max": 1.0168231850432663e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Sylvester]",
+      "max": 4.647440404394317e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Canonical]",
+      "max": 3.399629597848108e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Sylvester]",
+      "max": 1.1444526011027355e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Canonical]",
+      "max": 6.39051576792991e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Sylvester]",
+      "max": 5.73701927617654e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 4.264971879719219e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 1.1430445635548513e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 1.7554167342883506e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Canonical]",
+      "max": 2.5316840215447417e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 7.065416064076988e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Canonical]",
+      "max": 3.5283724098996326e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 3.1360845909854887e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Canonical]",
+      "max": 1.1088274358726105e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Sylvester]",
+      "max": 1.0226455175948648e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Canonical]",
+      "max": 2.421809447060571e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Canonical]",
+      "max": 2.488814202902559e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Sylvester]",
+      "max": 6.420529975783985e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Canonical]",
+      "max": 5.768888059150691e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Sylvester]",
+      "max": 2.482534153247273e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Witt ref]",
+      "max": 2.558937633260451e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Base-Space Maps & Metric Orthogonalisation vs Hadamard Transport [Sylvester]",
+      "max": 2.961302400415622e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 1
+   },
+   {
+    "name": "Split Witt(2,2)",
+    "dims": 4,
+    "p": 2,
+    "q": 2,
+    "rows": [
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Canonical]",
+      "max": 2.621270832655484e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Data & Classification Flags vs Witt (mismatches + deviations) [Sylvester]",
+      "max": 2.4424906541753444e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Witt Layout / Hadamard Consistency [Witt ref]",
+      "max": 8.000000000000002,
+      "tol": 1e-07,
+      "passed": false
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Canonical]",
+      "max": 1.2562265704301615e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Sylvester]",
+      "max": 1.890596260490949e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Arithmetic vs Compensated Reference on Own Input (normwise relative errors) [Witt ref]",
+      "max": 1.5616717522105181e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Canonical]",
+      "max": 4.779047921253677e-13,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Kernel Input Transport: exact values on FromWitt(x) vs on x (normwise relative errors) [Sylvester]",
+      "max": 2.5810929554911217e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Null Vector Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Canonical]",
+      "max": 1.8610040713164713e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Frames & Reciprocal Frames vs Witt (bit mismatches + deviations) [Sylvester]",
+      "max": 7.130789060941809e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Metric Predicate Decisions vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Canonical]",
+      "max": 3.2672414143787744e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similarity Detection vs Witt (deviations + decision disagreements) [Sylvester]",
+      "max": 1.389744646095411e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Canonical]",
+      "max": 1.6816179891979157e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Optimal Maps & Alignment vs Exact Fit / Witt Quality (residuals + agreement) [Sylvester]",
+      "max": 8.944915632758168e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 5.543968033277651e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 1.637970942312789e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Construction vs Witt (index-defined constructions, bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Basis Subspace Catalogues vs Witt (bit mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Canonical]",
+      "max": 3.2948054556205766e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace From Blade Terms vs Witt (dimensions / oriented weight / span) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Canonical]",
+      "max": 8.430249783059888e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Bivector Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 5.161136236463607e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Canonical]",
+      "max": 2.3310057146647014e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Similitude Construction vs Witt (relative deviations) [Sylvester]",
+      "max": 2.2682982542415152e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Canonical]",
+      "max": 4.468058933790451e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Generator Conversion & Rotor Logarithms vs Witt (relative deviations) [Sylvester]",
+      "max": 4.441284084033804e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Canonical]",
+      "max": 4.32663898260676e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Eigenspace Decompositions vs Witt (eigenvalue pairs + subspace mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Canonical]",
+      "max": 9.69796517125157e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Random Generators vs Witt (same seed: bit mismatches + deviations + residuals) [Sylvester]",
+      "max": 5.52838083522536e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinate Transform & GA Text vs Witt (deviations + text mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Canonical]",
+      "max": 5.218519937701621e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Sylvester]",
+      "max": 2.1854762094519229e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Conversion with Explicit Frame vs Congruence (relative deviations) [Witt ref]",
+      "max": 2.064976820086576e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Sylvester Base-Space Maps & Metric Orthogonalisation vs Hadamard Transport [Sylvester]",
+      "max": 3.562909560013561e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 1
+   }
+  ],
+  "bad": 7
+ },
+ "subspaces": {
+  "trials": 5,
+  "seed": 42,
+  "min": 2,
+  "max": 4,
+  "evaluators": [
+   {
+    "name": "Euclidean",
+    "dims": 2,
+    "p": 2,
+    "q": 0,
+    "rows": [
+     {
+      "name": "Witt Factories & Clones (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Canonical]",
+      "max": 6.029733961151811e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Sylvester]",
+      "max": 6.029733961151811e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Sylvester]",
+      "max": 9.930136612989094e-16,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "Euclidean",
+    "dims": 3,
+    "p": 3,
+    "q": 0,
+    "rows": [
+     {
+      "name": "Witt Factories & Clones (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 3.3306690738754696e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 3.3306690738754696e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Canonical]",
+      "max": 8.79601379211706e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Sylvester]",
+      "max": 8.79601379211706e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Sylvester]",
+      "max": 1.7272446717995858e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "Euclidean",
+    "dims": 4,
+    "p": 4,
+    "q": 0,
+    "rows": [
+     {
+      "name": "Witt Factories & Clones (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 3.5151165413765958e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 3.5151165413765958e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Canonical]",
+      "max": 1.850792760959507e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Sylvester]",
+      "max": 1.850792760959507e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Sylvester]",
+      "max": 1.6918492931593552e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "AntiEuclidean Witt(0,2)",
+    "dims": 2,
+    "p": 0,
+    "q": 2,
+    "rows": [
+     {
+      "name": "Witt Factories & Clones (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Sylvester]",
+      "max": 9.930136612989094e-16,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "AntiEuclidean Witt(0,3)",
+    "dims": 3,
+    "p": 0,
+    "q": 3,
+    "rows": [
+     {
+      "name": "Witt Factories & Clones (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 3.3306690738754696e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 3.3306690738754696e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Sylvester]",
+      "max": 1.8969193009899327e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "AntiEuclidean Witt(0,4)",
+    "dims": 4,
+    "p": 0,
+    "q": 4,
+    "rows": [
+     {
+      "name": "Witt Factories & Clones (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 3.5151165413765958e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 3.5151165413765958e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Sylvester]",
+      "max": 1.5896133279567367e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "Minkowski",
+    "dims": 2,
+    "p": 1,
+    "q": 1,
+    "rows": [
+     {
+      "name": "Witt Factories & Clones (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 7.487612585757806e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 1.0861065970815772e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Canonical]",
+      "max": 3.1695821184617166e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Sylvester]",
+      "max": 3.819475838005943e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Canonical]",
+      "max": 7.312109327474419e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Sylvester]",
+      "max": 5.02305367795774e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Canonical]",
+      "max": 5.017508239542789e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Sylvester]",
+      "max": 6.18417485377307e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 4.4958191869060724e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 2.9883631379940606e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Canonical]",
+      "max": 2.247310868371719e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Sylvester]",
+      "max": 1.7223751524498609e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Canonical]",
+      "max": 4.036503258318135e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Sylvester]",
+      "max": 1.4578910273001038e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "Minkowski",
+    "dims": 3,
+    "p": 2,
+    "q": 1,
+    "rows": [
+     {
+      "name": "Witt Factories & Clones (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 7.344925859399343e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 7.828972250796896e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Canonical]",
+      "max": 2.7477128805125534e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Sylvester]",
+      "max": 2.8126607682211306e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Canonical]",
+      "max": 3.8867569911058945e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Sylvester]",
+      "max": 4.676514354756446e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Canonical]",
+      "max": 6.706322816933447e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Sylvester]",
+      "max": 7.521989155732001e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 8.037172548993383e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 3.1018567298718125e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Canonical]",
+      "max": 4.535541197049352e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Sylvester]",
+      "max": 1.553468175352011e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Canonical]",
+      "max": 6.0008120231815145e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Canonical]",
+      "max": 3.179275516504685e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Sylvester]",
+      "max": 4.3640520128368235e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "Minkowski",
+    "dims": 4,
+    "p": 3,
+    "q": 1,
+    "rows": [
+     {
+      "name": "Witt Factories & Clones (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 1.0563604784239103e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 8.233809274564566e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Canonical]",
+      "max": 4.137768911464359e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Sylvester]",
+      "max": 2.8667992299165106e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Canonical]",
+      "max": 8.000915009122386e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Sylvester]",
+      "max": 5.060726128661075e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Canonical]",
+      "max": 9.958837364755797e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Sylvester]",
+      "max": 1.127871564265987e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 1.266047661968188e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 1.493649942619248e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Canonical]",
+      "max": 4.191936697744586e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Sylvester]",
+      "max": 2.79184185062999e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Canonical]",
+      "max": 9.09218793980798e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Canonical]",
+      "max": 2.5886956031865423e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Sylvester]",
+      "max": 1.2258908643134391e-14,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "Lorentzian Witt(1,2)",
+    "dims": 3,
+    "p": 1,
+    "q": 2,
+    "rows": [
+     {
+      "name": "Witt Factories & Clones (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 9.722953735674774e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 1.0607016119309822e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Canonical]",
+      "max": 4.394904342929171e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Sylvester]",
+      "max": 2.1711049821453167e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Canonical]",
+      "max": 6.006859682887657e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Sylvester]",
+      "max": 6.572374973182475e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Canonical]",
+      "max": 6.262233607083384e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Sylvester]",
+      "max": 9.992007221626409e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 4.847096058175354e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 1.6256345115981385e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Canonical]",
+      "max": 4.2512838026328336e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Sylvester]",
+      "max": 1.9967267481117255e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Canonical]",
+      "max": 6.0008120231815145e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Sylvester]",
+      "max": 1.6998972683078728e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "Lorentzian Witt(1,3)",
+    "dims": 4,
+    "p": 1,
+    "q": 3,
+    "rows": [
+     {
+      "name": "Witt Factories & Clones (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 4.344678693197741e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 1.509738714876623e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Canonical]",
+      "max": 2.6842246105935472e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Sylvester]",
+      "max": 4.085608860868048e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Canonical]",
+      "max": 9.19002301393895e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Sylvester]",
+      "max": 3.4797869439025464e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Canonical]",
+      "max": 9.958837364755797e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Sylvester]",
+      "max": 1.8500470702919265e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 1.0881226729887987e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 7.999455714863202e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Canonical]",
+      "max": 6.4266736834909194e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Sylvester]",
+      "max": 1.9639351061417036e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Canonical]",
+      "max": 9.09218793980798e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Sylvester]",
+      "max": 1.9473961610183384e-14,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "Split Witt(1,1)",
+    "dims": 2,
+    "p": 1,
+    "q": 1,
+    "rows": [
+     {
+      "name": "Witt Factories & Clones (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 7.487612585757806e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 1.0861065970815772e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Canonical]",
+      "max": 3.1695821184617166e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Sylvester]",
+      "max": 3.819475838005943e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Canonical]",
+      "max": 7.312109327474419e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Sylvester]",
+      "max": 5.02305367795774e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Canonical]",
+      "max": 5.017508239542789e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Sylvester]",
+      "max": 6.18417485377307e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 4.4958191869060724e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 2.9883631379940606e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Canonical]",
+      "max": 2.247310868371719e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Sylvester]",
+      "max": 1.7223751524498609e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Canonical]",
+      "max": 4.036503258318135e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Sylvester]",
+      "max": 1.4578910273001038e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   },
+   {
+    "name": "Split Witt(2,2)",
+    "dims": 4,
+    "p": 2,
+    "q": 2,
+    "rows": [
+     {
+      "name": "Witt Factories & Clones (bit mismatches) [Witt ref]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Canonical]",
+      "max": 7.732345643192507e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Metric Data & Flags vs Witt (deviations + mismatches) [Sylvester]",
+      "max": 1.668384125208002e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Predicates vs Witt (disagreements) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Canonical]",
+      "max": 3.0780482996429173e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Invariants, Distances & Angles vs Witt (relative deviations) [Sylvester]",
+      "max": 3.803261566540746e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Canonical]",
+      "max": 1.1236508784993566e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Products, Contractions & Duals vs Witt (oriented blades) [Sylvester]",
+      "max": 1.0307986219052662e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Canonical]",
+      "max": 1.2920886465488383e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Arithmetic & Operators vs Witt (oriented blades) [Sylvester]",
+      "max": 1.233364713527951e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Canonical]",
+      "max": 1.5868809773693407e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Projections, Reflections & Maps vs Witt [Sylvester]",
+      "max": 1.3287989290404807e-14,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Canonical]",
+      "max": 7.385208649762558e-15,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Coordinates, Factorisation & Decomposition vs Witt [Sylvester]",
+      "max": 1.4388251241487315e-13,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Canonical]",
+      "max": 9.52542710763186e-16,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Subspace Interpolation, Means & Alignment vs Witt [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Index-Defined Results vs Witt (bit mismatches, same numbers) [Sylvester]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Canonical]",
+      "max": 0.0,
+      "tol": 1e-07,
+      "passed": true
+     },
+     {
+      "name": "Representation-Specific API (definitions and self-consistency) [Sylvester]",
+      "max": 4.0410491940032875e-15,
+      "tol": 1e-07,
+      "passed": true
+     }
+    ],
+    "failures": 0
+   }
+  ],
+  "bad": 0
+ },
+ "helpers": {
+  "subspaces": {
+   "coordinate_selector": [
+    {
+     "n": 4,
+     "k": 0,
+     "zero_first": true,
+     "m": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "n": 4,
+     "k": 2,
+     "zero_first": true,
+     "m": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "n": 4,
+     "k": 2,
+     "zero_first": false,
+     "m": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "n": 3,
+     "k": 3,
+     "zero_first": false,
+     "m": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "n": 5,
+     "k": 1,
+     "zero_first": false,
+     "m": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "n": 5,
+     "k": 4,
+     "zero_first": true,
+     "m": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "get_spaces": [
+    {
+     "name": "Euclidean",
+     "p": 2,
+     "q": 0
+    },
+    {
+     "name": "Euclidean",
+     "p": 3,
+     "q": 0
+    },
+    {
+     "name": "Euclidean",
+     "p": 4,
+     "q": 0
+    },
+    {
+     "name": "Euclidean",
+     "p": 5,
+     "q": 0
+    },
+    {
+     "name": "Euclidean",
+     "p": 6,
+     "q": 0
+    },
+    {
+     "name": "Euclidean",
+     "p": 7,
+     "q": 0
+    },
+    {
+     "name": "Euclidean",
+     "p": 8,
+     "q": 0
+    },
+    {
+     "name": "AntiEuclidean Witt(0,2)",
+     "p": 0,
+     "q": 2
+    },
+    {
+     "name": "AntiEuclidean Witt(0,3)",
+     "p": 0,
+     "q": 3
+    },
+    {
+     "name": "AntiEuclidean Witt(0,4)",
+     "p": 0,
+     "q": 4
+    },
+    {
+     "name": "AntiEuclidean Witt(0,5)",
+     "p": 0,
+     "q": 5
+    },
+    {
+     "name": "AntiEuclidean Witt(0,6)",
+     "p": 0,
+     "q": 6
+    },
+    {
+     "name": "AntiEuclidean Witt(0,7)",
+     "p": 0,
+     "q": 7
+    },
+    {
+     "name": "AntiEuclidean Witt(0,8)",
+     "p": 0,
+     "q": 8
+    },
+    {
+     "name": "Minkowski",
+     "p": 1,
+     "q": 1
+    },
+    {
+     "name": "Minkowski",
+     "p": 2,
+     "q": 1
+    },
+    {
+     "name": "Minkowski",
+     "p": 3,
+     "q": 1
+    },
+    {
+     "name": "Minkowski",
+     "p": 4,
+     "q": 1
+    },
+    {
+     "name": "Minkowski",
+     "p": 5,
+     "q": 1
+    },
+    {
+     "name": "Minkowski",
+     "p": 6,
+     "q": 1
+    },
+    {
+     "name": "Minkowski",
+     "p": 7,
+     "q": 1
+    },
+    {
+     "name": "Lorentzian Witt(1,2)",
+     "p": 1,
+     "q": 2
+    },
+    {
+     "name": "Lorentzian Witt(1,3)",
+     "p": 1,
+     "q": 3
+    },
+    {
+     "name": "Lorentzian Witt(1,4)",
+     "p": 1,
+     "q": 4
+    },
+    {
+     "name": "Lorentzian Witt(1,5)",
+     "p": 1,
+     "q": 5
+    },
+    {
+     "name": "Lorentzian Witt(1,6)",
+     "p": 1,
+     "q": 6
+    },
+    {
+     "name": "Lorentzian Witt(1,7)",
+     "p": 1,
+     "q": 7
+    },
+    {
+     "name": "Split Witt(1,1)",
+     "p": 1,
+     "q": 1
+    },
+    {
+     "name": "Split Witt(2,2)",
+     "p": 2,
+     "q": 2
+    },
+    {
+     "name": "Split Witt(3,3)",
+     "p": 3,
+     "q": 3
+    },
+    {
+     "name": "Split Witt(4,4)",
+     "p": 4,
+     "q": 4
+    },
+    {
+     "name": "Witt(3,2)",
+     "p": 3,
+     "q": 2
+    },
+    {
+     "name": "Witt(2,3)",
+     "p": 2,
+     "q": 3
+    },
+    {
+     "name": "Witt(4,2)",
+     "p": 4,
+     "q": 2
+    },
+    {
+     "name": "Witt(2,4)",
+     "p": 2,
+     "q": 4
+    },
+    {
+     "name": "Witt(5,2)",
+     "p": 5,
+     "q": 2
+    },
+    {
+     "name": "Witt(2,5)",
+     "p": 2,
+     "q": 5
+    },
+    {
+     "name": "Witt(6,2)",
+     "p": 6,
+     "q": 2
+    },
+    {
+     "name": "Witt(2,6)",
+     "p": 2,
+     "q": 6
+    },
+    {
+     "name": "Witt(4,3)",
+     "p": 4,
+     "q": 3
+    },
+    {
+     "name": "Witt(5,3)",
+     "p": 5,
+     "q": 3
+    }
+   ],
+   "cga": {
+    "mink_dims": 4,
+    "eo": -0.8499999999999998,
+    "ei": 0.765,
+    "eo_library": -0.8499999999999998,
+    "ei_library": 0.765,
+    "map_plane": {
+     "weight": 1.7611191399221116,
+     "grade": 2,
+     "plucker": [
+      0.8999999999999991,
+      -0.9224999999999998,
+      -0.39374999999999977,
+      -1.0574999999999999,
+      -0.05624999999999996,
+      -0.40499999999999997
+     ]
+    },
+    "map_plane_library": {
+     "weight": 1.7611191399221116,
+     "grade": 2,
+     "plucker": [
+      0.8999999999999991,
+      -0.9224999999999998,
+      -0.3937499999999996,
+      -1.0574999999999999,
+      -0.05624999999999996,
+      -0.40499999999999986
+     ]
+    },
+    "eucl_eo": 0.0,
+    "eucl_ei": 0.0,
+    "eucl_map": {
+     "weight": 1.5487737084545308,
+     "grade": 1,
+     "plucker": [
+      0.51,
+      -0.85,
+      1.19
+     ]
+    },
+    "errors": {
+     "eo_plane": "RuntimeError: not a vector",
+     "ei_plane": "RuntimeError: not a vector",
+     "map_split": "RuntimeError: not Minkowski",
+     "require_split": "RuntimeError: not Minkowski",
+     "require_mink": ""
+    }
+   },
+   "off_diagonal_gram_residual": {
+    "p": 2,
+    "q": 1,
+    "basis": [
+     [
+      1.0,
+      0.4
+     ],
+     [
+      0.2,
+      -0.7
+     ],
+     [
+      0.5,
+      0.9
+     ]
+    ],
+    "value": 0.24041630560342597
+   },
+   "dual_blade": {
+    "p": 2,
+    "q": 1,
+    "weight": 2.5,
+    "basis": [
+     [
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0
+     ],
+     [
+      0.5,
+      -0.5
+     ]
+    ],
+    "blade": {
+     "weight": 2.5,
+     "grade": 2,
+     "plucker": [
+      2.5,
+      -1.25,
+      -1.25
+     ]
+    },
+    "scalar_weight": -1.25,
+    "hodge": {
+     "weight": 1.8371173070873834,
+     "grade": 1,
+     "plucker": [
+      -0.75,
+      0.75,
+      1.4999999999999998
+     ]
+    }
+   },
+   "transport": {
+    "p": 2,
+    "q": 2,
+    "q_basis": [
+     [
+      -0.8006407690254356,
+      0.1275455069304878
+     ],
+     [
+      -0.16012815380508713,
+      -0.8995314699308088
+     ],
+     [
+      -0.32025630761017426,
+      0.3826365207914634
+     ],
+     [
+      0.48038446141526137,
+      0.16782303543485233
+     ]
+    ],
+    "weight": 1.3,
+    "basis": [
+     [
+      -0.6793662204867574,
+      -0.5458765094183542
+     ],
+     [
+      0.11322770341445958,
+      0.3892336849765655
+     ],
+     [
+      -0.4529108136578383,
+      0.7262530951392017
+     ],
+     [
+      -0.5661385170722979,
+      0.1518960721859768
+     ]
+    ],
+    "moved_weight": 1.3,
+    "scalar_weight": -0.75,
+    "scalar_grade": 0
+   },
+   "list_bits": [
+    {
+     "x": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "y": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "value": 0.0
+    },
+    {
+     "x": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "y": [
+      [
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "value": 4.0
+    },
+    {
+     "x": [
+      [
+       1.0,
+       2.0
+      ],
+      [
+       3.0,
+       4.0
+      ]
+     ],
+     "y": [
+      [
+       1.0,
+       2.5
+      ],
+      [
+       3.0,
+       4.5
+      ]
+     ],
+     "value": 2.0
+    }
+   ],
+   "reversed": {
+    "basis_in": [
+     [
+      0.6,
+      0.0
+     ],
+     [
+      0.8,
+      0.0
+     ],
+     [
+      0.0,
+      1.0
+     ]
+    ],
+    "basis": [
+     [
+      -0.6,
+      0.0
+     ],
+     [
+      -0.8,
+      0.0
+     ],
+     [
+      -0.0,
+      1.0
+     ]
+    ],
+    "weight": 0.8,
+    "scalar_weight": -1.5
+   },
+   "names": {
+    "from_dimensions_5": "Witt(3,2)",
+    "from_signature_1_2": "Witt(1,2)",
+    "blank": "Witt(2,2)",
+    "named": "Split"
+   },
+   "operators": {
+    "x": [
+     0.5,
+     -1.0,
+     2.0
+    ],
+    "y": [
+     1.0,
+     -2.0,
+     4.0
+    ],
+    "v": [
+     0.25,
+     0.5,
+     -0.5
+    ],
+    "results": [
+     {
+      "key": "+x",
+      "blade": {
+       "weight": 2.29128784747792,
+       "grade": 1,
+       "plucker": [
+        0.5,
+        -1.0,
+        2.0
+       ]
+      }
+     },
+     {
+      "key": "-x",
+      "blade": {
+       "weight": -2.29128784747792,
+       "grade": 1,
+       "plucker": [
+        -0.5,
+        1.0,
+        -2.0
+       ]
+      }
+     },
+     {
+      "key": "x + y",
+      "blade": {
+       "weight": 4.58257569495584,
+       "grade": 1,
+       "plucker": [
+        1.0,
+        -2.0,
+        4.0
+       ]
+      }
+     },
+     {
+      "key": "x - y",
+      "blade": {
+       "weight": 0.0,
+       "grade": 0,
+       "plucker": [
+        0.0
+       ]
+      }
+     },
+     {
+      "key": "x + v",
+      "blade": {
+       "weight": 1.75,
+       "grade": 1,
+       "plucker": [
+        0.75,
+        -0.5,
+        1.5
+       ]
+      }
+     },
+     {
+      "key": "v + x",
+      "blade": {
+       "weight": 1.75,
+       "grade": 1,
+       "plucker": [
+        0.75,
+        -0.5,
+        1.5
+       ]
+      }
+     },
+     {
+      "key": "x - v",
+      "blade": {
+       "weight": 2.9261749776799064,
+       "grade": 1,
+       "plucker": [
+        0.25,
+        -1.5,
+        2.5
+       ]
+      }
+     },
+     {
+      "key": "v - x",
+      "blade": {
+       "weight": 2.9261749776799064,
+       "grade": 1,
+       "plucker": [
+        -0.25,
+        1.5,
+        -2.5
+       ]
+      }
+     },
+     {
+      "key": "s * x",
+      "blade": {
+       "weight": 3.43693177121688,
+       "grade": 1,
+       "plucker": [
+        0.75,
+        -1.5,
+        3.0
+       ]
+      }
+     },
+     {
+      "key": "x * s",
+      "blade": {
+       "weight": 3.43693177121688,
+       "grade": 1,
+       "plucker": [
+        0.75,
+        -1.5,
+        3.0
+       ]
+      }
+     },
+     {
+      "key": "x / s",
+      "blade": {
+       "weight": 0.57282196186948,
+       "grade": 1,
+       "plucker": [
+        0.125,
+        -0.25,
+        0.5
+       ]
+      }
+     },
+     {
+      "key": "x + s",
+      "blade": {
+       "weight": 2.5,
+       "grade": 0,
+       "plucker": [
+        2.5
+       ]
+      }
+     },
+     {
+      "key": "s + x",
+      "blade": {
+       "weight": 2.5,
+       "grade": 0,
+       "plucker": [
+        2.5
+       ]
+      }
+     },
+     {
+      "key": "x - s",
+      "blade": {
+       "weight": 1.5,
+       "grade": 0,
+       "plucker": [
+        1.5
+       ]
+      }
+     },
+     {
+      "key": "s - x",
+      "blade": {
+       "weight": -1.5,
+       "grade": 0,
+       "plucker": [
+        -1.5
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "spaces": {
+   "det_parts": [
+    {
+     "data": [
+      1.0,
+      0.0,
+      1.0
+     ],
+     "parts": [
+      1.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "data": [
+      -1.0,
+      0.6931471805599453,
+      -2.0
+     ],
+     "parts": [
+      -2.0,
+      -0.5,
+      0.6931471805599453
+     ]
+    },
+    {
+     "data": [
+      0.0,
+      "-Infinity",
+      0.0
+     ],
+     "parts": [
+      0.0,
+      "Infinity",
+      "-Infinity"
+     ]
+    }
+   ],
+   "get_spaces": [
+    {
+     "name": "Euclidean",
+     "p": 2,
+     "q": 0
+    },
+    {
+     "name": "Euclidean",
+     "p": 3,
+     "q": 0
+    },
+    {
+     "name": "Euclidean",
+     "p": 4,
+     "q": 0
+    },
+    {
+     "name": "Euclidean",
+     "p": 5,
+     "q": 0
+    },
+    {
+     "name": "Euclidean",
+     "p": 6,
+     "q": 0
+    },
+    {
+     "name": "Euclidean",
+     "p": 7,
+     "q": 0
+    },
+    {
+     "name": "Euclidean",
+     "p": 8,
+     "q": 0
+    },
+    {
+     "name": "AntiEuclidean Witt(0,2)",
+     "p": 0,
+     "q": 2
+    },
+    {
+     "name": "AntiEuclidean Witt(0,3)",
+     "p": 0,
+     "q": 3
+    },
+    {
+     "name": "AntiEuclidean Witt(0,4)",
+     "p": 0,
+     "q": 4
+    },
+    {
+     "name": "AntiEuclidean Witt(0,5)",
+     "p": 0,
+     "q": 5
+    },
+    {
+     "name": "AntiEuclidean Witt(0,6)",
+     "p": 0,
+     "q": 6
+    },
+    {
+     "name": "AntiEuclidean Witt(0,7)",
+     "p": 0,
+     "q": 7
+    },
+    {
+     "name": "AntiEuclidean Witt(0,8)",
+     "p": 0,
+     "q": 8
+    },
+    {
+     "name": "Minkowski",
+     "p": 1,
+     "q": 1
+    },
+    {
+     "name": "Minkowski",
+     "p": 2,
+     "q": 1
+    },
+    {
+     "name": "Minkowski",
+     "p": 3,
+     "q": 1
+    },
+    {
+     "name": "Minkowski",
+     "p": 4,
+     "q": 1
+    },
+    {
+     "name": "Minkowski",
+     "p": 5,
+     "q": 1
+    },
+    {
+     "name": "Minkowski",
+     "p": 6,
+     "q": 1
+    },
+    {
+     "name": "Minkowski",
+     "p": 7,
+     "q": 1
+    },
+    {
+     "name": "Lorentzian Witt(1,2)",
+     "p": 1,
+     "q": 2
+    },
+    {
+     "name": "Lorentzian Witt(1,3)",
+     "p": 1,
+     "q": 3
+    },
+    {
+     "name": "Lorentzian Witt(1,4)",
+     "p": 1,
+     "q": 4
+    },
+    {
+     "name": "Lorentzian Witt(1,5)",
+     "p": 1,
+     "q": 5
+    },
+    {
+     "name": "Lorentzian Witt(1,6)",
+     "p": 1,
+     "q": 6
+    },
+    {
+     "name": "Lorentzian Witt(1,7)",
+     "p": 1,
+     "q": 7
+    },
+    {
+     "name": "Split Witt(1,1)",
+     "p": 1,
+     "q": 1
+    },
+    {
+     "name": "Split Witt(2,2)",
+     "p": 2,
+     "q": 2
+    },
+    {
+     "name": "Split Witt(3,3)",
+     "p": 3,
+     "q": 3
+    },
+    {
+     "name": "Split Witt(4,4)",
+     "p": 4,
+     "q": 4
+    },
+    {
+     "name": "Witt(3,2)",
+     "p": 3,
+     "q": 2
+    },
+    {
+     "name": "Witt(2,3)",
+     "p": 2,
+     "q": 3
+    },
+    {
+     "name": "Witt(4,2)",
+     "p": 4,
+     "q": 2
+    },
+    {
+     "name": "Witt(2,4)",
+     "p": 2,
+     "q": 4
+    },
+    {
+     "name": "Witt(5,2)",
+     "p": 5,
+     "q": 2
+    },
+    {
+     "name": "Witt(2,5)",
+     "p": 2,
+     "q": 5
+    },
+    {
+     "name": "Witt(6,2)",
+     "p": 6,
+     "q": 2
+    },
+    {
+     "name": "Witt(2,6)",
+     "p": 2,
+     "q": 6
+    },
+    {
+     "name": "Witt(4,3)",
+     "p": 4,
+     "q": 3
+    },
+    {
+     "name": "Witt(5,3)",
+     "p": 5,
+     "q": 3
+    }
+   ],
+   "reflections": {
+    "p": 2,
+    "q": 2,
+    "normal": [
+     1.0,
+     0.5,
+     0.25,
+     2.0
+    ],
+    "normals": [
+     [
+      1.0,
+      0.3,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.2
+     ],
+     [
+      0.0,
+      -0.4,
+      1.0
+     ],
+     [
+      0.0,
+      0.1,
+      0.5
+     ]
+    ],
+    "null_normal": [
+     1.0,
+     0.5,
+     -0.25,
+     2.0
+    ],
+    "null_error": "ZeroDivisionError: float division by zero",
+    "reflection": [
+     [
+      0.5,
+      -1.0,
+      -2.0,
+      -0.25
+     ],
+     [
+      -0.25,
+      0.5,
+      -1.0,
+      -0.125
+     ],
+     [
+      -0.125,
+      -0.25,
+      0.5,
+      -0.0625
+     ],
+     [
+      -1.0,
+      -2.0,
+      -4.0,
+      0.5
+     ]
+    ],
+    "product": [
+     [
+      3.9876923076923085,
+      0.15384615384615397,
+      0.7384615384615386,
+      -0.8307692307692309
+     ],
+     [
+      0.1723076923076924,
+      0.3461538461538462,
+      0.16153846153846152,
+      -0.36923076923076925
+     ],
+     [
+      1.1630769230769233,
+      0.46153846153846156,
+      0.2153846153846155,
+      -2.4923076923076923
+     ],
+     [
+      -0.5907692307692309,
+      -0.11538461538461539,
+      -0.5538461538461539,
+      0.12307692307692311
+     ]
+    ],
+    "m": [
+     [
+      1.0,
+      0.2,
+      0.0,
+      0.1
+     ],
+     [
+      0.3,
+      1.1,
+      -0.2,
+      0.0
+     ],
+     [
+      0.0,
+      0.4,
+      0.9,
+      0.2
+     ],
+     [
+      0.5,
+      0.0,
+      0.1,
+      1.2
+     ]
+    ],
+    "isometry_residual": 0.273344867115364,
+    "isometry_residual_product": 3.1673673950258913e-17
+   },
+   "kernel": {
+    "u": [
+     1500.0,
+     -0.0002,
+     3.0,
+     0.7
+    ],
+    "v": [
+     -0.2,
+     400.0,
+     0.001,
+     -5.0
+    ],
+    "b": [
+     [
+      1.0,
+      0.5,
+      -0.3
+     ],
+     [
+      0.2,
+      -1.0,
+      0.4
+     ],
+     [
+      0.0,
+      0.3,
+      1.0
+     ],
+     [
+      -0.6,
+      0.1,
+      0.2
+     ]
+    ],
+    "witt": 1.9433558382896323e-16,
+    "canonical": 7.118831944146896e-17,
+    "transport": 2.7624090143256076e-15
+   },
+   "representation": {
+    "canonical": 0.0,
+    "sylvester": 8.881784197001252e-16,
+    "unknown": "ValueError"
+   },
+   "catalog": {
+    "canonical": 0.0,
+    "sylvester": 0.0
+   },
+   "accepts": {
+    "same": true,
+    "mismatched": false,
+    "rows": false
+   },
+   "construction": {
+    "x": {
+     "weight": 1.75,
+     "vector": [
+      0.2,
+      -0.4,
+      0.6,
+      0.8
+     ],
+     "second_vector": [
+      -0.5,
+      0.1,
+      0.3,
+      0.7
+     ],
+     "normal": [
+      0.9,
+      0.2,
+      -0.3,
+      0.4
+     ],
+     "vector_array": [
+      0.3,
+      -0.6,
+      0.9,
+      0.1
+     ],
+     "short_array": [
+      0.3,
+      -0.6,
+      0.9
+     ],
+     "basis": [
+      [
+       0.5,
+       -0.2,
+       0.1
+      ],
+      [
+       0.3,
+       0.8,
+       -0.4
+      ],
+      [
+       -0.6,
+       0.1,
+       0.9
+      ],
+      [
+       0.2,
+       0.4,
+       0.3
+      ]
+     ],
+     "orthonormal_basis": [
+      [
+       0.6167656368000787,
+       -0.34583254511771067
+      ],
+      [
+       0.6167656368000787,
+       -0.34583254511771067
+      ],
+      [
+       -0.34583254511771067,
+       -0.6167656368000788
+      ],
+      [
+       -0.34583254511771067,
+       -0.6167656368000788
+      ]
+     ],
+     "plane_skew": [
+      [
+       0.0,
+       0.6,
+       0.8,
+       0.0
+      ],
+      [
+       -0.6,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       -0.8,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "canonical": {
+     "mismatch": 5.0142076967439075e-15,
+     "bits": 0.0,
+     "checks": [
+      "Scalar",
+      "ScalarZero",
+      "VectorZero",
+      "Vector(v, w)",
+      "Vector(array)",
+      "Vector(short array)",
+      "Vector()",
+      "HyperplaneFromEuclideanNormal",
+      "Subspace(basis)",
+      "Subspace(orthonormal)",
+      "SubspaceFromColumns",
+      "SubspaceFromRows",
+      "Subspace(IEnumerable)",
+      "BivectorSubspace(u, v, w)",
+      "BivectorSubspace(double[], double[], w)",
+      "BivectorSubspaceFromMatrix",
+      "Pseudoscalar",
+      "BasisSubspace(0)",
+      "BasisSubspace(1, w)",
+      "BasisSubspace(0, n\u22121)",
+      "BasisSubspace(indices)",
+      "ConcatenateBases (span)"
+     ],
+     "values": [
+      0.0,
+      0.0,
+      0.0,
+      2.8519205958209983e-16,
+      2.0898476453972976e-16,
+      2.2116172029562507e-16,
+      0.0,
+      2.9166701512259136e-16,
+      4.971990406688029e-16,
+      2.5376526277146434e-16,
+      4.263892432392673e-16,
+      4.263892432392673e-16,
+      4.263892432392673e-16,
+      3.43527476123593e-16,
+      5.115045969487884e-16,
+      1.6175932956468135e-16,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      9.602787014087302e-16
+     ]
+    },
+    "sylvester": {
+     "mismatch": 1.2429209975126396e-15,
+     "bits": 0.0,
+     "checks": [
+      "Scalar",
+      "ScalarZero",
+      "VectorZero",
+      "Vector(v, w)",
+      "Vector(array)",
+      "Vector(short array)",
+      "Vector()",
+      "HyperplaneFromEuclideanNormal",
+      "Subspace(basis)",
+      "Subspace(orthonormal)",
+      "SubspaceFromColumns",
+      "SubspaceFromRows",
+      "Subspace(IEnumerable)",
+      "BivectorSubspace(u, v, w)",
+      "BivectorSubspace(double[], double[], w)",
+      "BivectorSubspaceFromMatrix",
+      "Pseudoscalar",
+      "BasisSubspace(0)",
+      "BasisSubspace(1, w)",
+      "BasisSubspace(0, n\u22121)",
+      "BasisSubspace(indices)",
+      "ConcatenateBases (span)"
+     ],
+     "values": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.2429209975126396e-15
+     ]
+    }
+   },
+   "dictionary": {
+    "basis": [
+     [
+      0.5,
+      -0.2
+     ],
+     [
+      0.3,
+      0.8
+     ],
+     [
+      -0.6,
+      0.1
+     ],
+     [
+      0.2,
+      0.4
+     ]
+    ],
+    "grade": 2,
+    "weight": -1.25,
+    "canonical": 3.516314866869299e-16,
+    "sylvester": 0.0,
+    "canonical_scalar": 0.0
+   },
+   "bivector": {
+    "coefficients": [
+     [
+      0.0,
+      0.3,
+      -0.1,
+      0.2
+     ],
+     [
+      -0.3,
+      0.0,
+      0.4,
+      0.0
+     ],
+     [
+      0.1,
+      -0.4,
+      0.0,
+      0.5
+     ],
+     [
+      -0.2,
+      0.0,
+      -0.5,
+      0.0
+     ]
+    ],
+    "plane_weight": 1.2,
+    "u": [
+     0.2,
+     -0.4,
+     0.6,
+     0.8
+    ],
+    "v": [
+     -0.5,
+     0.1,
+     0.3,
+     0.7
+    ],
+    "canonical": 3.708101830151332e-15,
+    "sylvester": 3.4536850980525024e-15
+   },
+   "similitude": {
+    "scale": 1.3,
+    "plane_weight": 0.8,
+    "normals": [
+     [
+      1.0,
+      0.3,
+      0.2
+     ],
+     [
+      1.0,
+      1.0,
+      0.2
+     ],
+     [
+      0.0,
+      -0.4,
+      1.0
+     ],
+     [
+      0.0,
+      0.1,
+      0.5
+     ]
+    ],
+    "canonical": 3.2848981391626093e-15,
+    "sylvester": 2.7898118737293864e-15
+   },
+   "eigenspaces": {
+    "map": [
+     [
+      1.0,
+      0.2,
+      0.0,
+      0.1
+     ],
+     [
+      0.3,
+      1.1,
+      -0.2,
+      0.0
+     ],
+     [
+      0.0,
+      0.4,
+      0.9,
+      0.2
+     ],
+     [
+      0.5,
+      0.0,
+      0.1,
+      1.2
+     ]
+    ],
+    "canonical": 2.136765030033084e-14,
+    "sylvester": 0.0
+   },
+   "text": {
+    "v": [
+     0.25,
+     -1.5,
+     0.0,
+     2.0
+    ],
+    "canonical": 0.0,
+    "sylvester": 0.0,
+    "witt_text": "0.25 <1> - 1.5 <2> + 2 <4>",
+    "canonical_text": "0.25 <1> - 1.5 <2> + 2 <4>"
+   },
+   "layout": {
+    "lines": [
+     "  Witt ref  | layout / Hadamard consistency error  8.00000E+00  [> display tolerance]",
+     "    ToMetricSpace() metric (H\u00b7M_C\u00b7H^T vs M_W)     8.00000E+00",
+     ""
+    ],
+    "value": 8.000000000000002,
+    "name": "Witt Layout / Hadamard Consistency [Witt ref]"
+   }
+  }
+ }
+}

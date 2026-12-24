@@ -1,0 +1,4868 @@
+{
+ "generator": "tools/reference/gen_tutorial.py",
+ "notebook": "NuGApy/NuGApy_Complete_Tutorial.ipynb",
+ "nuga_version": "0.6.1",
+ "comment": "Reference values of the deterministic results of the NuGApy tutorial notebook, evaluated at full precision by re-executing the notebook; every value's printed text was found in the notebook's stored output.",
+ "checks": [
+  {
+   "id": "s01_family_diagonals",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 4,
+   "matlab": "cell2mat(cellfun(@(s) s.getMetricMatrixDiagonal(), familySpaces(:), 'UniformOutput', false))",
+   "kind": "num",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    -1.0,
+    1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    1.0,
+    1.0,
+    -1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "diag=[1. 1. 1.]",
+    "diag=[ 1.  1.  1. -1.]",
+    "diag=[ 1. -1. -1. -1.]",
+    "diag=[-1. -1. -1.]"
+   ]
+  },
+  {
+   "id": "s01_family_ranks",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 4,
+   "matlab": "cellfun(@(s) s.MetricRank, familySpaces)",
+   "kind": "num",
+   "value": [
+    3.0,
+    4.0,
+    4.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "rank=3",
+    "rank=4"
+   ]
+  },
+  {
+   "id": "s01_family_degenerate",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 4,
+   "matlab": "cellfun(@(s) s.IsDegenerate, familySpaces)",
+   "kind": "bool",
+   "value": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "degenerate=True",
+    "degenerate=False"
+   ]
+  },
+  {
+   "id": "s01_family_definite",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 4,
+   "matlab": "cellfun(@(s) s.IsDefinite, familySpaces)",
+   "kind": "bool",
+   "value": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "definite=True",
+    "definite=False"
+   ]
+  },
+  {
+   "id": "s01_family_minkowski",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 4,
+   "matlab": "cellfun(@(s) s.IsMinkowski, familySpaces)",
+   "kind": "bool",
+   "value": [
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "minkowski=True"
+   ]
+  },
+  {
+   "id": "s01_family_galilean",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 4,
+   "matlab": "cellfun(@(s) s.IsGalilean, familySpaces)",
+   "kind": "bool",
+   "value": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "galilean=True"
+   ]
+  },
+  {
+   "id": "s01_from_signature",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 5,
+   "matlab": "mixedSignature.getMetricMatrixDiagonal()",
+   "kind": "num",
+   "value": [
+    1.0,
+    1.0,
+    -1.0,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "from_signature(2,1,1): [ 1.  1. -1.  0.]"
+   ]
+  },
+  {
+   "id": "s01_from_signature_flags",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 5,
+   "matlab": "[mixedSignature.Dimensions, mixedSignature.IsDegenerate]",
+   "kind": "num",
+   "value": [
+    4.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "dimensions = 4 | degenerate = True"
+   ]
+  },
+  {
+   "id": "s01_grassmann_metric",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 5,
+   "matlab": "engine.getMetricMatrix()",
+   "kind": "num",
+   "value": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "GrassmannSpace identity metric"
+   ]
+  },
+  {
+   "id": "s02_minkowski_products",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 7,
+   "matlab": "[mink2.innerProduct(u, v), mink2.normSquared(u)]",
+   "kind": "num",
+   "value": [
+    -1.0,
+    3.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "<u,v>_M      = -1.0",
+    "q(u) = <u,u> = 3.0"
+   ]
+  },
+  {
+   "id": "s02_null_tests",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 7,
+   "matlab": "[mink2.isNullVector([1; 1]), mink2.isNullVector([1; 0.5]), gal3.isNullVector([0; 0; 1]), gal3.isNullVector([1; 0; 0])]",
+   "kind": "bool",
+   "value": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "null (1,1)?   True",
+    "null (1,0.5)? False",
+    "radical vector e3 null? True | non-radical e1 null? False"
+   ]
+  },
+  {
+   "id": "s02_sta_metric",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 8,
+   "matlab": "[sta.innerProduct(u4, v4), sta.normSquared(u4), sta.norm(u4), sta.distanceSquared(u4, v4), sta.normSquared(light)]",
+   "kind": "num",
+   "value": [
+    -1.0,
+    -4.0,
+    2.0,
+    -1.0,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "<u, v>      = -1.0",
+    "||u||^2     = -4.0",
+    "||u||       = 2.0",
+    "dist^2(u,v) = -1.0",
+    "q = 0.0"
+   ]
+  },
+  {
+   "id": "s02_sta_null",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 8,
+   "matlab": "sta.isNullVector(light)",
+   "kind": "bool",
+   "value": true,
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "is_null((1,0,0,1)) = True"
+   ]
+  },
+  {
+   "id": "s02_covector",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 8,
+   "matlab": "sta.getMetricWeightedVector(u4)",
+   "kind": "num",
+   "value": [
+    1.0,
+    2.0,
+    0.0,
+    -3.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "M @ u = [ 1.  2.  0. -3.]"
+   ]
+  },
+  {
+   "id": "s04_tolerance_text",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 12,
+   "matlab": "defaultTol.toString()",
+   "kind": "text",
+   "value": "NumericalLinearAlgebraTolerances(dimensions=3, zero=1e-12, geometric=1e-09, equivalence=1e-10, convergence=1e-13, rank=1e-10)",
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "default set for n=3: NumericalLinearAlgebraTolerances(dimensions=3, zero=1e-12, geometric=1e-09, equivalence=1e-10, convergence=1e-13, rank=1e-10)"
+   ]
+  },
+  {
+   "id": "s04_tolerance_defaults",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 12,
+   "matlab": "[defaultTol.Zero, defaultTol.Geometric, defaultTol.Equivalence, defaultTol.Convergence, defaultTol.Rank, nuga.NumericalLinearAlgebraTolerances.fromDimensions(4).metricCheckTolerance(4)]",
+   "kind": "num",
+   "value": [
+    1e-12,
+    1e-09,
+    1e-10,
+    1e-13,
+    1e-10,
+    1e-09
+   ],
+   "rtol": 1e-10,
+   "atol": 0.0,
+   "printed": [
+    "1e-12 1e-09 1e-10 1e-13 1e-10",
+    "metric_check_tolerance(4): 1e-09"
+   ]
+  },
+  {
+   "id": "s04_near_null_q",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 12,
+   "matlab": "nearNullQ",
+   "kind": "num",
+   "value": -2.0000001011677345e-07,
+   "rtol": 1e-10,
+   "atol": 0.0,
+   "printed": [
+    "q(near_null) = -2.0000001011677345e-07"
+   ]
+  },
+  {
+   "id": "s04_tolerance_null_tests",
+   "part": "NuGA_Tutorial_Part1",
+   "cell": 12,
+   "matlab": "[strict.isNullVector(nearNull), loose.isNullVector(nearNull), bigZero.isNullVector(nearNull4), sta.isNullVector(nearNull4)]",
+   "kind": "bool",
+   "value": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "null with default tolerances? False",
+    "null with widened equivalence? True",
+    "is_null with zero=0.5   : True",
+    "is_null with zero=1e-12 : False"
+   ]
+  },
+  {
+   "id": "s05_plane",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 14,
+   "matlab": "[plane.SubspaceDimensions, plane.Weight]",
+   "kind": "num",
+   "value": [
+    2.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "plane: grade 2 | weight (area) = 1.0"
+   ]
+  },
+  {
+   "id": "s05_plane_basis",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 14,
+   "matlab": "plane.BasisMatrix",
+   "kind": "num",
+   "value": [
+    [
+     1.0,
+     0.0
+    ],
+    [
+     -0.0,
+     1.0
+    ],
+    [
+     -0.0,
+     -0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "orthonormal basis Q:"
+   ]
+  },
+  {
+   "id": "s05_vector_blade",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 14,
+   "matlab": "[xvec.Weight; xvec.toVector()]",
+   "kind": "num",
+   "value": [
+    2.0,
+    0.0,
+    0.0,
+    2.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "vector blade: weight = 2.0 | to_vector = [0. 0. 2.]"
+   ]
+  },
+  {
+   "id": "s05_vector_text",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 14,
+   "matlab": "uBlade.toString()",
+   "kind": "text",
+   "value": "<1>",
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "vector u: <1> | grade 1 | weight 1.0"
+   ]
+  },
+  {
+   "id": "s05_nonunit_vector",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 14,
+   "matlab": "[A.Weight; A.BasisMatrix]",
+   "kind": "num",
+   "value": [
+    3.7416573867739413,
+    0.8017837257372732,
+    -0.2672612419124244,
+    0.5345224838248488
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "A: |w| = 3.741657",
+    "direction = [ 0.8018 -0.2673  0.5345]"
+   ]
+  },
+  {
+   "id": "s05_dependent_and_zero",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 14,
+   "matlab": "[dependent.SubspaceDimensions, dependent.Weight, zeroCol.SubspaceDimensions, zeroCol.Weight]",
+   "kind": "num",
+   "value": [
+    1.0,
+    2.23606797749979,
+    0.0,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "dependent columns -> grade 1 | weight = 2.236068",
+    "zero column -> grade 0 | weight 0.0"
+   ]
+  },
+  {
+   "id": "s05_scalar_text",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 14,
+   "matlab": "e3.scalar(2.5).toString()",
+   "kind": "text",
+   "value": "2.5",
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "scalar(2.5): 2.5"
+   ]
+  },
+  {
+   "id": "s05_pseudoscalar_grade",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 14,
+   "matlab": "e3.pseudoscalar(1.0).SubspaceDimensions",
+   "kind": "num",
+   "value": 3.0,
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "pseudoscalar(1.0) has grade 3"
+   ]
+  },
+  {
+   "id": "s05_parallelogram_weight",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 15,
+   "matlab": "S.Weight",
+   "kind": "num",
+   "value": 3.090695714560073,
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "blade weight = 3.090696 | |A x B| = 3.090696"
+   ]
+  },
+  {
+   "id": "s06_sameness_P1_P2",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 18,
+   "matlab": "[P1.isSameSpan(P2), P1.isSameOrientedSpan(P2), P1.isSameSubspace(P2), P1.isNegativeSubspace(P2), P1.isSameUnorientedSubspace(P2)]",
+   "kind": "bool",
+   "value": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "P1 vs P2 (swapped)     -> {'same span': True, 'negative': True, 'same unoriented': True}"
+   ]
+  },
+  {
+   "id": "s06_sameness_P1_P3",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 18,
+   "matlab": "[P1.isSameSpan(P3), P1.isSameOrientedSpan(P3), P1.isSameSubspace(P3), P1.isNegativeSubspace(P3), P1.isSameUnorientedSubspace(P3)]",
+   "kind": "bool",
+   "value": [
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "P1 vs P3 (weight 4)    -> {'same span': True, 'same oriented span': True}"
+   ]
+  },
+  {
+   "id": "s06_sameness_P1_P4",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 18,
+   "matlab": "[P1.isSameSpan(P4), P1.isSameOrientedSpan(P4), P1.isSameSubspace(P4), P1.isNegativeSubspace(P4), P1.isSameUnorientedSubspace(P4)]",
+   "kind": "bool",
+   "value": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "P1 vs P4 (yz)          -> none of the five"
+   ]
+  },
+  {
+   "id": "s06_relative_scale",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 18,
+   "matlab": "P1.getRelativeScale(P3)",
+   "kind": "num",
+   "value": 0.25,
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "relative scale: P1 = lambda * P3 with lambda = 0.25"
+   ]
+  },
+  {
+   "id": "s06_containment",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 18,
+   "matlab": "[plane.containsVector([3; -1; 0]), plane.containsVector([3; -1; 1]), P1.contains(e3.subspace([1; 1; 0])), P1.containsVector(I3(:, 3)), P1.isOrthogonalTo(e3.vector(0, 0, 1)), P1.isOrthogonalTo(P4)]",
+   "kind": "bool",
+   "value": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "contains (3,-1,0) : True",
+    "contains (3,-1,1) : False",
+    "P1 contains the line (1,1,0)? True",
+    "P1 contains e3?               False",
+    "P1 orthogonal to e3 axis?     True",
+    "P1 orthogonal to P4?          False"
+   ]
+  },
+  {
+   "id": "s06_isoclinic_angles",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 18,
+   "matlab": "[anglesEqual; anglesUnequal]",
+   "kind": "num",
+   "value": [
+    0.3,
+    0.3,
+    0.3,
+    0.6999999999999998
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "angles to (0.3, 0.3)-tilted plane: [0.3 0.3]",
+    "angles to (0.3, 0.7)-tilted plane: [0.3 0.7]"
+   ]
+  },
+  {
+   "id": "s06_isoclinic_flags",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 18,
+   "matlab": "isoclinicFlags",
+   "kind": "bool",
+   "value": [
+    true,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "-> isoclinic: True",
+    "-> isoclinic: False"
+   ]
+  },
+  {
+   "id": "s07_outer_products",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 20,
+   "matlab": "[ab.SubspaceDimensions, ab.Weight, va.gaOp(vb).gaOp(vc).Weight, va.gaOp(va).Weight, volume3.SubspaceDimensions, volume3.Weight, plane.gaOp(plane).Weight]",
+   "kind": "num",
+   "value": [
+    2.0,
+    1.0,
+    1.0,
+    0.0,
+    3.0,
+    2.0,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "a ^ b : grade 2 | weight 1.0",
+    "a ^ b ^ c : weight (volume) = 1.0",
+    "a ^ a is the zero blade? True",
+    "plane ^ (2 e3): grade 3 | weight 2.0",
+    "outer with itself: 0.0 (zero blade)"
+   ]
+  },
+  {
+   "id": "s07_scalar_products",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 20,
+   "matlab": "[va.gaSp(va).Weight, va.gaSp(ab).Weight, plane.gaSp(plane).Weight]",
+   "kind": "num",
+   "value": [
+    1.0,
+    0.0,
+    -1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "a * a (scalar product) = 1.0",
+    "a * (a ^ b) is zero (grades differ): True",
+    "plane * plane = -1.0"
+   ]
+  },
+  {
+   "id": "s07_contractions",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 20,
+   "matlab": "[va.leftContraction(ab).toVector(); ab.rightContraction(vb).toVector(); va.leftContraction(vc).Weight; zVolume.SubspaceDimensions; zVolume.Weight; plane.leftContraction(volume3).SubspaceDimensions]",
+   "kind": "num",
+   "value": [
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    2.0,
+    2.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "a _| (a ^ b) = [0. 1. 0.] (= b)",
+    "(a ^ b) _| b = [ 1. -0. -0.] (= a)",
+    "a _| c (orthogonal) weight = 0.0",
+    "z _| volume   : grade 2 | weight 2.0",
+    "plane _| volume: grade 1"
+   ]
+  },
+  {
+   "id": "s08_involution_signs",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 22,
+   "matlab": "involutionSigns",
+   "kind": "num",
+   "value": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     -1.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     1.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     -1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    " 2 |   2   |      -1      |        +1        |      -1",
+    " 3 |   3   |      -1      |        -1        |      +1"
+   ]
+  },
+  {
+   "id": "s08_inverse",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 22,
+   "matlab": "[invV2.BasisMatrix; invV2.Weight; v2.gaSp(invV2).Weight]",
+   "kind": "num",
+   "value": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "inverse of 2 e1 has basis [1. 0. 0. 0.] weight 0.5",
+    "check  (2 e1) * inverse = scalar 1.0"
+   ]
+  },
+  {
+   "id": "s08_duals",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 22,
+   "matlab": "[planeXY.hodgeDual().toVector(); planeXY.complement().toVector(); planeXY.gaUndual().Weight; planeXY.gaDual().Weight; planeXY.SubspaceDimensions + planeXY.DualSubspaceDimensions; plane.gaOp(nDual).Weight]",
+   "kind": "num",
+   "value": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    -1.0,
+    1.0,
+    3.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "Hodge dual of the xy-plane : [0. 0. 1.]",
+    "complement of the xy-plane : [0. 0. 1.]",
+    "undual weight, dual weight : -1.0 1.0",
+    "dimension check: k + (n - k) = 3",
+    "(plane ^ dual).weight   : 1.0"
+   ]
+  },
+  {
+   "id": "s09_join_meet",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 24,
+   "matlab": "[joinPQ.SubspaceDimensions, meetPQ.SubspaceDimensions, Pxy.symmetricDifference(Qtilt).SubspaceDimensions, j1.SubspaceDimensions, m1.SubspaceDimensions, lineX.meet(lineY).SubspaceDimensions]",
+   "kind": "num",
+   "value": [
+    3.0,
+    1.0,
+    2.0,
+    3.0,
+    0.0,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "join grade: 3 | meet grade: 1",
+    "symmetric difference grade: 2",
+    "join(x-line, yz-plane) grade : 3",
+    "meet(x-line, yz-plane) grade : 0",
+    "meet(x-line, y-line) grade   : 0"
+   ]
+  },
+  {
+   "id": "s09_meet_direction",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 24,
+   "matlab": "meetPQ.BasisMatrix",
+   "kind": "abs",
+   "value": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "meet direction: [1. 0. 0.]"
+   ]
+  },
+  {
+   "id": "s09_quotient",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 24,
+   "matlab": "quotient.toVector()",
+   "kind": "num",
+   "value": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "quotient of xy-plane by e1: [ 0. -1.  0.]"
+   ]
+  },
+  {
+   "id": "s10_sums",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 27,
+   "matlab": "[sumParallel.Weight; vSum.toVector(); vSum.Weight; mixedSum.SubspaceDimensions; mixedSum.Weight]",
+   "kind": "num",
+   "value": [
+    7.0,
+    1.0,
+    1.0,
+    0.0,
+    1.4142135623730951,
+    2.0,
+    1.414213562373095
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "weight of sum of parallel planes: 7.0",
+    "e1 + e2 -> [1. 1. 0.]  weight 1.414213562373",
+    "xy-plane + yz-plane (grade n-1): grade 2 | weight 1.414213562373"
+   ]
+  },
+  {
+   "id": "s10_sum_error",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 27,
+   "matlab": "{sumError.identifier, sumError.message}",
+   "kind": "error",
+   "value": [
+    "RuntimeError",
+    "Subspaces are not parallel. Addition would result in a mathematically invalid or mixed-grade structure."
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "e12 + e34 in R^4 raises RuntimeError: Subspaces are not parallel. Addition would result in a mathematically invalid or mixed-grade structure."
+   ]
+  },
+  {
+   "id": "s11_projection_r2",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 29,
+   "matlab": "[proj; rej; refl]",
+   "kind": "num",
+   "value": [
+    0.9999999999999998,
+    0.9999999999999998,
+    1.0000000000000002,
+    -0.9999999999999998,
+    -4.440892098500626e-16,
+    1.9999999999999996
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "projection  P v = [1. 1.]",
+    "rejection   (I-P) v = [ 1. -1.]",
+    "reflection  (2P-I) v = [0. 2.]"
+   ]
+  },
+  {
+   "id": "s11_projection_r3",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 30,
+   "matlab": "[pj; rj; diagLine.reflectVector(p3); plane.reflectVector(p3)]",
+   "kind": "num",
+   "value": [
+    1.9999999999999996,
+    1.9999999999999996,
+    0.0,
+    1.0000000000000004,
+    -0.9999999999999996,
+    2.0,
+    0.9999999999999991,
+    2.999999999999999,
+    -2.0,
+    3.0,
+    1.0,
+    -2.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "projection  : [2. 2. 0.]",
+    "rejection   : [ 1. -1.  2.]",
+    "reflection in line  : [ 1.  3. -2.]",
+    "reflection in plane : [ 3.  1. -2.]"
+   ]
+  },
+  {
+   "id": "s11_projection_matrix",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 30,
+   "matlab": "plane.getProjectionMatrix()",
+   "kind": "num",
+   "value": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "projection matrix P:"
+   ]
+  },
+  {
+   "id": "s11_reflection_matrix",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 30,
+   "matlab": "plane.getReflectionMatrix()",
+   "kind": "num",
+   "value": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "reflection matrix R = 2P - I:"
+   ]
+  },
+  {
+   "id": "s11_minkowski_projection",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 31,
+   "matlab": "pz",
+   "kind": "num",
+   "value": [
+    -0.6666666666666666,
+    -0.3333333333333333
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "projection of (0,1) onto the spacelike line: [-0.6667 -0.3333]"
+   ]
+  },
+  {
+   "id": "s11_hyperplane_reflection",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 32,
+   "matlab": "mirrored.BasisMatrix",
+   "kind": "num",
+   "value": [
+    [
+     -0.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     -0.0
+    ],
+    [
+     -0.0,
+     -0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "plane reflected in hyperplane x+y=0:"
+   ]
+  },
+  {
+   "id": "s12_principal_angles",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 34,
+   "matlab": "tiltAngles",
+   "kind": "num",
+   "value": [
+    0.0,
+    0.5235987755982988
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "angles to tilted plane: [0.0, 0.523599]"
+   ]
+  },
+  {
+   "id": "s12_distances",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 34,
+   "matlab": "[tiltDistances, plane.getBladeDistance(tilted), plane.getVolumeOverlap(tilted)]",
+   "kind": "num",
+   "value": [
+    0.4999999999999999,
+    0.49999999999999994,
+    0.37024024484653045,
+    0.5176380902050415,
+    0.8660254037844386
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "gap / chordal / geodesic: 0.5 0.5 0.37024",
+    "blade distance        : 0.517638",
+    "volume overlap        : 0.866025"
+   ]
+  },
+  {
+   "id": "s13_slerp_lines",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 37,
+   "matlab": "slerpDirections'",
+   "kind": "num",
+   "value": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.9238795325112867,
+     0.3826834323650898,
+     0.0
+    ],
+    [
+     0.7071067811865476,
+     0.7071067811865475,
+     0.0
+    ],
+    [
+     0.38268343236508984,
+     0.9238795325112867,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "t = 0.25:  direction = [0.9239 0.3827 0.    ]",
+    "t = 0.50:  direction = [0.7071 0.7071 0.    ]"
+   ]
+  },
+  {
+   "id": "s13_karcher_two_lines",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 37,
+   "matlab": "mean2.BasisMatrix",
+   "kind": "abs",
+   "value": [
+    0.9779151874815397,
+    0.18146465723085806,
+    0.10369408984620462
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "mean of (1,0,0) and (0.9,0.35,0.2)/|.|: [0.9779 0.1815 0.1037]"
+   ]
+  },
+  {
+   "id": "s13_karcher_angles",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 37,
+   "matlab": "mean2Angles",
+   "kind": "num",
+   "value": [
+    0.2105544324235024,
+    0.21055443242350247
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "angles of mean to both inputs: [0.2106] [0.2106]"
+   ]
+  },
+  {
+   "id": "s15_sphere_from_random_points",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 46,
+   "matlab": "[cFit; rFit]",
+   "kind": "num",
+   "value": [
+    1.0000000000000004,
+    -0.5000000000000007,
+    1.9999999999999998,
+    2.0000000000000004
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "fitted centre: [ 1.  -0.5  2. ]",
+    "fitted radius: 2.0"
+   ]
+  },
+  {
+   "id": "s15_sphere_unit_points",
+   "part": "NuGA_Tutorial_Part2",
+   "cell": 46,
+   "matlab": "[sphereDir.SubspaceDimensions; sphereC; sphereR]",
+   "kind": "num",
+   "value": [
+    3.0,
+    -4.440892098500626e-16,
+    4.440892098500626e-16,
+    0.0,
+    1.0000000000000004
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "sphere direction blade: grade 3",
+    "least-squares centre    : [0. 0. 0.]  radius 1.0"
+   ]
+  },
+  {
+   "id": "s16_sylvester_signs",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 49,
+   "matlab": "etaSyl",
+   "kind": "num",
+   "value": [
+    -1.0,
+    1.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "canonical signs eta : [-1.  1.  1.]"
+   ]
+  },
+  {
+   "id": "s16_sylvester_scalings",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 49,
+   "matlab": "sSq",
+   "kind": "num",
+   "value": [
+    1.3027756377319946,
+    2.302775637731995,
+    3.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "squared scalings s  : [1.3028 2.3028 3.    ]"
+   ]
+  },
+  {
+   "id": "s16_sylvester_flags",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 49,
+   "matlab": "[syl.IsDefinite, syl.IsEuclidean, syl.IsMinkowski]",
+   "kind": "bool",
+   "value": [
+    false,
+    false,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "definite = False | Euclidean = False | Minkowski = False"
+   ]
+  },
+  {
+   "id": "s16_sylvester_frame",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 49,
+   "matlab": "Qo",
+   "kind": "abs",
+   "value": [
+    [
+     -0.28978414868843005,
+     0.9570920264890529,
+     0.0
+    ],
+    [
+     0.9570920264890529,
+     0.28978414868843005,
+     0.0
+    ],
+    [
+     -0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "orthogonal frame Q:"
+   ]
+  },
+  {
+   "id": "s16_base_inner_products",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 50,
+   "matlab": "[syl.innerProduct(xPt, yPt), syl.BaseMetricSpace.innerProduct(xb, yb)]",
+   "kind": "num",
+   "value": [
+    4.5,
+    4.5
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "<x,y>_g                = 4.5",
+    "<Tx,Ty> in base space  = 4.5"
+   ]
+  },
+  {
+   "id": "s16_diagonal_metric",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 50,
+   "matlab": "diagSpace.getMetricMatrix()",
+   "kind": "num",
+   "value": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -2.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "diagonal([1,-2,0]) metric:"
+   ]
+  },
+  {
+   "id": "s16_conjugated_isometry",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 51,
+   "matlab": "syl.isMetricIsometry(RUser)",
+   "kind": "bool",
+   "value": true,
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "conjugated matrix is an isometry of M: True"
+   ]
+  },
+  {
+   "id": "s16_bivector_to_user",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 51,
+   "matlab": "Cb",
+   "kind": "abs",
+   "value": [
+    [
+     0.0,
+     0.0,
+     0.3641390523903283
+    ],
+    [
+     0.0,
+     0.0,
+     0.11025243381060586
+    ],
+    [
+     -0.3641390523903283,
+     -0.11025243381060586,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "bivector mapped to user coords:"
+   ]
+  },
+  {
+   "id": "s17_gram_after",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 53,
+   "matlab": "Borth' * g * Borth",
+   "kind": "num",
+   "value": [
+    [
+     3.0,
+     0.0
+    ],
+    [
+     0.0,
+     11.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-11,
+   "printed": [
+    "Gram after (diagonal in the same metric):"
+   ]
+  },
+  {
+   "id": "s18_witt_metric",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 55,
+   "matlab": "w21.MetricMatrix",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "Witt metric (2,1):"
+   ]
+  },
+  {
+   "id": "s18_witt_counts",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 55,
+   "matlab": "[w21.NullPairCount, w21.TailDimensions, w21.TailSign]",
+   "kind": "num",
+   "value": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "null pairs: 1 | tail dimensions: 1 | tail sign: 1.0"
+   ]
+  },
+  {
+   "id": "s18_witt_null_tests",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 55,
+   "matlab": "[w21.isNullVector([1; 0; 0]), w21.isNullVector([1; 1; 0]), w21.isNullVector([1; -1; 0])]",
+   "kind": "bool",
+   "value": [
+    true,
+    false,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "e1 null?       True",
+    "(1,1,0) null?  False",
+    "(1,-1,0) null? False"
+   ]
+  },
+  {
+   "id": "s18_canonical_diagonal",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 55,
+   "matlab": "D",
+   "kind": "num",
+   "value": [
+    1.0,
+    1.0,
+    -1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "canonical diagonal D: [ 1.  1. -1.]"
+   ]
+  },
+  {
+   "id": "s18_witt_inner_products",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 55,
+   "matlab": "[w21.innerProduct(xw, yw), w21.CanonicalSpace.innerProduct(w21.mapVectorToCanonical(xw), w21.mapVectorToCanonical(yw))]",
+   "kind": "num",
+   "value": [
+    4.5,
+    4.5
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "<x,y> Witt      = 4.5",
+    "<x,y> canonical = 4.5"
+   ]
+  },
+  {
+   "id": "s18_witt_minkowski_metric",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 56,
+   "matlab": "wmk4.getMetricMatrix()",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "metric matrix:"
+   ]
+  },
+  {
+   "id": "s18_witt_minkowski_values",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 56,
+   "matlab": "[wmk4.NullPairCount, wmk4.TailDimensions, wmk4.TailSign, wmk4.innerProduct(uw, vw), wmk4.normSquared(uw), wmk4.normSquared(vw)]",
+   "kind": "num",
+   "value": [
+    1.0,
+    2.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "null pairs r = 1  tail t = 2  tail sign = 1.0",
+    "<u, v> = 1.0   <u, u> = 0.0   <v, v> = 0.0"
+   ]
+  },
+  {
+   "id": "s18_witt_to_canonical",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 56,
+   "matlab": "uCanonical",
+   "kind": "num",
+   "value": [
+    0.7071067811865476,
+    0.0,
+    0.0,
+    0.7071067811865476
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "u in canonical coordinates: [0.7071 0.     0.     0.7071]"
+   ]
+  },
+  {
+   "id": "s19_witt_plane_q",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 58,
+   "matlab": "wittPlaneQ",
+   "kind": "num",
+   "value": [
+    0.0,
+    2.0,
+    2.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "q(np.float64(1.0), np.float64(0.0)) = 0",
+    "q(np.float64(2.0), np.float64(0.5)) = 2"
+   ]
+  },
+  {
+   "id": "s20_witt_converter_vector",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 60,
+   "matlab": "vM",
+   "kind": "num",
+   "value": [
+    0.7071067811865476,
+    0.0,
+    0.0,
+    0.7071067811865476
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "Witt e0 -> canonical coordinates: [0.7071 0.     0.     0.7071]"
+   ]
+  },
+  {
+   "id": "s20_witt_converter_subspace",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 60,
+   "matlab": "[sc.SubspaceDimensions, sc.Weight]",
+   "kind": "num",
+   "value": [
+    2.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "subspace converted: 2 1.0"
+   ]
+  },
+  {
+   "id": "s20_witt_converter_bivector",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 60,
+   "matlab": "CwMetric",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     0.7071067811865476,
+     0.0,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     0.0,
+     0.0,
+     -0.7071067811865476
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.7071067811865476,
+     0.0,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "bivector coefficients (C -> S C S^T):"
+   ]
+  },
+  {
+   "id": "s20_inertia_diagonal",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 61,
+   "matlab": "inertia.InertiaSpaceBase.getMetricMatrixDiagonal()",
+   "kind": "num",
+   "value": [
+    -1.0,
+    1.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "inertia form diagonal: [-1.  1.  1.]"
+   ]
+  },
+  {
+   "id": "s20_diagonal_converter_error",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 61,
+   "matlab": "{diagonalConverterError.identifier, diagonalConverterError.message}",
+   "kind": "error",
+   "value": [
+    "RuntimeError",
+    "The metric eigenvalues must be -1, 0 or +1; use SymmetricToInertiaConverter for other metrics."
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "RuntimeError: The metric eigenvalues must be -1, 0 or +1; use SymmetricToInertiaConverter for other metrics."
+   ]
+  },
+  {
+   "id": "s20_bilinear_inner_products",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 62,
+   "matlab": "[source.innerProduct(pSrc, qSrc), target.innerProduct(bil.toTarget(pSrc), bil.toTarget(qSrc))]",
+   "kind": "num",
+   "value": [
+    -4.5,
+    -4.499999999999998
+   ],
+   "rtol": 1e-09,
+   "atol": 1e-12,
+   "printed": [
+    "source inner product : -4.5",
+    "target inner product : -4.5"
+   ]
+  },
+  {
+   "id": "s20_bilinear_isometry",
+   "part": "NuGA_Tutorial_Part3",
+   "cell": 62,
+   "matlab": "bil.IsIsometry",
+   "kind": "bool",
+   "value": true,
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "is_isometry: True"
+   ]
+  },
+  {
+   "id": "s21_rotation_generator",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 64,
+   "matlab": "BRot.GeneratorMatrix",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     0.7
+    ],
+    [
+     -0.7,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "generator L = C M:"
+   ]
+  },
+  {
+   "id": "s21_boost_generator",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 64,
+   "matlab": "LBoost",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     -0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "[[0. 1.]\n [1. 0.]]"
+   ]
+  },
+  {
+   "id": "s21_outer_product_coefficients",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 65,
+   "matlab": "Bxy.CoefficientsMatrix",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "C of e1^e2:"
+   ]
+  },
+  {
+   "id": "s21_outer_product_norms",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 65,
+   "matlab": "[Bxy.normSquared(), Bxy.magnitude()]",
+   "kind": "num",
+   "value": [
+    1.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "<B,B> = 1.0  magnitude = 1.0"
+   ]
+  },
+  {
+   "id": "s21_boost_plane_generator",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 65,
+   "matlab": "boostPlane.GeneratorMatrix",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     -0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     -0.0
+    ],
+    [
+     -1.0,
+     0.0,
+     0.0,
+     -0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "boost L = C M (time axis is last, eta = (1,1,1,-1)):"
+   ]
+  },
+  {
+   "id": "s22_structure_constants",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 67,
+   "matlab": "JxyPlusJz.CoefficientsMatrix",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "[Jx, Jy] + Jz  (should be 0):"
+   ]
+  },
+  {
+   "id": "s22_commutator",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 67,
+   "matlab": "X3.commutator(Y3).CoefficientsMatrix",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "[X,Y] from the library:"
+   ]
+  },
+  {
+   "id": "s22_killing_ratios",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 67,
+   "matlab": "killingRatios",
+   "kind": "num",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0000000000000007
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "Killing form / trace form for each pair: [1. 1. 1. 1.]"
+   ]
+  },
+  {
+   "id": "s22_killing_form",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 67,
+   "matlab": "Jx.killingForm(Jx)",
+   "kind": "num",
+   "value": -2.0,
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "K(Jx, Jx) = -2.0"
+   ]
+  },
+  {
+   "id": "s22_bch_exponents",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 68,
+   "matlab": "[slopeFirst(1), slopeBch(1)]",
+   "kind": "num",
+   "value": [
+    2.0004708495545405,
+    5.0007554791293645
+   ],
+   "rtol": 1e-10,
+   "atol": 0.005,
+   "printed": [
+    "fitted error exponent: first order X+Y -> 2.00, bch_combinator -> 5.00"
+   ]
+  },
+  {
+   "id": "s23_simple_flags",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 70,
+   "matlab": "[simpleB.isSimpleBlade(), BSimple.isSimpleBlade(), BDouble.isSimpleBlade(), doubleRot.isSimpleBlade(), simple2.isSimpleBlade()]",
+   "kind": "bool",
+   "value": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "is_simple = True",
+    "two planes:          is_simple = False",
+    "double rotation: simple? False",
+    "simple blade: simple? True"
+   ]
+  },
+  {
+   "id": "s23_pfaffians",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 70,
+   "matlab": "[BDouble.pfaffianValue(), det(BDouble.CoefficientsMatrix), doubleRot.pfaffianValue(), doubleRot.magnitude(), simple2.pfaffianValue()]",
+   "kind": "num",
+   "value": [
+    1.0,
+    1.0,
+    2.0,
+    2.23606797749979,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "Pfaffian of the two-plane bivector: 1.0",
+    "Pf(C)^2 == det C: 1.0 == 1.0",
+    "Pfaffian = 2.0",
+    "|B| = 2.236067977",
+    "Pfaffian = 0.0"
+   ]
+  },
+  {
+   "id": "s23_plane_rates",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 70,
+   "matlab": "[[doublePlanes.W], [doubleRotPlanes.W]]",
+   "kind": "num",
+   "value": [
+    2.0,
+    0.5,
+    1.0,
+    2.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "canonical plane coefficients of B_double: [2.0, 0.5]",
+    "rate w = 1.0",
+    "rate w = 2.0"
+   ]
+  },
+  {
+   "id": "s23_plane_vectors",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 70,
+   "matlab": "[doubleRotPlanes(1).U1(:)', doubleRotPlanes(1).U2(:)'; doubleRotPlanes(2).U1(:)', doubleRotPlanes(2).U2(:)']",
+   "kind": "abs",
+   "value": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "plane: u = [1. 0. 0. 0.], v = [0. 1. 0. 0.]",
+    "plane: u = [0. 0. 1. 0.], v = [0. 0. 0. 1.]"
+   ]
+  },
+  {
+   "id": "s23_decomposed_blades",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 70,
+   "matlab": "[simple2Blades{1}.SubspaceDimensions, simple2Blades{1}.Weight]",
+   "kind": "num",
+   "value": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "decomposed to blades: [(2, 2.0)]"
+   ]
+  },
+  {
+   "id": "s24_boost_exponential",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 74,
+   "matlab": "boostedE1",
+   "kind": "num",
+   "value": [
+    1.4330863854487745,
+    1.0265167257081755
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "Minkowski bivector apply_exponential(eta, e1) = [1.4331 1.0265]"
+   ]
+  },
+  {
+   "id": "s24_boost_matrix",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 79,
+   "matlab": "mBoost",
+   "kind": "num",
+   "value": [
+    [
+     1.127625965206381,
+     0.0,
+     0.0,
+     -0.5210953054937475
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     -0.5210953054937475,
+     0.0,
+     0.0,
+     1.127625965206381
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "[[ 1.1276  0.      0.     -0.5211]"
+   ]
+  },
+  {
+   "id": "s24_boost_properties",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 79,
+   "matlab": "[boost.IsProperRotation, boost.Count]",
+   "kind": "num",
+   "value": [
+    1.0,
+    2.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "proper rotation    : True  reflections: 2"
+   ]
+  },
+  {
+   "id": "s24_boosted_event",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 79,
+   "matlab": "boostedEvent",
+   "kind": "num",
+   "value": [
+    2.255251930412762,
+    0.0,
+    0.0,
+    -1.042190610987495
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "boosted event      : [ 2.2553  0.      0.     -1.0422]"
+   ]
+  },
+  {
+   "id": "s25_slerp_flags",
+   "part": "NuGA_Tutorial_Part4",
+   "cell": 82,
+   "matlab": "[norm(BXY.slerp(BYZ, 0.0).CoefficientsMatrix - BXY.CoefficientsMatrix, 'fro') < 1e-12, norm(BXY.slerp(BYZ, 1.0).CoefficientsMatrix - BYZ.CoefficientsMatrix, 'fro') < 1e-12, midBivector.isSimpleBlade()]",
+   "kind": "bool",
+   "value": [
+    true,
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "slerp at t=0 reproduces B_xy: True",
+    "slerp at t=1 reproduces B_yz: True",
+    "midpoint is simple: True"
+   ]
+  },
+  {
+   "id": "s27_composed_rotation",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 85,
+   "matlab": "[Rc.isRotation(), Rc.IsProperRotation]",
+   "kind": "bool",
+   "value": [
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "composition is a rotation: True | proper: True"
+   ]
+  },
+  {
+   "id": "s27_rotation_angle",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 85,
+   "matlab": "angleC",
+   "kind": "num",
+   "value": 1.2,
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "rotation angle from the matrix: 1.2"
+   ]
+  },
+  {
+   "id": "s27_composed_matrix",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 85,
+   "matlab": "Mc",
+   "kind": "num",
+   "value": [
+    [
+     0.3623577544766736,
+     -0.9320390859672264
+    ],
+    [
+     0.9320390859672263,
+     0.3623577544766735
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "matrix equals M_b @ M_a (a applied first): True"
+   ]
+  },
+  {
+   "id": "s27_reflection_image",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 86,
+   "matlab": "Sx.mapVector([2; 0; 1])",
+   "kind": "num",
+   "value": [
+    0.0,
+    -2.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "S(2, 0, 1) = [ 0. -2.  1.]"
+   ]
+  },
+  {
+   "id": "s27_rotation_images",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 86,
+   "matlab": "[r21.mapVector([1; 0; 0]); r11.mapVector([1; 0; 0]); r1111.mapVector([1; 0; 0]); comp.mapVector([1; 0; 0])]",
+   "kind": "num",
+   "value": [
+    -1.3739015790412708e-16,
+    -1.3739015790412708e-16,
+    1.0,
+    -0.9999999999999999,
+    -6.77523078906642e-17,
+    0.0,
+    0.9999999999999998,
+    2.0482412126483422e-16,
+    0.0,
+    0.5000000000000003,
+    0.6123724356957944,
+    0.6123724356957944
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "(r2 * r1) e1 = [0. 0. 1.]",
+    "(r1 * r1) e1 = [-1.  0.  0.]",
+    "(r1 * r1 * r1 * r1) e1 = [1. 0. 0.]",
+    "composite rotation e1 -> [0.5    0.6124 0.6124]"
+   ]
+  },
+  {
+   "id": "s27_r1_properties",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 86,
+   "matlab": "[r1.getPrimaryRotationAngle(), r1.Count, r1.IsProperRotation]",
+   "kind": "num",
+   "value": [
+    1.5707963267948968,
+    2.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "r1: primary angle = 1.570796326795  reflections = 2  proper = True"
+   ]
+  },
+  {
+   "id": "s28_outermorphism_scales",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 89,
+   "matlab": "[S2.ScalingFactor, abs(P3Mapped.Weight), bigCube.Weight, BxyMapped.normSquared() / Bxy.normSquared()]",
+   "kind": "num",
+   "value": [
+    2.0,
+    4.0,
+    8.0,
+    16.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "scaling factor: 2.0",
+    "plane weight before and after: 1.0 4.0",
+    "pseudoscalar weight under scale 2: 8.0",
+    "bivector norm scales by s^2: 16.0"
+   ]
+  },
+  {
+   "id": "s29_rotation_log",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 91,
+   "matlab": "r1.getLogarithmMatrix()",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     -1.5707963267948968,
+     0.0
+    ],
+    [
+     1.5707963267948968,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "log of r1 (generator matrix):"
+   ]
+  },
+  {
+   "id": "s29_rotation_log_bivector",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 91,
+   "matlab": "logR1.CoefficientsMatrix",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     -1.5707963267948968,
+     0.0
+    ],
+    [
+     1.5707963267948968,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "as a bivector:"
+   ]
+  },
+  {
+   "id": "s29_rotation_eigenvalues",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 91,
+   "matlab": "[real(rot3dValues); imag(rot3dValues)]",
+   "kind": "num",
+   "value": [
+    [
+     -0.41614683654714246,
+     -0.41614683654714246,
+     1.0
+    ],
+    [
+     -0.9092974268256818,
+     0.9092974268256818,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "eigenvalues of 2 rad rotation: ['-0.416147-0.909297j', '-0.416147+0.909297j', '1.000000+0.000000j']"
+   ]
+  },
+  {
+   "id": "s29_invariant_planes",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 91,
+   "matlab": "cellfun(@(p) p.SubspaceDimensions, invariantPlanes)",
+   "kind": "num",
+   "value": [
+    2.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "invariant plane (rotation plane) grade: 2"
+   ]
+  },
+  {
+   "id": "s29_identity_component_r1",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 91,
+   "matlab": "[r1.isInIdentityComponent(), r1.hasBivectorLogarithm()]",
+   "kind": "bool",
+   "value": [
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "in identity component : True  has log: True"
+   ]
+  },
+  {
+   "id": "s29_identity_component",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 92,
+   "matlab": "[Rot2.isInIdentityComponent(), Refl2.isInIdentityComponent(), Rot2.hasBivectorLogarithm(), mink2.isIsometry(BEta), Boost.isInIdentityComponent()]",
+   "kind": "bool",
+   "value": [
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "rotation in identity component: True | reflection: False",
+    "rotation has a logarithm: True",
+    "boost is an isometry of diag(1,-1): True",
+    "boost in identity component: True"
+   ]
+  },
+  {
+   "id": "s29_rotation2_log",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 92,
+   "matlab": "Rot2.getLogarithmBivector().CoefficientsMatrix",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     -0.7000000000000002
+    ],
+    [
+     0.7000000000000002,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "log of the rotation (coefficients):"
+   ]
+  },
+  {
+   "id": "s29_boost_log",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 92,
+   "matlab": "boostLog",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     0.8999999999999999
+    ],
+    [
+     0.8999999999999999,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "logarithm matrix:"
+   ]
+  },
+  {
+   "id": "s30_eigenvalue_moduli",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 94,
+   "matlab": "[abs(eigRot), sort(real(eigBoost))]",
+   "kind": "num",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    0.40656965974059966,
+    2.45960311115695
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "moduli: [1. 1. 1.]",
+    "boost eigenvalues   : [0.4066+0.j 2.4596+0.j]"
+   ]
+  },
+  {
+   "id": "s31_scaled_reflection",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 96,
+   "matlab": "[scaled.mapVector([1; 1; 0]); scaled.getInverse().mapVector([-2; 2; 0]); scaled.ScalingFactor]",
+   "kind": "num",
+   "value": [
+    -2.0,
+    2.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    2.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "2 * reflection applied to (1,1,0): [-2.  2.  0.]",
+    "scale s = 2.0  inverse undoes it: [1. 1. 0.]"
+   ]
+  },
+  {
+   "id": "s31_scaled_flags",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 96,
+   "matlab": "[scaled.isScaledRotation(), scaled.isRotation()]",
+   "kind": "bool",
+   "value": [
+    false,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "is a scaled rotation: False  is a rotation: False"
+   ]
+  },
+  {
+   "id": "s31_similarity_test",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 96,
+   "matlab": "[isSim, simSigma]",
+   "kind": "num",
+   "value": [
+    1.0,
+    4.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "similarity test of sR: (True, 4.0)"
+   ]
+  },
+  {
+   "id": "s31_versors_from_matrices",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 97,
+   "matlab": "[back.Count; simFromMatrix.ScalingFactor; simFromMatrix.mapVector([1; 0; 0])]",
+   "kind": "num",
+   "value": [
+    2.0,
+    2.0,
+    -2.7343234630647693e-16,
+    2.0,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "recovered reflections: 2",
+    "from similarity matrix: s = 2.0  map: [0. 2. 0.]"
+   ]
+  },
+  {
+   "id": "s32_velocities",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 99,
+   "matlab": "[speed1, speed2, speedRel, tanh(eta1 + eta2), speed1 + speed2]",
+   "kind": "num",
+   "value": [
+    0.664036770267849,
+    0.46211715726000974,
+    0.8617231593133062,
+    0.8617231593133063,
+    1.1261539275278587
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "v1 = 0.664037, v2 = 0.462117",
+    "(v1+v2)/(1+v1 v2) = 0.861723",
+    "Galilean sum v1+v2 = 1.126154"
+   ]
+  },
+  {
+   "id": "s32_witt_boost_image",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 99,
+   "matlab": "BCan",
+   "kind": "abs",
+   "value": [
+    [
+     1.1854652182422676,
+     0.6366535821482413
+    ],
+    [
+     0.6366535821482413,
+     1.1854652182422676
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "canonical image of the Witt boost:"
+   ]
+  },
+  {
+   "id": "s32_boost_flags",
+   "part": "NuGA_Tutorial_Part5",
+   "cell": 99,
+   "matlab": "[norm(composedBoost - BoSum.getIsometryMatrix(), 'fro') < 1e-12, mink2.isIsometry(BCan)]",
+   "kind": "bool",
+   "value": [
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "boosts compose by adding rapidities: True",
+    "is_isometry in the canonical Minkowski plane: True"
+   ]
+  },
+  {
+   "id": "s34_boost_preserves_q",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 105,
+   "matlab": "[mink2.normSquared(uSp), mink2.normSquared(BoSim.mapVector(uSp))]",
+   "kind": "num",
+   "value": [
+    3.0,
+    3.0000000000000018
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "q(u) before the boost: 3.0 | after: 3.0"
+   ]
+  },
+  {
+   "id": "s34_minkowski_optimal_map",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 105,
+   "matlab": "[mink2.isIsometry(RMk), mink2.similitudeFromIsometryMatrix(RMk, 1.0).mapSubspace(LMk).isSameSpan(LMk2)]",
+   "kind": "bool",
+   "value": [
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "optimal Minkowski map is an isometry: True",
+    "it maps the spacelike line onto the boosted line: True"
+   ]
+  },
+  {
+   "id": "s35_factorisation_counts",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 107,
+   "matlab": "[det(MThree), SThree.Count, size(NFac)]",
+   "kind": "num",
+   "value": [
+    -0.9999999999999993,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "det of a product of three reflections: -1.0",
+    "library reflection count: 3 | reflection vectors shape: (3, 3)"
+   ]
+  },
+  {
+   "id": "s35_factorisation_order",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 107,
+   "matlab": "[forwardMatches, reversedMatches]",
+   "kind": "bool",
+   "value": [
+    true,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "library vectors, forward product equals M: True",
+    "library vectors, reversed product equals M: False"
+   ]
+  },
+  {
+   "id": "s35_duplicate_reflections",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 108,
+   "matlab": "[SPair.Count, SPair.normalizeReflections().Count, cellfun(@(h) h.SubspaceDimensions, rot3Hyperplanes)]",
+   "kind": "num",
+   "value": [
+    1.0,
+    1.0,
+    2.0,
+    2.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "H(n) H(n) H(m): count = 1 | after normalize_reflections: 1",
+    "reflection hyperplanes of Rot3: [2, 2]"
+   ]
+  },
+  {
+   "id": "s36_euclidean_exp_image",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 110,
+   "matlab": "euclideanInExpImage",
+   "kind": "bool",
+   "value": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "rotation about z by 0.9            exp image: True",
+    "Householder reflection (det -1)    exp image: False",
+    "diag(-1,-1,1) (rotation by pi)     exp image: True"
+   ]
+  },
+  {
+   "id": "s36_minkowski_exp_image",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 110,
+   "matlab": "minkowskiInExpImage",
+   "kind": "bool",
+   "value": [
+    true,
+    false,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "boost (eta = 0.7)                  exp image: True",
+    "x -> -x (space reversal)           exp image: False",
+    "t -> -t, x -> -x (-I)              exp image: False"
+   ]
+  },
+  {
+   "id": "s36_log_round_trip",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 111,
+   "matlab": "[norm(Sexp.getIsometryMatrix() - expm(Bs.GeneratorMatrix), 'fro') < 1e-12, norm(expm(logB.GeneratorMatrix) - Sexp.getIsometryMatrix(), 'fro') < 1e-12, norm(logB.GeneratorMatrix - Bs.GeneratorMatrix, 'fro') < 1e-12]",
+   "kind": "bool",
+   "value": [
+    true,
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "similitude matrix equals expm(L): True",
+    "exp(log S) reproduces S: True",
+    "recovered generator matches the original: True"
+   ]
+  },
+  {
+   "id": "s36_log_bivector",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 111,
+   "matlab": "logB.CoefficientsMatrix",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     0.24999999999999986,
+     0.30000000000000004
+    ],
+    [
+     -0.24999999999999986,
+     0.0,
+     0.20000000000000048
+    ],
+    [
+     -0.30000000000000004,
+     -0.20000000000000048,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "recovered generator matches the original: True"
+   ]
+  },
+  {
+   "id": "s37_shear_flags",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 113,
+   "matlab": "[gal.isIsometry(ASh), gal.isIsometryInExpImage(ASh), Gs.hasBivectorLogarithm()]",
+   "kind": "bool",
+   "value": [
+    true,
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "library accepts it as an isometry: True",
+    "in the exponential image: True",
+    "has a bivector logarithm: True"
+   ]
+  },
+  {
+   "id": "s37_shear_log",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 113,
+   "matlab": "LSh",
+   "kind": "num",
+   "value": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.5,
+     0.0,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "logarithm matrix:"
+   ]
+  },
+  {
+   "id": "s38_standard_eigenspaces",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 115,
+   "matlab": "sortrows(stdDims')",
+   "kind": "num",
+   "value": [
+    [
+     2.0,
+     1.0
+    ],
+    [
+     3.0,
+     1.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "standard eigenspace dimensions:    {2.0: 1, 3.0: 1}"
+   ]
+  },
+  {
+   "id": "s38_generalized_eigenspaces",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 115,
+   "matlab": "sortrows(genDims')",
+   "kind": "num",
+   "value": [
+    [
+     2.0,
+     2.0
+    ],
+    [
+     3.0,
+     1.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "generalised eigenspace dimensions: {2.0: 2, 3.0: 1}"
+   ]
+  },
+  {
+   "id": "s38_sylvester_eigenvalues",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 116,
+   "matlab": "eigSylValues",
+   "kind": "num",
+   "value": [
+    -0.9999999999999998,
+    0.5,
+    2.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "eigenvalues: [-1.0, 0.5, 2.0]"
+   ]
+  },
+  {
+   "id": "s38_sylvester_orthogonality",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 116,
+   "matlab": "[eigSylOrthogonal(1, 2), eigSylOrthogonal(1, 3), eigSylOrthogonal(2, 3)]",
+   "kind": "bool",
+   "value": [
+    true,
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "eigenspaces 0 and 1 are g-orthogonal: True",
+    "eigenspaces 1 and 2 are g-orthogonal: True"
+   ]
+  },
+  {
+   "id": "s39_seed_determinism",
+   "part": "NuGA_Tutorial_Part6",
+   "cell": 118,
+   "matlab": "[s1.isSameSubspace(s2), ~s1.isSameSubspace(s3)]",
+   "kind": "bool",
+   "value": [
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "same seed gives the same subspace: True",
+    "different seed gives a different subspace: True"
+   ]
+  },
+  {
+   "id": "s40_pga_point",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 120,
+   "matlab": "pCoordinates",
+   "kind": "num",
+   "value": [
+    1.0000000000000002,
+    2.0,
+    2.9999999999999996
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "point grade: 3 | coordinates: [1. 2. 3.]"
+   ]
+  },
+  {
+   "id": "s40_pga_grades",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 120,
+   "matlab": "[p.SubspaceDimensions, ln.SubspaceDimensions, plZ3.SubspaceDimensions]",
+   "kind": "num",
+   "value": [
+    3.0,
+    2.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "point grade: 3",
+    "line grade: 2 | plane grade: 1"
+   ]
+  },
+  {
+   "id": "s40_pga_incidence",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 120,
+   "matlab": "[p.contains(plZ3), p.contains(ln), originPt.contains(ln), originPt.contains(plZ3)]",
+   "kind": "bool",
+   "value": [
+    true,
+    true,
+    false,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "p lies on the plane z = 3: True",
+    "p lies on the vertical line through (1,2,3): True",
+    "origin lies on that line: False | on the plane z = 3: False"
+   ]
+  },
+  {
+   "id": "s40_pga_planes",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 121,
+   "matlab": "[planeZ.toVector(); translatedPlane.toVector()]",
+   "kind": "num",
+   "value": [
+    0.0,
+    0.0,
+    1.0,
+    -2.0,
+    -0.0,
+    0.0,
+    1.0,
+    -5.000000000000001
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "plane z=2 as a vector (n; delta): [ 0.  0.  1. -2.]",
+    "translated to z=5: [ 0.  0.  1. -5.]"
+   ]
+  },
+  {
+   "id": "s40_pga_flags",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 121,
+   "matlab": "[reflectedOrigin.isSameSpan(pga.point([2; 2; 2])), ptOn.contains(planeZ), ptOff.contains(planeZ)]",
+   "kind": "bool",
+   "value": [
+    true,
+    true,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "point reflection x -> 2p - x: True",
+    "is (1,1,2) on z=2: True  is (1,1,3): False"
+   ]
+  },
+  {
+   "id": "s40_pga_line_text",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 121,
+   "matlab": "xAxisText",
+   "kind": "text",
+   "value": "-<2,3>",
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "ga text: -<2,3>"
+   ]
+  },
+  {
+   "id": "s41_motor_images",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 123,
+   "matlab": "[motorImage; screwImage]",
+   "kind": "num",
+   "value": [
+    0.9999999999999997,
+    1.0000000000000004,
+    0.0,
+    2.6803154833089324e-16,
+    1.0000000000000004,
+    0.5
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "M(1,0,0) = [1. 1. 0.] (expected (1,1,0))",
+    "screw motion moves (1,0,0) to [0.  1.  0.5]"
+   ]
+  },
+  {
+   "id": "s41_motor_log_flags",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 125,
+   "matlab": "[motorRoundTrip, MRt.hasBivectorLogarithm()]",
+   "kind": "bool",
+   "value": [
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "motor -> bivector -> motor acts the same on a point: True",
+    "rigid motion has a logarithm: True"
+   ]
+  },
+  {
+   "id": "s41_motor_interpolation",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 125,
+   "matlab": "interpolatedImages'",
+   "kind": "num",
+   "value": [
+    [
+     1.0000000000000002,
+     0.0,
+     0.0
+    ],
+    [
+     1.2071067811865472,
+     0.5000000000000002,
+     0.0
+    ],
+    [
+     0.9999999999999997,
+     1.0000000000000004,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "t = 0.5: image of (1,0,0) = [1.2071 0.5    0.    ]"
+   ]
+  },
+  {
+   "id": "s41_look_at_and_glide",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 126,
+   "matlab": "[lookOrigin; glide.Count; glideImage]",
+   "kind": "num",
+   "value": [
+    0.0,
+    -3.000000000000003,
+    1.0000000000000009,
+    3.0,
+    1.4999999999999993,
+    0.0,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "look-at motor maps the origin to: [ 0. -3.  1.]",
+    "reflections = 3",
+    "[1.5 0.  0. ]"
+   ]
+  },
+  {
+   "id": "s41_dual_quaternion",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 127,
+   "matlab": "[dqImage; rtImage]",
+   "kind": "num",
+   "value": [
+    1.6967067093471662,
+    0.7173560908995236,
+    0.0,
+    1.3934134186943299,
+    1.4347121817990451,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "dual quaternion motor image of (1,0,0): [1.6967 0.7174 0.    ]",
+    "R . T image of (1,0,0):                [1.3934 1.4347 0.    ]"
+   ]
+  },
+  {
+   "id": "s43_conformal_point",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 132,
+   "matlab": "P1.toVector()",
+   "kind": "num",
+   "value": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "P1 as a vector (e1..e3, e+, e-): [1. 0. 0. 0. 1.]"
+   ]
+  },
+  {
+   "id": "s43_conformal_products",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 132,
+   "matlab": "[mk.innerProduct(P1.toVector(), P2.toVector()), mk.innerProduct(P1.toVector(), P1.toVector())]",
+   "kind": "num",
+   "value": [
+    -1.0,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "P1 . P2   = -1.0",
+    "P1 . P1   = 0.0"
+   ]
+  },
+  {
+   "id": "s43_circle",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 133,
+   "matlab": "[dc.Center; dc.SquaredRadius]",
+   "kind": "num",
+   "value": [
+    -6.134935423688024e-17,
+    -9.387045514550912e-18,
+    0.0,
+    0.9999999999999996
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "circle: centre [-0. -0.  0.] | squared radius 1.0"
+   ]
+  },
+  {
+   "id": "s43_sphere",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 133,
+   "matlab": "[ds.Center; ds.SquaredRadius]",
+   "kind": "num",
+   "value": [
+    0.4999999999999996,
+    0.5,
+    0.5,
+    0.7499999999999996
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "sphere: centre [0.5 0.5 0.5] | squared radius 0.75"
+   ]
+  },
+  {
+   "id": "s43_ipns_sphere",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 133,
+   "matlab": "[dh.Center; dh.SquaredRadius]",
+   "kind": "num",
+   "value": [
+    1.0,
+    0.0,
+    0.0,
+    4.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "IPNS sphere centre [1. 0. 0.] | squared radius 4.0"
+   ]
+  },
+  {
+   "id": "s43_kinds",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 133,
+   "matlab": "{char(dc.Kind), char(ds.Kind), char(comp.Kind)}",
+   "kind": "text",
+   "value": [
+    "ROUND",
+    "ROUND",
+    "ROUND"
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "kind CGaBladeKind.ROUND"
+   ]
+  },
+  {
+   "id": "s43_decode_record",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 133,
+   "matlab": "[comp.Center; comp.SquaredRadius; comp.getWeight()]",
+   "kind": "num",
+   "value": [
+    -6.134935423688024e-17,
+    -9.387045514550912e-18,
+    0.0,
+    0.9999999999999996,
+    1.9999999999999996
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "decoded: kind = CGaBladeKind.ROUND | centre = [0. 0. 0.] | rho^2 = 1.0 | weight = 2.0"
+   ]
+  },
+  {
+   "id": "s43_supporting_simplex",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 133,
+   "matlab": "simplexPoints'",
+   "kind": "num",
+   "value": [
+    [
+     0.5773502691896257,
+     -0.8164965809277258,
+     0.0
+    ],
+    [
+     -0.9957819157813603,
+     -0.09175170953613698,
+     0.0
+    ],
+    [
+     0.4184316465917344,
+     0.9082482904638628,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "[[ 0.5774 -0.8165  0.    ]",
+    " [-0.9958 -0.0918  0.    ]",
+    " [ 0.4184  0.9082  0.    ]]"
+   ]
+  },
+  {
+   "id": "s43_round_containment",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 133,
+   "matlab": "[cga.opnsRoundContainsPoint(circle, [0; -1; 0]), cga.opnsRoundContainsPoint(circle, [0; -2; 0])]",
+   "kind": "bool",
+   "value": [
+    true,
+    false
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "point (0,-1,0) on circle: True",
+    "point (0,-2,0) on circle: False"
+   ]
+  },
+  {
+   "id": "s43_opns_real_round",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 133,
+   "matlab": "[sphCenterRadius.Center; sphCenterRadius.SquaredRadius]",
+   "kind": "num",
+   "value": [
+    -4.440892098500625e-16,
+    4.440892098500626e-16,
+    2.0922405629886321e-32,
+    1.0000000000000009
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "OPNS sphere through 4 points: centre [0. 0. 0.]  rho^2 1.0"
+   ]
+  },
+  {
+   "id": "s43_point_pair_endpoints",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 133,
+   "matlab": "[aEnd; bEnd]",
+   "kind": "num",
+   "value": [
+    4.000000000000001,
+    0.0,
+    0.0,
+    2.000000000000001,
+    0.0,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "point pair endpoints: [4. 0. 0.] [2. 0. 0.]"
+   ]
+  },
+  {
+   "id": "s44_kinds",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 135,
+   "matlab": "{char(cga.getOpnsBladeKind(xAxisBlade)), char(cga.getOpnsBladeKind(tangentBlade)), char(cga.getOpnsBladeKind(directionBlade)), char(cga.getIpnsBladeKind(dualCircle))}",
+   "kind": "text",
+   "value": [
+    "FLAT",
+    "TANGENT",
+    "DIRECTION",
+    "ROUND"
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "x-axis kind: CGaBladeKind.FLAT",
+    "tangent kind: CGaBladeKind.TANGENT | direction kind: CGaBladeKind.DIRECTION",
+    "dual of the circle is IPNS: CGaBladeKind.ROUND"
+   ]
+  },
+  {
+   "id": "s44_flat_queries",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 135,
+   "matlab": "[cga.opnsFlatContainsPoint(xAxisBlade, [5; 0; 0]), cga.opnsFlatDistanceToPoint(xAxisBlade, [0; 2; 0]), cga.ipnsFlatContainsPoint(planeDual, [1; 1; 2])]",
+   "kind": "num",
+   "value": [
+    1.0,
+    2.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "contains (5,0,0): True | dist of (0,2,0): 2.0",
+    "dual plane contains (1,1,2): True"
+   ]
+  },
+  {
+   "id": "s44_dual_circle",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 135,
+   "matlab": "[dualCircleDecoded.Center; dualCircleDecoded.SquaredRadius]",
+   "kind": "num",
+   "value": [
+    1.6434602192104417e-32,
+    1.643460219210442e-32,
+    1.2819751242557095e-16,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "same centre / radius: [0. 0. 0.] 1.0"
+   ]
+  },
+  {
+   "id": "s44_classification_kinds",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 135,
+   "matlab": "cellstr(exampleKinds)",
+   "kind": "text",
+   "value": [
+    "TANGENT",
+    "FLAT",
+    "ROUND",
+    "ROUND",
+    "ROUND"
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "CGA point            CGaBladeKind.TANGENT",
+    "IPNS hyper-plane     CGaBladeKind.FLAT",
+    "OPNS sphere          CGaBladeKind.ROUND"
+   ]
+  },
+  {
+   "id": "s44_point_or_sphere",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 135,
+   "matlab": "examplePointOrSphere",
+   "kind": "bool",
+   "value": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "TANGENT     True",
+    "FLAT        False",
+    "OPNS circle          CGaBladeKind.ROUND       False"
+   ]
+  },
+  {
+   "id": "s44_dual_sphere",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 135,
+   "matlab": "[dd.Center; dd.SquaredRadius]",
+   "kind": "num",
+   "value": [
+    0.4999999999999996,
+    0.5,
+    0.5,
+    0.7499999999999997
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "dual of the OPNS sphere decodes to centre [0.5 0.5 0.5] | squared radius 0.75"
+   ]
+  },
+  {
+   "id": "s45_versor_images",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 139,
+   "matlab": "[cga.decodeOpnsRoundCenter(movedCircle); cga.decodeOpnsRoundCenter(rotV.mapSubspace(circle)); scaledRadiusSq; cga.decodeIpnsRoundCenter(pIn); cga.decodeOpnsRoundCenter(composedV.mapSubspace(circle))]",
+   "kind": "num",
+   "value": [
+    1.3627866550954523e-14,
+    3.5012696319719482e-15,
+    5.000000000000002,
+    -4.930380657631324e-32,
+    -2.1873175026712627e-32,
+    0.0,
+    9.0,
+    0.5,
+    -0.0,
+    -0.0,
+    -2.9384491433095393e-15,
+    9.757446501758065e-15,
+    5.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-11,
+   "printed": [
+    "translated circle centre: [0. 0. 5.]",
+    "rotated by 90 deg about z: [0. 0. 0.]",
+    "scaled by 3: rho^2 -> 9.0",
+    "inversion of the point (2,0,0): [0.5 0.  0. ]",
+    "composed versor centre: [0. 0. 5.]"
+   ]
+  },
+  {
+   "id": "s45_versor_class",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 139,
+   "matlab": "erase(class(rotV), 'nuga.')",
+   "kind": "text",
+   "value": "CanonicalSimilitude",
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "versor machinery: type = CanonicalSimilitude"
+   ]
+  },
+  {
+   "id": "s45_versor_properties",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 139,
+   "matlab": "[rotV.Count, rotV.ScalingFactor]",
+   "kind": "num",
+   "value": [
+    2.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "reflections = 2 | scale = 1.0"
+   ]
+  },
+  {
+   "id": "s45_point_inversion",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 140,
+   "matlab": "invPointCenter",
+   "kind": "num",
+   "value": [
+    0.07142857142857154,
+    0.1428571428571429,
+    0.21428571428571436
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "inversion of (1,2,3) in the unit sphere: [0.0714 0.1429 0.2143]"
+   ]
+  },
+  {
+   "id": "s46_circle_and_line_image",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 142,
+   "matlab": "[circ2Decoded.Center; circ2Decoded.SquaredRadius; lineImageDecoded.Center; lineImageDecoded.SquaredRadius]",
+   "kind": "num",
+   "value": [
+    2.220446049250314e-16,
+    -6.661338147750941e-16,
+    0.9999999999999996,
+    0.25000000000000006,
+    3.674863359965802e-17,
+    0.06249999999999998
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "circle through 3 points: centre [0. 0.]  rho^2 1.0",
+    "inverted line: kind CGaBladeKind.ROUND  centre [0.25 0.  ]  rho^2 0.0625"
+   ]
+  },
+  {
+   "id": "s46_line_image_kind",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 142,
+   "matlab": "char(cga2.getOpnsBladeKind(lineImage))",
+   "kind": "text",
+   "value": "ROUND",
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "inverted line: kind CGaBladeKind.ROUND"
+   ]
+  },
+  {
+   "id": "s46_line_image_contains_origin",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 142,
+   "matlab": "cga2.opnsRoundContainsPoint(lineImage, zeros(2, 1))",
+   "kind": "bool",
+   "value": true,
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "image passes through the origin: True"
+   ]
+  },
+  {
+   "id": "s46_scaling_translation",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 142,
+   "matlab": "[cga2.decodeOpnsRoundSquaredRadius(sc2.mapSubspace(circ2)); translatedCircle.Center; translatedCircle.SquaredRadius]",
+   "kind": "num",
+   "value": [
+    8.999999999999996,
+    1.0000000000000004,
+    -2.0000000000000004,
+    0.9999999999999938
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "circle rho^2 under scaling(3): 9.0",
+    "circle centre under translation (1,-2): [ 1. -2.]  rho^2 1.0"
+   ]
+  },
+  {
+   "id": "s47_screw_points",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 145,
+   "matlab": "screwPoints'",
+   "kind": "num",
+   "value": [
+    [
+     1.8477590650225741,
+     0.7653668647301799,
+     0.24999999999999975
+    ],
+    [
+     1.4142135623730963,
+     1.4142135623730954,
+     0.49999999999999967
+    ],
+    [
+     1.8841109504205295e-15,
+     2.000000000000001,
+     0.9999999999999987
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-11,
+   "printed": [
+    "t = 0.25: point at [1.8478 0.7654 0.25  ]",
+    "t = 0.50: point at [1.4142 1.4142 0.5   ]",
+    "t = 1.00: point at [0. 2. 1.]"
+   ]
+  },
+  {
+   "id": "s48_witt_point",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 148,
+   "matlab": "wcga.point(xPt).toVector()",
+   "kind": "num",
+   "value": [
+    1.0,
+    -7.0,
+    1.0,
+    2.0,
+    3.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "point (1,2,3) in Witt coords (eo, -einf, e1, e2, e3): [ 1. -7.  1.  2.  3.]"
+   ]
+  },
+  {
+   "id": "s48_translated_points",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 148,
+   "matlab": "[cOut; wOut]",
+   "kind": "num",
+   "value": [
+    1.500000000000003,
+    0.9999999999999991,
+    4.999999999999998,
+    1.4999999999999998,
+    0.9999999999999983,
+    4.999999999999999
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "canonical translated point: [1.5 1.  5. ]",
+    "Witt translated point:      [1.5 1.  5. ]"
+   ]
+  },
+  {
+   "id": "s48_witt_circle_kind",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 148,
+   "matlab": "char(wcga.getOpnsBladeKind(wittCircle))",
+   "kind": "text",
+   "value": "ROUND",
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "same circle: kind CGaBladeKind.ROUND"
+   ]
+  },
+  {
+   "id": "s48_witt_circle_centre",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 148,
+   "matlab": "wcga.decodeOpnsRoundCenter(wittCircle)",
+   "kind": "num",
+   "value": [
+    -8.376242589597363e-17,
+    -1.6628468061427604e-16,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "same circle: kind CGaBladeKind.ROUND | centre [0. 0. 0.]"
+   ]
+  },
+  {
+   "id": "s48_translated_spheres",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 148,
+   "matlab": "[cSph.Center; cSph.SquaredRadius; wSph.Center; wSph.SquaredRadius]",
+   "kind": "num",
+   "value": [
+    0.5,
+    -1.0000000000000004,
+    2.000000000000001,
+    2.0000000000000044,
+    0.5,
+    -1.0,
+    2.0,
+    2.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "translated sphere, canonical: [ 0.5 -1.   2. ] 2.0",
+    "translated sphere, Witt:      [ 0.5 -1.   2. ] 2.0"
+   ]
+  },
+  {
+   "id": "s49_affine_line",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 150,
+   "matlab": "[lineAff.Origin; lineAff.SubspaceDimension; lineAff.distanceTo(qAf); lineAff.project(qAf)]",
+   "kind": "num",
+   "value": [
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    3.0,
+    4.999999999999999,
+    0.0,
+    1.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "fitted line: origin [1. 0. 1.]  dimension 1",
+    "distance to (5,3,1): 3.0  projection: [5. 0. 1.]"
+   ]
+  },
+  {
+   "id": "s49_affine_relations",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 150,
+   "matlab": "[intersectionAZ.Origin; lineAff.distanceTo(skewLine); movedAff.Origin; clampedProjection]",
+   "kind": "num",
+   "value": [
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    5.0,
+    3.0,
+    0.0,
+    5.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "intersection with z-axis line: [1. 0. 1.]",
+    "skew line distance: 1.0",
+    "translated origin: [1. 0. 5.]",
+    "clamped projection of (9,3,0) to local x in [-1, 2]: [3. 0. 5.]"
+   ]
+  },
+  {
+   "id": "s49_affine_flags",
+   "part": "NuGA_Tutorial_Part7",
+   "cell": 150,
+   "matlab": "[isempty(lineAff.intersection(skewLine)), lineAff.isParallelTo(nuga.geometry.AffineSubspace([0; 5; 0], e3.subspace([1; 0; 0])))]",
+   "kind": "bool",
+   "value": [
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "intersection empty: True",
+    "parallel to x-shifted copy: True"
+   ]
+  },
+  {
+   "id": "s50_two_sum",
+   "part": "NuGA_Tutorial_Part8",
+   "cell": 153,
+   "matlab": "[sumHi, sumLo]",
+   "kind": "num",
+   "value": [
+    1e+16,
+    1.0
+   ],
+   "rtol": 0.0,
+   "atol": 0.0,
+   "printed": [
+    "fl(1e16 + 1)     = 1e+16",
+    "the lost part e  = 1.0"
+   ]
+  },
+  {
+   "id": "s50_two_product",
+   "part": "NuGA_Tutorial_Part8",
+   "cell": 153,
+   "matlab": "[prodHi, prodLo]",
+   "kind": "num",
+   "value": [
+    1.0,
+    -5.551115123125783e-17
+   ],
+   "rtol": 0.0,
+   "atol": 0.0,
+   "printed": [
+    "fl((1/3) * 3)    = 1.0, exact remainder q = -5.551115123125783e-17"
+   ]
+  },
+  {
+   "id": "s50_compensated_dot",
+   "part": "NuGA_Tutorial_Part8",
+   "cell": 154,
+   "matlab": "[dotDot2, dotCompensated]",
+   "kind": "num",
+   "value": [
+    1.0,
+    1.0
+   ],
+   "rtol": 0.0,
+   "atol": 0.0,
+   "printed": [
+    "dot2 (compensated): 1.0",
+    "compensated_dot   : 1.0"
+   ]
+  },
+  {
+   "id": "s50_sums",
+   "part": "NuGA_Tutorial_Part8",
+   "cell": 154,
+   "matlab": "[sumNumpyOrder, sumNeumaier]",
+   "kind": "num",
+   "value": [
+    66.0,
+    1000.0
+   ],
+   "rtol": 0.0,
+   "atol": 0.0,
+   "printed": [
+    "numpy.sum   : 66.0",
+    "neumaier_sum: 1000.0"
+   ]
+  },
+  {
+   "id": "s53_error_1",
+   "part": "NuGA_Tutorial_Part8",
+   "cell": 162,
+   "matlab": "{errorIdentifiers{1}, errorMessages{1}}",
+   "kind": "error",
+   "value": [
+    "ValueError",
+    "Rotation requires a grade-2 subspace (a plane). Received grade-1."
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "rotation in a plane given by a line: "
+   ]
+  },
+  {
+   "id": "s53_error_2",
+   "part": "NuGA_Tutorial_Part8",
+   "cell": 162,
+   "matlab": "{errorIdentifiers{2}, errorMessages{2}}",
+   "kind": "error",
+   "value": [
+    "RuntimeError",
+    "Quadratic space has a non-Galilean signature."
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "PGA space from a non-Galilean metric: "
+   ]
+  },
+  {
+   "id": "s53_error_3",
+   "part": "NuGA_Tutorial_Part8",
+   "cell": 162,
+   "matlab": "{errorIdentifiers{3}, errorMessages{3}}",
+   "kind": "error",
+   "value": [
+    "RuntimeError",
+    "Quadratic space has a non-Minkowski signature."
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "CGA space from a non-Minkowski metric: "
+   ]
+  },
+  {
+   "id": "s53_error_4",
+   "part": "NuGA_Tutorial_Part8",
+   "cell": 162,
+   "matlab": "{errorIdentifiers{4}, errorMessages{4}}",
+   "kind": "error",
+   "value": [
+    "RuntimeError",
+    "The metric eigenvalues must be -1, 0 or +1; use SymmetricToInertiaConverter for other metrics."
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "diagonal converter on a general metric: "
+   ]
+  },
+  {
+   "id": "s53_error_5",
+   "part": "NuGA_Tutorial_Part8",
+   "cell": 162,
+   "matlab": "{errorIdentifiers{5}, errorMessages{5}}",
+   "kind": "error",
+   "value": [
+    "ValueError",
+    "Basis row count (4) must match the space dimensions (3)."
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "subspace from a 4 x 2 array in R^3: "
+   ]
+  },
+  {
+   "id": "s53_error_6",
+   "part": "NuGA_Tutorial_Part8",
+   "cell": 162,
+   "matlab": "{errorIdentifiers{6}, errorMessages{6}}",
+   "kind": "error",
+   "value": [
+    "ValueError",
+    "Bivector coefficient matrix must be finite and skew-symmetric."
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "bivector from a non-skew matrix: "
+   ]
+  },
+  {
+   "id": "s53_error_7",
+   "part": "NuGA_Tutorial_Part8",
+   "cell": 162,
+   "matlab": "{errorIdentifiers{7}, errorMessages{7}}",
+   "kind": "error",
+   "value": [
+    "ValueError",
+    "Basis vectors must be finite."
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "subspace with a NaN entry: "
+   ]
+  },
+  {
+   "id": "s53_error_8",
+   "part": "NuGA_Tutorial_Part8",
+   "cell": 162,
+   "matlab": "{errorIdentifiers{8}, errorMessages{8}}",
+   "kind": "error_id",
+   "value": [
+    "RuntimeError",
+    "Normal vector at index 0 is null/light-like or zero. Reflections along null vectors are undefined."
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "reflection along a null normal (Minkowski): "
+   ]
+  },
+  {
+   "id": "s54_products",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 164,
+   "matlab": "[toArray(productAB, 3), toArray(wedgeAB, 3), toArray(contraction, 3)].'",
+   "kind": "num",
+   "value": [
+    [
+     2.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     3.0,
+     6.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     3.0,
+     6.0,
+     0.0
+    ],
+    [
+     0.0,
+     2.0,
+     -1.0,
+     0.0,
+     -1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "2 + 1*e01 + 3*e02 + 6*e12",
+    "2*e0 + -1*e1 + -1*e2"
+   ]
+  },
+  {
+   "id": "s54_identities",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 164,
+   "matlab": "[contractionHolds, isAssociative, mapsOuterProduct]",
+   "kind": "bool",
+   "value": [
+    true,
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "identity holds: True",
+    "(a b) c = a (b c): True",
+    "f(a ^ b) = f(a) ^ f(b): True"
+   ]
+  },
+  {
+   "id": "s54_pseudoscalar",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 164,
+   "matlab": "[squareI3; toArray(inverseOnePlusI, 3)]",
+   "kind": "num",
+   "value": [
+    -1.0,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.5
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "I^2 = -1.0",
+    "0.5 + -0.5*e012"
+   ]
+  },
+  {
+   "id": "s54_rotor",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 164,
+   "matlab": "[rotatedE1; rotorAngle; determinantF]",
+   "kind": "num",
+   "value": [
+    0.5000000000000002,
+    0.8660254037844386,
+    0.0,
+    1.0471975511965976,
+    6.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "0.5   0.866 0.",
+    "1.047198",
+    "det f = 6.0"
+   ]
+  },
+  {
+   "id": "s54_plane_split",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 165,
+   "matlab": "splitsExp",
+   "kind": "bool",
+   "value": true,
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "product of the plane exponentials: True"
+   ]
+  },
+  {
+   "id": "s55_null_pair",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 167,
+   "matlab": "[toArray(nullPairProduct, 3), toArray(nullSquare, 3)].'",
+   "kind": "num",
+   "value": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "Multivector(1 + 1*e01)",
+    "Multivector(0)"
+   ]
+  },
+  {
+   "id": "s55_conversions",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 167,
+   "matlab": "[rotorAgrees, versorAgrees, similitudeReturns, bladeReturns]",
+   "kind": "bool",
+   "value": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "as the similitude does: True",
+    "normals, too: True",
+    "back to a similitude: True",
+    "-> blade: True"
+   ]
+  },
+  {
+   "id": "s55_conformal_text",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 168,
+   "matlab": "conformalPointText",
+   "kind": "text",
+   "value": "<o> + <1> + 2 <2> + 3 <3> + 7 <\u221e>",
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "<o> + <1> + 2 <2> + 3 <3> + 7 <\u221e>"
+   ]
+  },
+  {
+   "id": "s56_quaternions",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 170,
+   "matlab": "[quarterTurn; compositionMatrix(:)]",
+   "kind": "num",
+   "value": [
+    2.220446049250313e-16,
+    1.0,
+    0.0,
+    1.1102230246251565e-16,
+    0.9210609940028852,
+    0.3894183423086505,
+    -1.0000000000000002,
+    1.1102230246251565e-16,
+    5.551115123125783e-17,
+    0.0,
+    -0.3894183423086505,
+    0.9210609940028851
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "[0. 1. 0.]"
+   ]
+  },
+  {
+   "id": "s56_screw",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 170,
+   "matlab": "[screw.Axis; screw.Angle; screw.Pitch; screw.Point]",
+   "kind": "num",
+   "value": [
+    0.0,
+    0.0,
+    1.0,
+    2.827433388230814,
+    0.7073553026306459,
+    0.4208077798377318,
+    0.5791922201622682,
+    0.0
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "axis [0. 0. 1.] angle 2.8274 pitch 0.7074",
+    "[0.4208 0.5792 0.    ]"
+   ]
+  },
+  {
+   "id": "s56_path",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 170,
+   "matlab": "path",
+   "kind": "num",
+   "value": [
+    [
+     2.0,
+     2.0259327539638727,
+     2.0481799225558497,
+     2.066690423249367,
+     2.0814217534158557,
+     2.0923400879165595,
+     2.0994203567696585,
+     2.1026463027143567,
+     2.102010518539766,
+     2.097514464092872,
+     2.0891684629265237,
+     2.0769916785951534,
+     2.061012070652648,
+     2.0412663304534076,
+     2.017799796904001,
+     1.9906663523588715,
+     1.9599282988991118,
+     1.9256562152784145,
+     1.887928794864642,
+     1.8468326649491515,
+     1.8024621878387412,
+     1.754919244186953,
+     1.704312999062231,
+     1.6507596512900649,
+     1.5943821666446762,
+     1.5353099955028648,
+     1.4736787756083314,
+     1.4096300206289567,
+     1.3433107952221623,
+     1.2748733773544463,
+     1.204474908650449,
+     1.1322770335743955,
+     1.0584455282724137,
+     0.9831499199279392,
+     0.9065630975042334,
+     0.8288609147677974,
+     0.7502217865041927,
+     0.6708262788534141,
+     0.590856694705459,
+     0.5104966551080872,
+     0.4299306776479028,
+     0.34934375277286733,
+     0.26892091902906334,
+     0.18884683818699588,
+     0.10930537123305628,
+     0.030479156199665125,
+     -0.04745081119650174,
+     -0.1243055931453032,
+     -0.19990872060870712,
+     -0.2740865985177039,
+     -0.3466689043702167,
+     -0.4174889793147418,
+     -0.48638421082175176,
+     -0.5531964060641887,
+     -0.6177721551497275,
+     -0.6799631833707633,
+     -0.739626691663315,
+     -0.7966256844931163,
+     -0.850829284415997,
+     -0.9021130325903073
+    ],
+    [
+     0.0,
+     0.07631498508984362,
+     0.1537846447447948,
+     0.23223109808392994,
+     0.31147422137510083,
+     0.3913320616235357,
+     0.471621254360676,
+     0.5521574446739488,
+     0.6327557105107342,
+     0.7132309872845632,
+     0.7933984928085915,
+     0.8730741515806477,
+     0.9520750174456345,
+     1.0302196936647978,
+     1.1073287494273245,
+     1.183225131847899,
+     1.2577345725042268,
+     1.3306859875810417,
+     1.4019118707018308,
+     1.471248677546269,
+     1.5385372013702339,
+     1.6036229385661567,
+     1.6663564434243296,
+     1.7265936712805918,
+     1.784196309262482,
+     1.8390320938744158,
+     1.890975114692669,
+     1.9399061034728458,
+     1.9857127080059982,
+     2.0282897500945873,
+     2.067539467055937,
+     2.1033717361986586,
+     2.135704281756614,
+     2.16446286380527,
+     2.189581448726669,
+     2.211002360831604,
+     2.2286764147908436,
+     2.242563028571348,
+     2.2526303166181365,
+     2.2588551630678593,
+     2.2612232748259675,
+     2.2597292143856045,
+     2.2543764123128565,
+     2.2451771593697134,
+     2.2321525782928004,
+     2.2153325752927024,
+     2.1947557713852355,
+     2.170469413712339,
+     2.1425292670562057,
+     2.110999485795756,
+     2.075952466599454,
+     2.037468682192699,
+     1.9956364965815043,
+     1.950551962156712,
+     1.9023185991446296,
+     1.8510471579105063,
+     1.7968553646606207,
+     1.7398676511268942,
+     1.680214868854696,
+     1.6180339887498953
+    ],
+    [
+     0.0,
+     0.03389830508474576,
+     0.06779661016949153,
+     0.10169491525423731,
+     0.13559322033898308,
+     0.1694915254237288,
+     0.20338983050847456,
+     0.23728813559322035,
+     0.2711864406779661,
+     0.3050847457627119,
+     0.3389830508474576,
+     0.37288135593220345,
+     0.4067796610169492,
+     0.4406779661016949,
+     0.4745762711864407,
+     0.5084745762711864,
+     0.5423728813559322,
+     0.576271186440678,
+     0.6101694915254237,
+     0.6440677966101696,
+     0.6779661016949154,
+     0.711864406779661,
+     0.7457627118644068,
+     0.7796610169491525,
+     0.8135593220338982,
+     0.8474576271186438,
+     0.8813559322033898,
+     0.9152542372881355,
+     0.9491525423728813,
+     0.9830508474576272,
+     1.0169491525423728,
+     1.0508474576271185,
+     1.0847457627118644,
+     1.1186440677966103,
+     1.152542372881356,
+     1.1864406779661016,
+     1.2203389830508475,
+     1.2542372881355934,
+     1.2881355932203387,
+     1.322033898305085,
+     1.3559322033898304,
+     1.3898305084745761,
+     1.423728813559322,
+     1.4576271186440677,
+     1.4915254237288136,
+     1.5254237288135593,
+     1.5593220338983051,
+     1.5932203389830508,
+     1.6271186440677967,
+     1.6610169491525422,
+     1.694915254237288,
+     1.7288135593220344,
+     1.7627118644067794,
+     1.7966101694915257,
+     1.8305084745762712,
+     1.8644067796610169,
+     1.8983050847457632,
+     1.9322033898305082,
+     1.9661016949152543,
+     2.0
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "the CGA motor agrees: True"
+   ]
+  },
+  {
+   "id": "s56_flags",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 170,
+   "matlab": "[compositionAgrees, motorAgrees]",
+   "kind": "bool",
+   "value": [
+    true,
+    true
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "matrix product: True",
+    "motor agrees: True"
+   ]
+  },
+  {
+   "id": "s57_class",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 172,
+   "matlab": "[classDimension, rhoBalanced]",
+   "kind": "num",
+   "value": [
+    3.0,
+    2.6433881538694202e-17
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "dimension of the class: 3",
+    "balanced operator: 0.0"
+   ]
+  },
+  {
+   "id": "s57_spectrum",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 172,
+   "matlab": "spectrum",
+   "kind": "num",
+   "value": [
+    [
+     6.885548211090183e-17,
+     8.783876672639804e-16,
+     1.8245477186852647e-16,
+     1.9747646356790381e-16,
+     4.199021975853319e-16,
+     4.608794137589714e-16,
+     4.769594058303791e-16,
+     1.622518521527381e-16,
+     2.9965375875148475e-16,
+     1.5561510676940847e-16,
+     1.7632984864475405e-16,
+     1.9201247867282442e-16,
+     1.215887824017719e-16,
+     1.8027725993423794e-16,
+     2.182196533842496e-16,
+     1.122285457648412e-16,
+     1.2176782930381906e-16,
+     3.1883422294724045e-17,
+     1.2057605858553685e-16,
+     8.118698094854662e-17,
+     9.304653848415497e-17,
+     1.552105762998493e-16,
+     1.386579177572794e-16,
+     1.4142148978688108e-16,
+     5.141867889015683e-17,
+     1.41421489786881e-16,
+     1.386579177572794e-16,
+     1.552105762998493e-16,
+     9.304653848415501e-17,
+     8.11869809485466e-17,
+     1.2057605858553687e-16,
+     3.188342229472403e-17,
+     1.2176782930381906e-16,
+     1.1222854576484112e-16,
+     2.1821965338424966e-16,
+     1.8027725993423794e-16,
+     1.2158878240177192e-16,
+     1.9201247867282447e-16,
+     1.76329848644754e-16,
+     1.5561510676940855e-16,
+     2.9965375875148475e-16,
+     1.6225185215273814e-16,
+     4.769594058303791e-16,
+     4.608794137589713e-16,
+     4.199021975853318e-16,
+     1.9747646356790376e-16,
+     1.8245477186852645e-16,
+     8.783876672639805e-16
+    ],
+    [
+     5.543002573179367e-16,
+     9.698984960084594e-16,
+     9.205264677741578e-17,
+     1.4736613595542203e-16,
+     2.516468066692309e-16,
+     1.7999999999999998,
+     4.733451066265253e-16,
+     5.557566833878597e-16,
+     1.4721804717813682e-16,
+     2.4001537125966813e-16,
+     4.598964640750195e-16,
+     1.4201706107607653e-16,
+     3.422724973215666e-16,
+     3.8618010596624143e-16,
+     2.557161869131042e-16,
+     3.3813812072025974e-16,
+     1.3296222051584225e-16,
+     1.510060543136412e-16,
+     1.32284235082303e-16,
+     6.100211014956995e-16,
+     1.0492738091859404e-15,
+     6.098916863993046e-16,
+     4.0733226494605186e-16,
+     2.7514389076892625e-16,
+     4.3775097788260645e-16,
+     2.105316834337487e-16,
+     5.130467126828823e-16,
+     3.683491462516653e-16,
+     1.4903665173611647e-16,
+     1.2172243413182388e-16,
+     3.509292749807615e-16,
+     2.684990214814844e-16,
+     2.291413837371775e-16,
+     1.783192761365536e-16,
+     6.619680721165534e-16,
+     3.695238931524355e-16,
+     5.867746574792433e-16,
+     5.133011308937033e-17,
+     4.616963043199442e-16,
+     2.814434376493545e-16,
+     1.0005940853568905e-16,
+     3.5424901052126954e-16,
+     3.866077121996893e-16,
+     6.176523389471125e-16,
+     6.652961677512951e-16,
+     3.9052155021302144e-16,
+     1.4847010309778608e-16,
+     6.000000000000001
+    ],
+    [
+     5.543002573179367e-16,
+     6.000000000000001,
+     1.4847010309778608e-16,
+     1.98966837456976e-16,
+     6.652961677512951e-16,
+     6.316245317744628e-16,
+     3.866077121996893e-16,
+     3.7923574457947216e-16,
+     1.0005940853568904e-16,
+     6.856512592272168e-16,
+     4.616963043199442e-16,
+     2.2165219820453615e-16,
+     5.867746574792433e-16,
+     5.300955657062907e-16,
+     6.619680721165534e-16,
+     1.0562334338718635e-16,
+     2.291413837371775e-16,
+     3.2001694885463267e-16,
+     3.509292749807615e-16,
+     4.0044698858773666e-16,
+     1.4903665173611644e-16,
+     2.7536027680912607e-16,
+     5.130467126828823e-16,
+     2.527176887947179e-16,
+     4.3775097788260645e-16,
+     2.528598264565223e-16,
+     4.0733226494605177e-16,
+     7.694768287494993e-16,
+     1.0492738091859404e-15,
+     7.066135094625035e-16,
+     1.3228423508230295e-16,
+     3.6201563441074177e-16,
+     1.3296222051584225e-16,
+     4.596481013632453e-16,
+     2.557161869131042e-16,
+     3.420986526860368e-16,
+     3.422724973215666e-16,
+     3.780823257783371e-16,
+     4.598964640750196e-16,
+     1.5227226753865546e-16,
+     1.472180471781368e-16,
+     4.872725498718547e-16,
+     4.733451066265253e-16,
+     1.8000000000000003,
+     2.51646806669231e-16,
+     2.5824606908653785e-16,
+     9.205264677741574e-17,
+     9.607160794490365e-16
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "dimension of the class: 3"
+   ]
+  },
+  {
+   "id": "s57_dft_path",
+   "part": "NuGA_Tutorial_Part9",
+   "cell": 173,
+   "matlab": "permute(cat(3, real(half), imag(half)), [3, 1, 2])",
+   "kind": "num",
+   "value": [
+    [
+     [
+      0.6767766952966369,
+      0.17677669529663687,
+      0.17677669529663687,
+      0.17677669529663687,
+      0.17677669529663687,
+      0.17677669529663687,
+      0.17677669529663687,
+      0.17677669529663687
+     ],
+     [
+      0.17677669529663687,
+      0.7285533905932737,
+      -2.7755575615628914e-17,
+      -0.12499999999999997,
+      -0.17677669529663684,
+      -0.12499999999999999,
+      -2.7755575615628914e-17,
+      0.021446609406726158
+     ],
+     [
+      0.17677669529663687,
+      -2.7755575615628914e-17,
+      0.426776695296637,
+      -2.7755575615628914e-17,
+      0.17677669529663687,
+      -2.7755575615628914e-17,
+      -0.2803300858899106,
+      -2.7755575615628914e-17
+     ],
+     [
+      0.17677669529663687,
+      -0.12499999999999997,
+      -2.7755575615628914e-17,
+      0.7285533905932737,
+      -0.17677669529663684,
+      0.021446609406726158,
+      -2.7755575615628914e-17,
+      -0.12499999999999999
+     ],
+     [
+      0.17677669529663687,
+      -0.17677669529663684,
+      0.17677669529663687,
+      -0.17677669529663684,
+      0.6767766952966369,
+      -0.17677669529663684,
+      0.17677669529663687,
+      -0.17677669529663684
+     ],
+     [
+      0.17677669529663687,
+      -0.12499999999999999,
+      -2.7755575615628914e-17,
+      0.021446609406726158,
+      -0.17677669529663684,
+      0.7285533905932737,
+      -2.7755575615628914e-17,
+      -0.12499999999999997
+     ],
+     [
+      0.17677669529663687,
+      -2.7755575615628914e-17,
+      -0.2803300858899106,
+      -2.7755575615628914e-17,
+      0.17677669529663687,
+      -2.7755575615628914e-17,
+      0.426776695296637,
+      -2.7755575615628914e-17
+     ],
+     [
+      0.17677669529663687,
+      0.021446609406726158,
+      -2.7755575615628914e-17,
+      -0.12499999999999999,
+      -0.17677669529663684,
+      -0.12499999999999997,
+      -2.7755575615628914e-17,
+      0.7285533905932737
+     ]
+    ],
+    [
+     [
+      0.32322330470336313,
+      -0.17677669529663687,
+      -0.17677669529663687,
+      -0.17677669529663687,
+      -0.17677669529663687,
+      -0.17677669529663687,
+      -0.17677669529663687,
+      -0.17677669529663687
+     ],
+     [
+      -0.17677669529663687,
+      -0.05177669529663691,
+      -0.24999999999999997,
+      -0.05177669529663688,
+      0.17677669529663684,
+      0.30177669529663687,
+      0.25,
+      0.3017766952966369
+     ],
+     [
+      -0.17677669529663687,
+      -0.24999999999999997,
+      0.42677669529663687,
+      0.25,
+      -0.17677669529663687,
+      -0.24999999999999997,
+      0.42677669529663687,
+      0.25
+     ],
+     [
+      -0.17677669529663687,
+      -0.05177669529663688,
+      0.25,
+      -0.05177669529663691,
+      0.17677669529663684,
+      0.3017766952966369,
+      -0.24999999999999997,
+      0.30177669529663687
+     ],
+     [
+      -0.17677669529663687,
+      0.17677669529663684,
+      -0.17677669529663687,
+      0.17677669529663684,
+      0.32322330470336313,
+      0.17677669529663684,
+      -0.17677669529663687,
+      0.17677669529663684
+     ],
+     [
+      -0.17677669529663687,
+      0.30177669529663687,
+      -0.24999999999999997,
+      0.3017766952966369,
+      0.17677669529663684,
+      -0.05177669529663691,
+      0.25,
+      -0.05177669529663688
+     ],
+     [
+      -0.17677669529663687,
+      0.25,
+      0.42677669529663687,
+      -0.24999999999999997,
+      -0.17677669529663687,
+      0.25,
+      0.42677669529663687,
+      -0.24999999999999997
+     ],
+     [
+      -0.17677669529663687,
+      0.3017766952966369,
+      0.25,
+      0.30177669529663687,
+      0.17677669529663684,
+      -0.05177669529663688,
+      -0.24999999999999997,
+      -0.05177669529663691
+     ]
+    ]
+   ],
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "printed": [
+    "unitary DFT: True",
+    "= F: True"
+   ]
+  }
+ ]
+}
