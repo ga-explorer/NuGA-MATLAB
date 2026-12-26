@@ -61,6 +61,9 @@
 %   (sections 50-53)
 % * |NuGA_Tutorial_Part9.m|, Part IX: Full multivectors, rigid motions and
 %   symmetry (sections 54-59)
+% * |NuGA_Tutorial_Part10.m|, Part X: Geometric calculus and fits
+%   (sections 60-63)
+% * |NuGA_Tutorial_Part11.m|, Part XI: Kalman filters (sections 64-70)
 %
 % Section by section:
 %
@@ -125,6 +128,17 @@
 %            57. Operators that commute with a symmetry
 %            58. Validation suites
 %            59. API quick reference
+%  Part X    60. Functions of multivectors
+%            61. Functions of vectors, bivectors, blades and similitudes
+%            62. Moving bodies and fits
+%            63. Curved surfaces
+%  Part XI   64. Linear filters
+%            65. Nonlinear functions
+%            66. A moving body
+%            67. A voltage sag
+%            68. Systems with a symmetry, and safe margins
+%            69. Wrong measurements
+%            70. Unknown noise
 
 %% Conventions used throughout
 % The MATLAB API follows the Python API name for name; |PORTING_CONVENTIONS.md|

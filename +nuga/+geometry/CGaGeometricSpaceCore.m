@@ -1,4 +1,4 @@
-classdef CGaGeometricSpaceCore < handle
+classdef CGaGeometricSpaceCore < nuga.geometry.MotionModel
     %CGAGEOMETRICSPACECORE Shared CGA encoder/decoder logic (internal base class).
     %   Port of the private Python class nuga.geometry.canonical_cga._CGaGeometricSpaceCore.
     %   It is internal: use nuga.geometry.CanonicalCGaGeometricSpace or
@@ -509,8 +509,10 @@ classdef CGaGeometricSpaceCore < handle
                 s = obj.identity();
                 return;
             end
-            % Spheres of squared radius sc (applied second) and 1 (applied first) about c.
-            e = 0.5 * (sum(c .* c) - [sc, 1.0]);
+            % Spheres of squared radius sc * r (applied second) and r (applied first) about c, with r = 1 + |c|^2. Every r gives
+            % the same versor. This one keeps the Euclidean size of the normals close to their metric size, far from the origin too.
+            r = 1.0 + sum(c .* c);
+            e = 0.5 * (sum(c .* c) - [sc * r, r]);
             s = obj.Space.similitude([c, c; e - 0.5; e + 0.5]);
         end
 
@@ -1219,7 +1221,7 @@ classdef CGaGeometricSpaceCore < handle
         end
 
         function s = dilation(obj, alpha, euclideanCenter)
-            %DILATION x -> c + alpha (x - c): sphere radius^2 = 1 applied first, then radius^2 = alpha.
+            %DILATION x -> c + alpha (x - c): the inversions in two concentric spheres.
             if isempty(euclideanCenter)
                 error('nuga:ValueError', 'euclidean_center');
             end
@@ -3080,9 +3082,10 @@ classdef CGaGeometricSpaceCore < handle
         end
 
         function m = writeDilationPair(obj, m, j, dim, center, scale)
-            %WRITEDILATIONPAIR Two concentric IPNS spheres (rho^2 = scale, then 1) through writeIpnsSphere. Returns m.
-            col0 = obj.writeIpnsSphere(zeros(dim, 1), center, scale, dim);
-            col1 = obj.writeIpnsSphere(zeros(dim, 1), center, 1.0, dim);
+            %WRITEDILATIONPAIR Two concentric IPNS spheres (rho^2 = scale * r, then r = 1 + |c|^2) through writeIpnsSphere. Returns m.
+            r = 1.0 + sum(center(:) .^ 2);
+            col0 = obj.writeIpnsSphere(zeros(dim, 1), center, scale * r, dim);
+            col1 = obj.writeIpnsSphere(zeros(dim, 1), center, r, dim);
             m(:, j) = col0;
             m(:, j + 1) = col1;
         end
@@ -3244,6 +3247,67 @@ classdef CGaGeometricSpaceCore < handle
         function w = ipw(obj)
             %IPW Inverse pseudoscalar weight of the Minkowski space.
             w = obj.Space.inversePseudoscalarWeight();
+        end
+
+        function m = decodeMotion(obj, versor)
+            %DECODEMOTION The nuga.geometry.EuclideanMotion x -> s R x + t of a versor that keeps e_inf up to a factor.
+            %   det(R) is -1 for an odd versor.
+            n = obj.Dim - 2;
+            S = versor.getSimilarityMatrix();
+            [v, w] = obj.toNullCoordinates(S * obj.nullBasis());
+            if norm(v(:, n + 2)) > obj.Tolerances.Geometric * norm(S, 'fro')
+                error('nuga:ValueError', 'The versor does not map planes to planes, so it is not a Euclidean similarity.');
+            end
+            m = nuga.geometry.EuclideanMotion(v(:, 1:n) * sign(w(n + 1)), v(:, n + 1) / w(n + 1), 1 / abs(w(n + 1)));
+        end
+
+        function F = withVelocityField(obj, versor, f)
+            %WITHVELOCITYFIELD The SimilitudeTangent of a versor whose map moves the points with a nuga.geometry.VelocityField.
+            [n, p] = size(f.Linear);
+            B = obj.nullBasis();
+            E = B(:, 1:n); o = B(:, n + 1); i = B(:, n + 2);
+            W = zeros(n + 2, n + 2, p);
+            for k = 1:p
+                h = E * f.Angular(:, :, k) * E.' / 2 - (E * f.Linear(:, k)) * i.' - (E * f.Special(:, k)) * o.' + f.Scale(k) * (o * i.');
+                W(:, :, k) = h - h.';
+            end
+            F = nuga.calculus.SimilitudeTangent(versor, zeros(1, p), W);
+        end
+
+        function f = velocityField(obj, versor)
+            %VELOCITYFIELD The nuga.geometry.VelocityField of a versor with rates.
+            n = obj.Dim - 2;
+            p = versor.DirectionCount;
+            inside = obj.Space.getMetricMatrix() * obj.nullBasis();
+            a = zeros(n, p); W = zeros(n, n, p); r = zeros(1, p); b = zeros(n, p);
+            for k = 1:p
+                [v, w] = obj.toNullCoordinates(versor.BivectorRates(:, :, k) * inside);
+                W(:, :, k) = (v(:, 1:n) - v(:, 1:n).') / 2;
+                a(:, k) = v(:, n + 1);
+                b(:, k) = v(:, n + 2);
+                r(k) = -w(n + 1);
+            end
+            f = nuga.geometry.VelocityField(n, p, 'Linear', a, 'Angular', W, 'Scale', r, 'Special', b);
+        end
+
+        function M = nullMatrix(obj, versor)
+            %NULLMATRIX The matrix of a versor on the null coordinates (v, w, s) of v + w e_o + s e_inf.
+            [v, w, s] = obj.toNullCoordinates(versor.getIsometryMatrix() * obj.nullBasis());
+            M = [v; w; s];
+        end
+
+        function f = fromNullMatrix(obj, M)
+            %FROMNULLMATRIX The versor with a matrix on the null coordinates, the inverse of nullMatrix.
+            n = obj.Dim - 2;
+            [v, w, s] = obj.toNullCoordinates(eye(n + 2));
+            X = M * [v; w; s];
+            f = obj.Space.similitudeFromIsometryMatrix(obj.fromNullCoordinates(X(1:n, :), X(n + 1, :), X(n + 2, :)), 1);
+        end
+
+        function B = nullBasis(obj)
+            %NULLBASIS The coordinates of the Euclidean unit vectors, e_o and e_inf as columns.
+            n = obj.Dim - 2;
+            B = obj.fromNullCoordinates([eye(n), zeros(n, 2)], [zeros(1, n), 1, 0], [zeros(1, n), 0, 1]);
         end
 
         function n = nullSquaredNorms(obj) %#ok<MANU>

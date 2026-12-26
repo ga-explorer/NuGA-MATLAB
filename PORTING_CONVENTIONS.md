@@ -1,6 +1,6 @@
 # NuGA-MATLAB: porting conventions (NuGApy -> MATLAB)
 
-The MATLAB port follows **NuGApy** (`src/nuga` of https://github.com/ga-explorer/NuGApy, version 0.6.2) as the
+The MATLAB port follows **NuGApy** (`src/nuga` of https://github.com/ga-explorer/NuGApy, version 0.11.0) as the
 source of truth: same classes, same algorithms, same operation order where the Python code documents
 it. Section 11 has the rules of the packages that came with 0.6.1, which are written for MATLAB and are not
 line-by-line ports.

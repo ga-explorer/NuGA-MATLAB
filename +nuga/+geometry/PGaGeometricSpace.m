@@ -1,4 +1,4 @@
-classdef PGaGeometricSpace < handle
+classdef PGaGeometricSpace < nuga.geometry.MotionModel
     %PGAGEOMETRICSPACE Projective GA (dual / IPNS form) over a Galilean canonical space.
     %   Port of nuga.geometry.pga.PGaGeometricSpace. Points are grade-n blades (meets of
     %   hyperplanes) and hyperplanes are vectors n + delta*e0 of the Galilean space
@@ -279,10 +279,117 @@ classdef PGaGeometricSpace < handle
             b = obj.flat(center, attitude, weight).hodgeDual();
         end
 
+        % ------------------------------------------------------------- decoders
+        function tf = isIdeal(obj, pgaBlade)
+            %ISIDEAL True if the element lies at infinity: e0 ^ X = 0, so the blade has no finite point.
+            k = pgaBlade.Grade;
+            % The blade contains e0 if the Euclidean parts of its vectors are dependent.
+            tf = k > 0 && (k >= obj.Dim || min(svd(pgaBlade.BasisMatrix(1:end-1, :))) <= obj.Tolerances.Geometric);
+        end
+
+        function c = decodeCenter(obj, pgaFlat, probe)
+            %DECODECENTER The point of a flat nearest to a probe point or to the origin.
+            if nargin < 3, probe = zeros(obj.Dim - 1, 1); end
+            c = nuga.geometry.Vectors.vec(probe, obj.Dim - 1);
+            obj.needFinite(pgaFlat);
+            if pgaFlat.Grade == 0, return; end
+            % The planes n_j . x + d_j = 0 of the flat are the columns of the basis.
+            Q = pgaFlat.BasisMatrix;
+            [q, r] = qr(Q(1:end-1, :), 0);
+            c = c - q * (r.' \ (Q(1:end-1, :).' * c + Q(end, :).'));
+        end
+
+        function a = decodeAttitude(obj, pgaFlat)
+            %DECODEATTITUDE The weighted Euclidean attitude of a flat, the inverse of flat.
+            n = obj.Dim - 1;
+            k = pgaFlat.Grade;
+            if k == 0
+                star = obj.EuclideanSpaceBase.scalar(pgaFlat.Weight);
+            else
+                obj.needFinite(pgaFlat);
+                star = obj.EuclideanSpaceBase.subspace(pgaFlat.BasisMatrix(1:n, :), pgaFlat.Weight);
+            end
+            a = star.gaUndual(nuga.geometry.PGaGeometricSpace.paritySign(n - k));
+        end
+
+        function s = decodeFlat(obj, pgaFlat, varargin)
+            %DECODEFLAT Struct (Attitude, Center) of a finite flat. The centre is the point nearest to a probe point or to the origin.
+            s = struct('Attitude', obj.decodeAttitude(pgaFlat), 'Center', obj.decodeCenter(pgaFlat, varargin{:}));
+        end
+
+        function c = decodePoint(obj, pgaPoint)
+            %DECODEPOINT The position of a finite point.
+            obj.needGrade(pgaPoint, obj.Dim - 1, 'A point');
+            c = obj.decodeCenter(pgaPoint);
+        end
+
+        function d = decodeDirection(obj, pgaPoint)
+            %DECODEDIRECTION The weighted direction of an ideal point, the inverse of direction.
+            obj.needGrade(pgaPoint, obj.Dim - 1, 'An ideal point');
+            if ~obj.isIdeal(pgaPoint)
+                error('nuga:ValueError', 'The point is finite, so it is not a direction.');
+            end
+            v = pgaPoint.hodgeUndual().toVector();
+            d = v(1:end-1);
+        end
+
+        function s = decodeHyperPlane(obj, pgaPlane)
+            %DECODEHYPERPLANE Struct (Normal, OriginDistance, Weight) of a finite hyperplane Weight * (Normal + OriginDistance * e0).
+            obj.needGrade(pgaPlane, 1, 'A hyperplane');
+            obj.needFinite(pgaPlane);
+            v = pgaPlane.toVector();
+            w = norm(v(1:end-1));
+            s = struct('Normal', v(1:end-1) / w, 'OriginDistance', v(end) / w, 'Weight', w);
+        end
+
+        function s = decodeLine3d(obj, pgaLine)
+            %DECODELINE3D Struct (Direction, Moment, Weight) of a finite line of the three-dimensional space.
+            %   The moment is c x d for a point c of the line.
+            if obj.Dim ~= 4
+                error('nuga:RuntimeError', 'This function is only valid in 3D Euclidean spaces (4D PGA).');
+            end
+            obj.needGrade(pgaLine, 2, 'A line');
+            d = obj.decodeAttitude(pgaLine).toVector();
+            w = norm(d);
+            s = struct('Direction', d / w, 'Moment', cross(obj.decodeCenter(pgaLine), d / w), 'Weight', w);
+        end
+
+        function m = decodeMotion(obj, motor)
+            %DECODEMOTION The nuga.geometry.EuclideanMotion x -> R x + t of a versor. det(R) is -1 for an odd versor.
+            n = obj.Dim - 1;
+            S = motor.getSimilarityMatrix();
+            R = S(1:n, 1:n);
+            % The versor maps the plane n + d e0 to R n + (d - R n . t) e0.
+            m = nuga.geometry.EuclideanMotion(R, -R * S(n + 1, 1:n).');
+        end
+
+        function F = withVelocityField(~, versor, f)
+            %WITHVELOCITYFIELD The SimilitudeTangent of a versor whose map moves the points with a nuga.geometry.VelocityField.
+            [n, p] = size(f.Linear);
+            W = zeros(n + 1, n + 1, p);
+            W(1:n, 1:n, :) = f.Angular;
+            W(1:n, n + 1, :) = reshape(f.Linear, n, 1, p);
+            W(n + 1, 1:n, :) = -reshape(f.Linear, 1, n, p);
+            F = nuga.calculus.SimilitudeTangent(versor, zeros(1, p), W);
+        end
+
+        function f = velocityField(~, versor)
+            %VELOCITYFIELD The nuga.geometry.VelocityField of a versor with rates.
+            W = versor.BivectorRates;
+            n = size(W, 1) - 1;
+            f = nuga.geometry.VelocityField(n, size(W, 3), 'Linear', W(1:n, n + 1, :), 'Angular', W(1:n, 1:n, :));
+        end
+
         % ------------------------------------------------------------- versors
         function s = reflection(obj, pgaFlat)
-            %REFLECTION Versor of the reflections in the basis vectors of a PGA flat.
-            s = obj.sim(pgaFlat.BasisMatrix);
+            %REFLECTION The reflection in a finite flat: in a plane, about a line, or in a point.
+            if pgaFlat.Grade == 0, s = obj.identity(); return; end
+            obj.needFinite(pgaFlat);
+            % The reflections in the planes of the flat commute only if their Euclidean normals are orthogonal. The columns of the basis
+            % are orthogonal together with their e0 entries, which is a different condition.
+            Q = pgaFlat.BasisMatrix;
+            [~, R] = qr(Q(1:end-1, :), 0);
+            s = obj.sim(Q / R);
         end
 
         function s = motorFromBivector(obj, pgaBivector)
@@ -630,6 +737,29 @@ classdef PGaGeometricSpace < handle
         function s = identity(obj)
             %IDENTITY The identity similitude (no reflections).
             s = obj.GalileanSpaceBase.similitude(zeros(obj.Dim, 0));
+        end
+    end
+
+    methods (Hidden)
+        function needFinite(obj, pgaBlade)
+            %NEEDFINITE Raise an error for an element at infinity.
+            if obj.isIdeal(pgaBlade)
+                error('nuga:ValueError', 'The element lies at infinity, so it has no position.');
+            end
+        end
+
+        function needGrade(~, pgaBlade, k, what)
+            %NEEDGRADE Raise an error for a blade of another grade.
+            if pgaBlade.Grade ~= k
+                error('nuga:ValueError', '%s is a blade of grade %d.', what, k);
+            end
+        end
+    end
+
+    methods (Static, Hidden)
+        function s = paritySign(k)
+            %PARITYSIGN -1 for an even number and 1 for an odd one, the sign of the dual in flat.
+            s = 1 - 2 * (mod(k, 2) == 0);
         end
     end
 

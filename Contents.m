@@ -1,5 +1,5 @@
 % NuGA-MATLAB: numerical geometric algebra over real quadratic spaces of any signature
-% Version 0.6.2 (MATLAB port of NuGApy 0.6.2) 24-Dec-2026
+% Version 0.11.0 (MATLAB port of NuGApy 0.11.0) 26-Dec-2026
 %
 % Put this folder on the path; the classes are in the package nuga (+nuga).
 %
@@ -84,10 +84,62 @@
 %   nuga.symmetry.DftCartanStructure, SpinLift, RealifiedDftRotor - The DFT as a rotation.
 %   nuga.symmetry.Polarization, PolarizedHarmonicSpectrum, TimeFrequency - Ellipses and circles in signals.
 %   nuga.symmetry.Passivity, MemorylessPassivity, BalancedStability - Certificates from a symmetry.
+%   nuga.symmetry.ModeDecomposition - The modes of any group.
+%   nuga.symmetry.StateSpaceModel, StabilityMargin - Causal passivity and safe perturbations.
 %
 % Vector signals (package nuga.signals; signals are n x T)
 %   nuga.signals.VectorSignals      - Vector-valued convolution and Fourier transforms.
 %   nuga.signals.PolarDecomposition - Lengths, angles and rotation planes of the samples.
+%
+% Derivatives (package nuga.calculus)
+%   nuga.calculus.Operators              - Derivatives of functions of multivectors.
+%   nuga.calculus.SpaceOperators         - Derivatives of functions of vectors, bivectors, blades and similitudes of the quadratic spaces.
+%   nuga.calculus.ScalarJet              - A number that carries its derivatives.
+%   nuga.calculus.MultivectorJet         - A multivector that carries its derivatives.
+%   nuga.calculus.VectorTangent          - A vector of a quadratic space and its rates.
+%   nuga.calculus.BivectorTangent        - A bivector of a quadratic space and the rates of its coefficient matrix.
+%   nuga.calculus.SubspaceTangent        - A blade w q_1 ^ ... ^ q_k and its rates.
+%   nuga.calculus.SimilitudeTangent      - A similitude S = s R and its rates: S' = (sigma + W M) S.
+%   nuga.calculus.Geodesics              - Geodesics between the subspaces of a space with a positive definite metric, with derivatives.
+%   nuga.calculus.Sensitivity            - How errors of the arguments change the exponential and the logarithm of bivectors.
+%   nuga.calculus.VectorManifold         - A curved surface of any dimension in the vectors of a geometric algebra.
+%   nuga.calculus.ManifoldPoint          - The tangent space and the curvature of a surface at one point.
+%
+% Fits (package nuga.estimation)
+%   nuga.estimation.TransformationFit      - Least-squares fits of motors, similarities and conformal maps to measured objects.
+%   nuga.estimation.FittedObjects          - Flats, rounds and subspaces fitted to data points, with derivatives by the points.
+%   nuga.estimation.LeastSquares           - The Levenberg-Marquardt method for unknowns that live in a group.
+%
+% Kalman filters (package nuga.filtering)
+%   nuga.filtering.LinearKalmanFilter     - The Kalman filter for x' = F x + c + w and z = H x + c + v.
+%   nuga.filtering.Covariance             - A covariance as a square root S with P = S S', and directions about which nothing is known.
+%   nuga.filtering.UpdateGeometry         - A linear measurement as vectors and a blade of a Euclidean space.
+%   nuga.filtering.FilterStep             - A measurement and then a step in time as a linear relation between the blades of covariances.
+%   nuga.filtering.SteadyResponse         - The transfer matrices of a filter in its steady state.
+%   nuga.filtering.SpectralFilters        - Filters as functions of the frequency: Wiener filters and spectra (static methods).
+%   nuga.filtering.Consistency            - Tests that tell whether the covariance of a filter agrees with its errors.
+%   nuga.filtering.KalmanFilter           - The Kalman filter for the states of a nuga.filtering.StateSpace.
+%   nuga.filtering.Gaussian               - A state together with the covariance of its small changes.
+%   nuga.filtering.HuberLoss              - Normal errors up to a distance. A more distant group of numbers pulls with a constant force.
+%   nuga.filtering.StudentTLoss           - Errors with Student's t distribution. A very distant group has almost no influence.
+%   nuga.filtering.RobustLoss             - The base class of the losses, for updates that wrong measurements cannot spoil.
+%   nuga.filtering.NoiseEstimate          - A noise covariance that a filter estimates, while it runs or for recorded data.
+%   nuga.filtering.StateMeasurement       - A measured value of a function of the state.
+%   nuga.filtering.VectorStates           - Vectors, whose changes are added.
+%   nuga.filtering.VersorStates           - The versors that are products of exponentials of some bivectors.
+%   nuga.filtering.SubspaceStates         - Subspaces of one dimension in a space with a positive definite metric.
+%   nuga.filtering.ProductStates          - Several states together, as a cell row.
+%   nuga.filtering.MotorStates            - The transformations of a group as versors of PGA or CGA.
+%   nuga.filtering.MotorFilter            - The Kalman filter for a versor X that takes the coordinates of a body to those of the world.
+%   nuga.filtering.InertialFilter         - The Kalman filter for a body with sensors for its angular velocity and its acceleration.
+%   nuga.filtering.RoundFilter            - The Kalman filter for a circle or a sphere that moves with known or uncertain motions.
+%   nuga.filtering.SubspaceMotionFilter   - The Kalman filter for a subspace that turns with a slowly changing velocity.
+%   nuga.filtering.SymmetricKalmanFilter  - The linear Kalman filter of a system with a symmetry, as one small filter for each mode.
+%   nuga.filtering.CovarianceSymmetry     - The symmetry of covariances: averages, distances, a statistical test and filters with averaged noise.
+%   nuga.filtering.RotatingFrameFilter    - A Kalman filter for a system whose matrices are constant in a frame that turns by the same rotation in each step.
+%   nuga.filtering.PolyphaseTracker       - Follows the phasors of chosen sequences and harmonics of a polyphase signal, sample by sample.
+%   nuga.filtering.UncertainEllipse       - The ellipse of an uncertain phasor, with the errors of its shape and position.
+%   nuga.filtering.PoseSymmetry           - The symmetry of the error of a pose that is measured with a set of points.
 %
 % Converters (package nuga.converters)
 %   nuga.converters.WittMetricConverter           - Exact Witt <-> canonical <-> Sylvester coordinates.
@@ -106,6 +158,8 @@
 %   nuga.geometry.AffineSubspace             - Affine flat: origin plus a Euclidean linear subspace.
 %   nuga.geometry.DualQuaternion             - Dual quaternion of a rigid motion (scalar class of the motors).
 %   nuga.geometry.ConformalRounds            - Accurate centres and radii of rounds and tangents.
+%   nuga.geometry.PGaCalculus, CGaCalculus   - Points, planes, rounds and motions with rates.
+%   nuga.geometry.EuclideanMotion, RigidVelocity, VelocityField - Motions and their velocities.
 %
 % Validations (package nuga.validations; entry points of the NuGApy suites)
 %   runValidations                                                     - python -m nuga.validations: run any suite by name.
@@ -129,6 +183,6 @@
 %
 % Tests and tutorial
 %   runAllTests                 - Run the matlab.unittest suite in tests/ (optionally filtered by name).
-%   tutorial/NuGA_Tutorial.m    - The tutorial (Parts 1-9 in tutorial/NuGA_Tutorial_Part<k>.m).
+%   tutorial/NuGA_Tutorial.m    - The tutorial (Parts 1-11 in tutorial/NuGA_Tutorial_Part<k>.m).
 %
 % See README.md, CHANGELOG.md, PORTING_CONVENTIONS.md and PYTHON_FINDINGS.md.

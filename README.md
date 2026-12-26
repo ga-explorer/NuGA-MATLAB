@@ -13,9 +13,10 @@ geometric algebra (PGA), conformal geometric algebra (CGA) in two coordinate
 layouts, and affine subspaces. Next to these classes, which store blades and
 versors as small matrices, it has full multivectors, quaternions and dual
 quaternions, and two packages for signals: operators that commute with a
-symmetry, and vector-valued convolution.
+symmetry, and vector-valued convolution. Three newer packages add geometric
+calculus, fits of geometric objects and motions, and Kalman filters.
 
-This is version 0.6.2. It follows NuGApy 0.6.2; [CHANGELOG.md](CHANGELOG.md)
+This is version 0.11.0. It follows NuGApy 0.11.0; [CHANGELOG.md](CHANGELOG.md)
 lists what changed.
 
 The port keeps the classes, algorithms, tolerances and operation order of
@@ -47,6 +48,17 @@ NuGApy, and it is tested against NuGApy on the same inputs.
 - **Symmetry and signals.** `nuga.symmetry` projects operators on the class that
   commutes with a group and measures the distance from it; `nuga.signals`
   convolves and transforms vector-valued signals.
+- **Geometric calculus.** `nuga.calculus` gives derivatives of functions of
+  multivectors, vectors, bivectors, blades and similitudes, geodesics of
+  subspaces, and curved surfaces. `nuga.geometry.PGaCalculus` and `CGaCalculus`
+  do this for points, planes, circles, spheres and motions.
+- **Fits.** `nuga.estimation` fits flats, circles, spheres, motors, similarities
+  and conformal maps to data, and has a least-squares solver for versors.
+- **Kalman filters.** `nuga.filtering` has square-root filters for vectors,
+  versors, subspaces, poses with inertial sensors, circles and spheres, with
+  smoothers, steady states and consistency tests; and filters for polyphase
+  signals, rotating frames and any system with a symmetry. Robust losses give wrong
+  measurements a small weight, and `NoiseEstimate` finds noise that is not known.
 - **Validated.** The validation suites of NuGApy (themselves ports of the C#
   accuracy evaluators) are ported in `nuga.validations`.
 
@@ -79,7 +91,7 @@ The companion classes follow the same naming: `nuga.WittSubspace`,
 
 The Python scripts in `tools/` regenerate the reference data of the tests from
 NuGApy; they need NuGApy and its Python environment, but running the tests
-does not. They assume `NuGA-MATLAB` next to a folder `NuGApy` with version 0.6.2 and a Python 3.13 environment (NuGApy uses `math.fma`) where
+does not. They assume `NuGA-MATLAB` next to a folder `NuGApy` with version 0.11.0 and a Python 3.13 environment (NuGApy uses `math.fma`) where
 `nuga` is importable; the header of each script gives its command line.
 
 ## Installation
@@ -157,6 +169,34 @@ Z = [2 .5 .4; .4 2 .5; .5 .4 2.1];
 nuga.symmetry.Operators.rho(Z, group)                  % distance from a balanced operator, 0 to 1
 ```
 
+Derivatives and a Kalman filter:
+
+```matlab
+D = nuga.calculus.Operators;
+x = ga.vector(1, 2, 2);
+D.gradient(@(y) sqrt(sp(y, y)), x)                     % x / |x|
+
+f = nuga.filtering.LinearKalmanFilter([0; 1], eye(2));          % position and velocity
+f.predict([1 1; 0 1], 0.01 * eye(2));                           % one second later
+f.update(1.2, [1 0], 0.1);                                      % the position is measured
+f.Mean, f.Covariance.matrix()
+
+t = (0:399) / 2000;                                             % a 50 Hz supply, one phase lower
+volts = [0.4; 1; 1] .* cos(2*pi*50*t - [0; 2*pi/3; 4*pi/3]);
+tracker = nuga.filtering.PolyphaseTracker(2000, 50, 'Noise', 0.0025, 'AmplitudeNoise', 1);
+estimates = tracker.track(volts);
+estimates{end}.Amplitudes                                       % zero, negative, positive sequence
+
+noise = nuga.filtering.NoiseEstimate(1);                        % the noise is not known, first guess 1
+loss = nuga.filtering.StudentTLoss();                           % wrong values get a small weight
+g = nuga.filtering.LinearKalmanFilter(0, nuga.filtering.Covariance.unknownIn(1));
+for k = 1:200
+    z = 5 + 0.1 * (-1)^k + 4 * (mod(k, 20) == 0);               % one value in 20 is wrong
+    g.update(z, 1, noise, 'Loss', loss);
+end
+g.Mean, noise.matrix()                                          % near 5 and 0.01
+```
+
 ## Data layout
 
 | Data | Layout |
@@ -183,7 +223,9 @@ do. The geometry classes read a plain vector `[w; x; y; z]` as
 `tutorial/` holds a port of the NuGApy notebook `NuGApy_Complete_Tutorial.ipynb`
 as MATLAB scripts with `%%` sections: `NuGA_Tutorial.m` (introduction,
 conventions, setup) and `NuGA_Tutorial_Part1.m` to `NuGA_Tutorial_Part9.m`,
-one per part of the notebook, with the same section numbers and titles. Each
+one per part of the notebook, with the same section numbers and titles.
+`NuGA_Tutorial_Part10.m` (calculus and fits) and `NuGA_Tutorial_Part11.m` (Kalman
+filters) are new. Each
 part is self-contained. Run a part, open it as a Live Script (right-click,
 "Open as Live Script"), or publish it:
 
@@ -208,6 +250,9 @@ NuGA-MATLAB/
 │  ├─ +linalg/           quaternions, dual quaternions, elementary linear maps, factorizations
 │  ├─ +symmetry/         symmetry groups, operators that commute with them, polarization, passivity
 │  ├─ +signals/          vector-valued convolution and Fourier transforms
+│  ├─ +calculus/         derivatives of multivectors and of the objects of a space, geodesics, surfaces
+│  ├─ +estimation/       fits of flats, rounds and motions, least squares for versors
+│  ├─ +filtering/        Kalman filters, smoothers, steady states, filters for symmetric systems
 │  ├─ +converters/       Witt / canonical / Sylvester / inertia / Euclidean / bilinear converters
 │  ├─ +geometry/         PGA, CGA (canonical and Witt layouts), affine subspaces, dual quaternions
 │  └─ +validations/      ports of the NuGApy validation suites
@@ -272,7 +317,10 @@ through invariants. The new packages (`LinalgTest`, `AlgebraTest`,
 `SymmetryTest`, `SignalsTest`) are compared with recorded results of NuGApy and,
 where NuGA.NET has the same member, with the reference values that the C# and
 Python libraries share. `ReflectionCountTest` checks that similitudes of isometry
-matrices have the smallest number of reflections. Some validation test classes run for a few minutes each.
+matrices have the smallest number of reflections. `CalculusTest`,
+`CalculusSpacesTest`, `GeometryCalculusTest`, `EstimationTest`, `LinearFiltersTest`,
+`StateFiltersTest`, `ReadyFiltersTest`, `SymmetricFiltersTest` and `RobustFiltersTest` compare the calculus
+and the filters with 189 recorded cases of NuGApy 0.11.0. Some validation test classes run for a few minutes each.
 
 ## Validations
 
@@ -319,7 +367,7 @@ nnz(cellfun(@(r) r.Passed, results))       % result lines that pass
 
 ## Relationship to NuGApy
 
-NuGA-MATLAB ports NuGApy 0.6.2. NuGApy
+NuGA-MATLAB ports NuGApy 0.11.0. NuGApy
 is the reference: where the port and NuGApy differ on the same deterministic
 input, the port is wrong. The MATLAB-specific choices (1-based indices, an
 emulated fused multiply-add, `RandStream` instead of NumPy generators, error
@@ -342,7 +390,7 @@ If you use NuGA-MATLAB in academic work, please cite NuGApy
 (<https://doi.org/10.5281/zenodo.25012349>):
 
 > Ahmad Hosny Eid. (2026). *NuGApy: Numerical geometric algebra for Python —
-> over real quadratic spaces of any signature* (v0.6.2). Zenodo.
+> over real quadratic spaces of any signature* (v0.11.0). Zenodo.
 > https://doi.org/10.5281/zenodo.25012349
 
 ## License

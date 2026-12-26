@@ -163,7 +163,7 @@ classdef Reflections
                 usable = sizes > tolerance ^ 2;
                 score(usable) = q(usable) .^ 2 ./ sizes(usable);
                 [~, t] = max(score);
-                if ~(abs(q(t)) >= minQuality * sizes(t))
+                if q(t) == 0 || ~(abs(q(t)) >= minQuality * sizes(t))
                     % What is left may be a translation x + z*<w, x>, which is a product of two reflections.
                     rest = sizes - sum(squares(m + 1:end, :), 1);
                     if isscalar(radical) && max(rest) <= tolerance ^ 2

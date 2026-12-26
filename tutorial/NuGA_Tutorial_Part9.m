@@ -342,6 +342,11 @@ fprintf('EuclideanSpaceAccuracyEvaluator, n = 3, 5 trials: %d of %d result lines
 %  Vector signals             nuga.signals.VectorSignals, PolarDecomposition
 %  Kernels                    nuga.kernels.Utils (dot, dot2, neumaierSum, eigh, pinv, lstsq),
 %                             nuga.kernels.Accuracy (twoSum, twoProduct, compensatedDot)
+%  Derivatives                nuga.calculus.Operators (multivectors), SpaceOperators (objects of
+%                             a space), Geodesics, VectorManifold, ScalarJet
+%  Fits                       nuga.estimation.TransformationFit, FittedObjects, LeastSquares
+%  Kalman filters             nuga.filtering.LinearKalmanFilter, KalmanFilter, MotorFilter,
+%                             InertialFilter, PolyphaseTracker, SymmetricKalmanFilter
 %  Validation                 nuga.validations.<Evaluator>.runFullBenchmarks and the
 %                             suites of Section 58
 %
@@ -362,6 +367,8 @@ fprintf('EuclideanSpaceAccuracyEvaluator, n = 3, 5 trials: %d of %d result lines
 % * the numerical machinery: compensated kernels, determinism and
 %   tolerances (Part VIII),
 % * and full multivectors, screw motions and symmetry classes (Part IX).
+%
+% Part X continues with derivatives and fits, and Part XI with Kalman filters.
 %
 % Three companions go further: the NuGApy *API Guide* (the full member
 % reference of every class; the MATLAB names follow the mapping of

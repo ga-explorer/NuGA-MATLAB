@@ -6,8 +6,10 @@ classdef Groups
     %     quarterTurn(n)              U(1)_J on R^(2n): the complex-linear maps, dimension 2n^2
     %     phasorConjugation(n)        the conjugation of phasors
     %     cyclicPhaseShiftWithQuarterTurn(n)                 balanced circuits, dimension 2n
-    %     cyclicPhaseShiftWithQuarterTurnAndConjugation(n)   one real gain per sequence, dimension n
+    %     cyclicPhaseShiftWithQuarterTurnAndConjugation(n)   real circulants, dimension n
     %     specialOrthogonal(n), topsTorus(planes)
+    %     phasePermutations(n)        all permutations of n phases
+    %     dualThreePhase(reciprocal)  two three-phase windings whose axes are 30 degrees apart
     %   Time symmetries of signals with period T and N channels
     %     timeShift(T, N), twistedTimeShift(T, baseBin)
     %     liftToSignals(channelGroup, T), channelAndTime(channelGroup, T)
@@ -99,7 +101,7 @@ classdef Groups
         end
 
         function g = cyclicPhaseShiftWithQuarterTurnAndConjugation(n)
-            %CYCLICPHASESHIFTWITHQUARTERTURNANDCONJUGATION One real gain per sequence (dimension n).
+            %CYCLICPHASESHIFTWITHQUARTERTURNANDCONJUGATION Real circulants, with conjugate gains for the sequences k and n - k (dimension n).
             %   It is built as the finite group of P, J and K. The powers of J have the same
             %   commutant as U(1)_J, and hence the same average.
             g = nuga.symmetry.FiniteMatrixGroup(sprintf('ℤ%d × U(1)_J × ⟨K⟩ on ℝ^%d', n, 2 * n), ...
@@ -115,6 +117,26 @@ classdef Groups
         function g = topsTorus(planes)
             %TOPSTORUS The rotations in the given number of coordinate planes.
             g = nuga.symmetry.TorusGroup(planes);
+        end
+
+        function g = phasePermutations(n)
+            %PHASEPERMUTATIONS All permutations of n phases: devices that treat every pair of phases in the same way.
+            g = nuga.symmetry.PermutationGroup(n);
+        end
+
+        function g = dualThreePhase(reciprocal)
+            %DUALTHREEPHASE Two three-phase windings a1 b1 c1, a2 b2 c2 whose axes are 30 degrees apart, on the six phase quantities.
+            %   A turn by 30 degrees maps a1 to a2, and a2 to -c1, because the axis at 60 degrees is opposite to the one at 240 degrees.
+            %   The group has 12 elements and three planes: one for the fundamental and the harmonics 12k +- 1, one for the harmonics
+            %   12k +- 5, and one for the zero sequences and the harmonics 12k +- 3. If reciprocal is true, the group also has the
+            %   reflection that keeps the axis of a1.
+            if nargin < 1, reciprocal = false; end
+            angles = [0; 120; 240; 30; 150; 270];
+            turn = @(images) double(mod(angles - images.', 360) == 0) - double(mod(angles - images.', 360) == 180);
+            generators = {turn(angles + 30)};
+            name = 'dual three-phase windings';
+            if reciprocal, generators{2} = turn(-angles); name = [name ' with reflection']; end
+            g = nuga.symmetry.FiniteMatrixGroup(name, generators);
         end
 
         % ------------------------------------------------------------ time symmetries

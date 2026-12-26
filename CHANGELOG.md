@@ -1,5 +1,41 @@
 # Changelog
 
+## 0.11.0 (26 December 2026)
+
+This version has the capabilities of NuGApy 0.11.0 and NuGA.NET 0.11.0.
+
+- **Robust updates.** `nuga.filtering.HuberLoss` and `StudentTLoss` give wrong measurements a small weight, with the option
+  `'Loss'` of the filters and of `update`. The result of an update has the property `Weights`.
+- **Unknown noise.** A `nuga.filtering.NoiseEstimate` takes the place of a noise covariance, and the filter improves it with
+  each measurement. `NoiseEstimate.fit` finds the noise with the largest likelihood for recorded data.
+- **Fixed:** with a completely unknown start, a direction that no sensor had shown yet could get a wrong covariance, because of
+  rounding errors.
+- **Fixed:** if the noise of a step depends on the state, `KalmanFilter.smooth` stopped slightly beside the most probable
+  path. This happens in `MotorFilter.predictMotion` for a motion of the other side.
+- **Changed:** `KalmanFilter.smooth` has at most 50 iterations instead of 20.
+- Two new sections in tutorial part 11, and the test class `RobustFiltersTest`. This version was tested with GNU Octave.
+  Please run `runAllTests` once in MATLAB.
+
+## 0.10.1 (26 December 2026)
+
+This version has the capabilities of NuGApy 0.10.1 and NuGA.NET 0.10.1.
+
+- **`nuga.calculus`**: derivatives of functions of multivectors to any order; derivatives of functions of vectors, bivectors,
+  blades and similitudes; geodesics of subspaces; the condition of the exponential and the logarithm; curved surfaces.
+- **`nuga.geometry`**: `PGaCalculus` and `CGaCalculus` for points, lines, planes, circles, spheres and motions with rates;
+  `decodeMotion`, `encodeMotion`, and the velocity fields of rigid motions, similarities and conformal maps.
+- **`nuga.estimation`**: fits of flats, circles, spheres, motors, similarities and conformal maps, and a least-squares solver
+  for versors.
+- **`nuga.filtering`**: Kalman filters for vectors, versors, subspaces, poses with inertial sensors, circles and spheres;
+  smoothers, steady states and consistency tests; filters for systems with a symmetry, for rotating frames and for polyphase
+  signals; Wiener filters; uncertain ellipses.
+- **`nuga.symmetry`**: `ModeDecomposition` for any group, `StateSpaceModel` and `StabilityMargin`, and the groups
+  `phasePermutations` and `dualThreePhase`.
+- **Results that change.** `reflection` of a PGA flat now gives the reflection in the flat itself, as in NuGApy 0.8.1. Before,
+  it used the metric dual, which is a different flat for points and lines.
+- Tutorial parts 10 and 11, and eight new test classes with 189 shared reference cases. This version was tested with GNU
+  Octave. Please run `runAllTests` once in MATLAB.
+
 ## 0.6.2 (24 December 2026)
 
 This version follows NuGApy 0.6.2.

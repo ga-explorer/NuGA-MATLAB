@@ -103,9 +103,16 @@ classdef Commutant
         end
 
         function c = cyclicWithQuarterTurnAndConjugationDecomposition(n)
-            %CYCLICWITHQUARTERTURNANDCONJUGATIONDECOMPOSITION n inequivalent blocks of real type.
-            list = arrayfun(@(k) nuga.symmetry.Commutant.component(sprintf('sequence block %d', k), 1, 2, 1), 0:n - 1, 'UniformOutput', false);
-            c = [list{:}];
+            %CYCLICWITHQUARTERTURNANDCONJUGATIONDECOMPOSITION Cyclic shifts, quarter turns and conjugation: the real circulants.
+            %   The conjugation maps the sequence k to n - k, so these two are one piece of complex type. The zero sequence and, for
+            %   even n, the alternating sequence are of real type.
+            c = nuga.symmetry.Commutant.component('zero sequence', 1, 2, 1);
+            if mod(n, 2) == 0
+                c(end + 1) = nuga.symmetry.Commutant.component('alternating sequence', 1, 2, 1);
+            end
+            for k = 1:floor((n - 1) / 2)
+                c(end + 1) = nuga.symmetry.Commutant.component(sprintf('sequence pair (%d, %d)', k, n - k), 2, 4, 1); %#ok<AGROW>
+            end
         end
 
         function c = specialOrthogonalDecomposition(n)

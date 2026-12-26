@@ -9,6 +9,8 @@ classdef TutorialTest < matlab.unittest.TestCase
     %   reference is tied to the notebook as distributed. Each check also holds the MATLAB
     %   expression that computes the same quantity from the variables of the tutorial script.
     %
+    %   Parts 10 and 11 are not in the notebook. Their references were computed with NuGApy or by hand.
+    %
     %   Only deterministic results are compared: NumPy and MATLAB random streams differ, so values
     %   that depend on random input are not checked. Check kinds:
     %     num       max|m - r| <= rtol * max|r| + atol (rtol 1e-10 by default);
@@ -19,12 +21,12 @@ classdef TutorialTest < matlab.unittest.TestCase
     %     error     identifier nuga:<Python exception> and the same message;
     %     error_id  identifier only (the message quotes a 0-based index in Python, 1-based here).
     %
-    %   Run time: about 30 s for the ten scripts (most of it in Parts 1, 2, 4, 7 and 8).
+    %   Run time: about 30 s for the twelve scripts (most of it in Parts 1, 2, 4, 7 and 8).
 
     properties (TestParameter)
         Script = {'NuGA_Tutorial', 'NuGA_Tutorial_Part1', 'NuGA_Tutorial_Part2', 'NuGA_Tutorial_Part3', ...
             'NuGA_Tutorial_Part4', 'NuGA_Tutorial_Part5', 'NuGA_Tutorial_Part6', 'NuGA_Tutorial_Part7', ...
-            'NuGA_Tutorial_Part8', 'NuGA_Tutorial_Part9'}
+            'NuGA_Tutorial_Part8', 'NuGA_Tutorial_Part9', 'NuGA_Tutorial_Part10', 'NuGA_Tutorial_Part11'}
     end
 
     properties
@@ -54,6 +56,7 @@ classdef TutorialTest < matlab.unittest.TestCase
             checks = testCase.Checks(strcmp({testCase.Checks.part}, Script));
             figuresBefore = findall(groot, 'Type', 'figure');
             scriptPath = fullfile(testCase.TutorialFolder, [Script, '.m']);
+            checks = [checks(:); newChecks(Script)];
             [values, evalErrors, runError] = runAndEvaluate(scriptPath, {checks.matlab});
             close(setdiff(findall(groot, 'Type', 'figure'), figuresBefore));
             testCase.assertEmpty(runError, sprintf('%s raised an error: %s', Script, runError));
@@ -84,6 +87,31 @@ classdef TutorialTest < matlab.unittest.TestCase
                 Script, numel(checks), compared, worst, worstId, worstZero));
         end
     end
+end
+
+function checks = newChecks(script)
+%NEWCHECKS The checks of the parts that are not in the notebook.
+g = (1 + sqrt(5)) / 2;
+switch script
+    case 'NuGA_Tutorial_Part10'
+        list = {'slope.scalarPart()', 4, 1e-10; 'velocity', [2.153322; 0; -2.315859], 1e-6; 'halfAngle', pi / 8, 1e-10
+            'motion.Translation', [0; 0; 0.3], 1e-10; 'gaussian', cos(0.9) / (3 + cos(0.9)), 1e-5; 'third.toString()', '6 e2', 0};
+    case 'NuGA_Tutorial_Part11'
+        list = {'walkMean', [3.2; 2], 1e-10; 'goldenVariance', g, 1e-8; 'rangeMean', [3.109091; 4.145455], 1e-6
+            'position', [1.482886; 0.069380; 0.000191], 2e-6; 'sequences', [0.2; 0.2; 0.8], 1e-6
+            '[ellipse.SemiMajor; abs(ellipse.SemiMinor)]', [1.224745; 0.812404], 1e-6; 'filterDifference', 0, 1e-10; 'safe', 0.049876, 1e-6
+            'positionErrors(1) > 0.2 && all(positionErrors(2:3) < 0.1)', true, 0; 'pointWeights(2) < 0.01', true, 0
+            'all(abs(found - [0.04; 0.25]) < 4 * foundDeviations)', true, 0};
+    otherwise
+        list = cell(0, 3);
+end
+checks = repmat(struct('id', '', 'part', script, 'cell', 0, 'matlab', '', 'kind', 'num', 'value', [], 'rtol', 0, 'atol', 0, 'printed', '-'), ...
+    size(list, 1), 1);
+for k = 1:size(list, 1)
+    checks(k).id = sprintf('%s_%d', script, k);
+    [checks(k).matlab, checks(k).value, checks(k).atol] = list{k, :};
+    if ischar(list{k, 2}), checks(k).kind = 'text'; end
+end
 end
 
 function [zzValues, zzEvalErrors, zzRunError] = runAndEvaluate(zzScriptPath, zzExpressions)
