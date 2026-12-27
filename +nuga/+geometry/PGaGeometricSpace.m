@@ -740,7 +740,59 @@ classdef PGaGeometricSpace < nuga.geometry.MotionModel
         end
     end
 
+    methods
+        % ------------------------------------ affine maps, homographies and cameras
+
+        function f = affineMap(obj, linear, translation, outputSpace)
+            %AFFINEMAP The nuga.geometry.PGaProjectiveMap x -> L x + t. L and t can be []. L need not be invertible or square.
+            if nargin < 2, linear = []; end
+            if nargin < 3, translation = []; end
+            if nargin < 4, outputSpace = []; end
+            rows = [];
+            if ~isempty(outputSpace), rows = outputSpace.Dim - 1; end
+            A = nuga.geometry.PGaProjectiveMap.affineMatrix(obj.Dim - 1, linear, translation, rows);
+            if isempty(outputSpace), outputSpace = obj.ofDimensions(size(A, 1) - 1); end
+            f = nuga.geometry.PGaProjectiveMap(obj, outputSpace, A);
+        end
+
+        function f = motorMap(obj, motor)
+            %MOTORMAP The map of a versor. With it, a motor can be combined with a camera or an affine map.
+            m = obj.decodeMotion(motor);
+            f = obj.affineMap(m.Rotation, m.Translation);
+        end
+
+        function f = homography(obj, matrix, outputSpace)
+            %HOMOGRAPHY The map (x, 1) -> H (x, 1) of homogeneous coordinates, for an invertible matrix H.
+            if nargin < 3, outputSpace = obj; end
+            f = nuga.geometry.PGaProjectiveMap(obj, outputSpace, matrix);
+            if ~f.Outermorphism.IsInvertible, error('nuga:ValueError', 'The matrix of a homography must be invertible.'); end
+        end
+
+        function f = pinholeCamera(obj, calibration, rotation, translation, imageSpace)
+            %PINHOLECAMERA The camera (u, 1) ~ K (R x + t), which maps to a space with one dimension less.
+            %   f = pga.pinholeCamera(K, R, t, imageSpace). R and t take the coordinates of the world to those of the camera,
+            %   which looks along its last axis. K is the calibration matrix. R and t can be [].
+            if nargin < 3, rotation = []; end
+            if nargin < 4, translation = []; end
+            if nargin < 5, imageSpace = []; end
+            n = obj.Dim - 1;
+            if n < 2 || ~isequal(size(calibration), [n, n])
+                error('nuga:ValueError', 'The calibration matrix must have the size %d x %d.', n, n);
+            end
+            A = nuga.geometry.PGaProjectiveMap.affineMatrix(n, rotation, translation, n);
+            if isempty(imageSpace), imageSpace = obj.ofDimensions(n - 1); end
+            f = nuga.geometry.PGaProjectiveMap(obj, imageSpace, double(calibration) * A(1:n, :));
+            if f.Outermorphism.Rank < n, error('nuga:ValueError', 'The calibration and the rotation must be invertible.'); end
+        end
+    end
+
     methods (Hidden)
+        function s = ofDimensions(obj, n)
+            %OFDIMENSIONS This space if it has n dimensions, else a new one.
+            s = obj;
+            if n ~= obj.Dim - 1, s = nuga.geometry.PGaGeometricSpace.create(n); end
+        end
+
         function needFinite(obj, pgaBlade)
             %NEEDFINITE Raise an error for an element at infinity.
             if obj.isIdeal(pgaBlade)

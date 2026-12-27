@@ -21,12 +21,13 @@ classdef TutorialTest < matlab.unittest.TestCase
     %     error     identifier nuga:<Python exception> and the same message;
     %     error_id  identifier only (the message quotes a 0-based index in Python, 1-based here).
     %
-    %   Run time: about 30 s for the twelve scripts (most of it in Parts 1, 2, 4, 7 and 8).
+    %   Run time: about 30 s for the thirteen scripts (most of it in Parts 1, 2, 4, 7 and 8).
 
     properties (TestParameter)
         Script = {'NuGA_Tutorial', 'NuGA_Tutorial_Part1', 'NuGA_Tutorial_Part2', 'NuGA_Tutorial_Part3', ...
             'NuGA_Tutorial_Part4', 'NuGA_Tutorial_Part5', 'NuGA_Tutorial_Part6', 'NuGA_Tutorial_Part7', ...
-            'NuGA_Tutorial_Part8', 'NuGA_Tutorial_Part9', 'NuGA_Tutorial_Part10', 'NuGA_Tutorial_Part11'}
+            'NuGA_Tutorial_Part8', 'NuGA_Tutorial_Part9', 'NuGA_Tutorial_Part10', 'NuGA_Tutorial_Part11', ...
+            'NuGA_Tutorial_Part12'}
     end
 
     properties
@@ -102,6 +103,11 @@ switch script
             '[ellipse.SemiMajor; abs(ellipse.SemiMinor)]', [1.224745; 0.812404], 1e-6; 'filterDifference', 0, 1e-10; 'safe', 0.049876, 1e-6
             'positionErrors(1) > 0.2 && all(positionErrors(2:3) < 0.1)', true, 0; 'pointWeights(2) < 0.01', true, 0
             'all(abs(found - [0.04; 0.25]) < 4 * foundDeviations)', true, 0};
+    case 'NuGA_Tutorial_Part12'
+        list = {'imageOfVector', [5; 4; 7], 1e-12; 'kernelGrade', 1, 0; 'bothSides', [15, 15], 1e-12; 'stretches', [1.370899; 0.787804], 1e-6
+            'areaFactor', 1.08, 1e-12; 'turnAngle', -13.392498, 1e-6; 'kinds.Rotation', true, 0; 'halfError < 1e-13', true, 0
+            'best', [0.970588; 2.058824], 1e-6; 'found.Translation', [0.1106; -0.1899; 6.0043], 1e-3
+            '[found.Calibration(1, 1); found.Calibration(2, 2)]', [801.1; 800.4], 0.1; 'wrongWeight < 0.001', true, 0};
     otherwise
         list = cell(0, 3);
 end

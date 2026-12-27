@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.13.0 (27 December 2026)
+
+This version has the capabilities of NuGApy 0.13.0 and NuGA.NET 0.13.0. It also has the additions of their version 0.12.0,
+which was not released for MATLAB.
+
+- **`nuga.outermorphisms`**: `Outermorphism` is a linear map between two quadratic spaces, for vectors, blades, bivectors,
+  multivectors and derivatives. It has factories for similitudes, reflections, projections, frames, embeddings, direct sums and
+  changes of coordinates, and an adjoint for the metrics of both spaces. `OperatorOutermorphism` is a map of a space to itself.
+- **Decompositions**: `singularValueDecomposition`, `polarDecomposition`, `pseudoinverse`, `lowRankApproximation`.
+- **Flows**: `OuterDerivation` with `exp`, `rateOf` and `commutator`; `log`, `fractionalPower` and `interpolate` of a map.
+- **Classification and invariants**: `isAutomorphism`, `isIsometry`, `isSimilitude` and 15 more tests, `classify`,
+  `determinant`, `signAndLogDeterminant`, `adjugate`, `volumeFactor`, `characteristicCoefficients`, `symmetricPart`,
+  `skewBivector`, `restrict`.
+- **Conversion to similitudes**: `toSimilitude` works for one space, and for two spaces with the same metric matrix.
+  `nearestSimilitude` gives the closest one.
+- **`nuga.geometry`**: `PGaProjectiveMap`, with `affineMap`, `homography`, `pinholeCamera` and `motorMap` of `PGaGeometricSpace`.
+- **`nuga.estimation`**: `ProjectiveMapFit` finds linear maps, affine maps, homographies and cameras from points and lines, with
+  robust losses and the uncertainty of the result.
+- **`nuga.filtering`**: camera measurements of points and lines for a `MotorFilter`. **`nuga.symmetry`**: a Clarke transform as
+  an outermorphism.
+- Tutorial part 12, and the test class `OutermorphismTest`. This version was tested with GNU Octave. Please run `runAllTests`
+  once in MATLAB.
+
 ## 0.11.0 (26 December 2026)
 
 This version has the capabilities of NuGApy 0.11.0 and NuGA.NET 0.11.0.

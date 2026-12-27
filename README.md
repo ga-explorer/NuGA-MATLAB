@@ -25,10 +25,10 @@ the Python port of the original C# library [NuGA.NET](https://github.com/ga-expl
 keeps the classes, algorithms, tolerances and operation order of NuGApy, and it is tested against
 NuGApy on the same inputs.
 
-This is version **0.11.0**. NuGA-MATLAB is one of five libraries with the same capabilities, in C#,
+This is version **0.13.0**. NuGA-MATLAB is one of five libraries with the same capabilities, in C#,
 Python, Julia, MATLAB and Rust/TypeScript: see [The NuGA family](#the-nuga-family).
 
-**Contents:** [The NuGA family](#the-nuga-family) · [What's new](#whats-new-in-v0110) · [Why NuGA-MATLAB?](#why-nuga-matlab) · [Space families](#the-space-families) · [Library map](#library-map) · [Installation](#installation) · [Quick start](#quick-start) · [Numerics](#numerics) · [Geometry](#geometry-on-top-pga-cga-and-affine-subspaces) · [Multivectors, symmetry, rigid motions](#full-multivectors-symmetry-operators-and-rigid-motions) · [Calculus and estimation](#geometric-calculus-and-estimation) · [Kalman filters](#kalman-filters) · [Symmetric systems and signals](#symmetric-systems-and-signals) · [Working in MATLAB](#working-in-matlab) · [Conventions](#conventions) · [Tests and validations](#tests-and-validations) · [Documentation](#documentation) · [Repository layout](#repository-layout) · [Background](#background-and-related-work) · [Citation](#citation) · [License](#license)
+**Contents:** [The NuGA family](#the-nuga-family) · [What's new](#whats-new-in-v0130) · [Why NuGA-MATLAB?](#why-nuga-matlab) · [Space families](#the-space-families) · [Library map](#library-map) · [Installation](#installation) · [Quick start](#quick-start) · [Numerics](#numerics) · [Geometry](#geometry-on-top-pga-cga-and-affine-subspaces) · [Multivectors, symmetry, rigid motions](#full-multivectors-symmetry-operators-and-rigid-motions) · [Calculus and estimation](#geometric-calculus-and-estimation) · [Kalman filters](#kalman-filters) · [Symmetric systems and signals](#symmetric-systems-and-signals) · [Working in MATLAB](#working-in-matlab) · [Conventions](#conventions) · [Tests and validations](#tests-and-validations) · [Documentation](#documentation) · [Repository layout](#repository-layout) · [Background](#background-and-related-work) · [Citation](#citation) · [License](#license)
 
 ## The NuGA family
 
@@ -46,19 +46,30 @@ The five libraries have the same version number, the same capabilities and simil
 examples on this page give the same numbers in each of them. NuGA.NET computes a file of reference
 values, and NuGApy records test cases for random inputs. The tests of the other libraries read both.
 
-## What's new in v0.11.0
+## What's new in v0.13.0
 
-- **Robust updates.** A robust loss gives wrong measurements a small weight: pass
-  `'Loss', nuga.filtering.HuberLoss()` or `'Loss', nuga.filtering.StudentTLoss()` to a filter
-  update, optionally per group of measurements. Use Huber's loss if wrong values are rare, and
-  Student's t distribution if they are common.
-- **Unknown noise.** `nuga.filtering.NoiseEstimate` learns the process and measurement noise while
-  the filter runs, and its method `fit` finds the most likely noise for recorded data. See
-  [Wrong measurements and unknown noise](#wrong-measurements-and-unknown-noise).
-- **Fixed:** with a completely unknown start, a direction that no sensor had shown yet could get a
-  wrong covariance.
-- **Fixed:** if the noise of a step depends on the state, the smoother stopped slightly beside the
-  most probable path.
+This version also has the additions of 0.12.0, which were first in NuGA.NET and NuGApy only.
+
+- **Linear maps between two spaces (0.12.0).** `Outermorphism` maps vectors, blades, bivectors and
+  multivectors from one quadratic space to another, by any `m × n` matrix. See
+  [Linear maps between spaces](#linear-maps-between-spaces).
+- **Affine maps, homographies and cameras (0.12.0)** for PGA, camera measurements for Kalman filters,
+  and reduced Clarke transforms that also map the voltage-current bivector.
+- **The parts of a linear map.** `singularValueDecomposition` and `polarDecomposition` split a map into
+  stretches and an isometry, for the metrics of both spaces. `pseudoinverse` gives the best
+  estimate from weighted measurements, and `lowRankApproximation` the closest simpler map.
+- **Flows.** `OuterDerivation` is the constant velocity of a linear flow. Its exponential is a map,
+  and the logarithm of a map gives it back. `fractionalPower` and `interpolate` use both.
+- **Fits.** `ProjectiveMapFit` and its method `fitOutermorphism` find affine maps, homographies, cameras and
+  other linear maps from measured points and lines, with robust losses and with the uncertainty of
+  the result. `cameraParameters` gives the calibration and the pose of a camera.
+- **Classification.** `isAutomorphism`, `isIsometry`, `isSimilitude` and 15 more tests, or all of
+  them in one step with `classify`.
+- **Invariants.** `determinant`, `signAndLogDeterminant`, `adjugate`, `volumeFactor`, the
+  trace and `characteristicCoefficients`.
+- **Conversion to similitudes.** `toSimilitude` works between two spaces too, if they have the same
+  metric matrix. `nearestSimilitude` gives the closest similitude of any invertible map.
+- **Also new:** `symmetricPart`, `skewBivector`, `restrict` (to a subspace) and `directSum`.
 
 [CHANGELOG.md](CHANGELOG.md) lists the changes of all versions: calculus, estimation, Kalman filters and symmetric systems came with 0.10.1.
 
@@ -116,6 +127,7 @@ and so on.
 | Spaces, blades, bivectors and similitudes of the five families | `nuga` |
 | Converters between metrics and coordinate layouts | `nuga.converters` |
 | PGA, CGA and affine subspaces | `nuga.geometry` |
+| Linear maps between two spaces | `nuga.outermorphisms` |
 | Sparse full multivectors in any metric, rotors, versors, outermorphisms, frames | `nuga.algebra` |
 | Quaternions, dual quaternions, and linear maps stored by planes and directions | `nuga.linalg` |
 | Geometric calculus | `nuga.calculus` |
@@ -219,6 +231,69 @@ cga.decodeIpnsBlade(moved).Center                            % → [1; 2; 5]
   computation in one metric into a computation in another: symmetric to diagonal, inertia or
   Euclidean coordinates, bilinear spaces, and Witt to canonical coordinates.
 
+### Linear maps between spaces
+
+An outermorphism extends a linear map to blades by `f(a ∧ b) = f(a) ∧ f(b)`. Use it for maps between two
+spaces, and for maps that are not similitudes, such as projections and stretches.
+
+```matlab
+from = @nuga.outermorphisms.Outermorphism.fromMatrix;
+spacetime = nuga.CanonicalQuadraticSpace.fromSignature(3, 1, 0);
+f = from(spacetime, [1 0 0 1; 0 2 0 0; 0 0 1 1], e3);
+f.mapVector([1; 2; 3; 4])                                    % → [5; 4; 7]
+f.mapSubspace(spacetime.subspace([1 0; 0 1; 0 1; 0 0]))      % the image of a plane
+f.Rank, f.kernel()                                           % → 3, and the line of (1, 0, 1, -1)
+f.adjoint()                                                  % f(x).y = x.adjoint(y) for the metrics of both spaces
+
+mirror = nuga.outermorphisms.Outermorphism.hyperplaneReflection(spacetime, [1; 1; 0; 0]);
+mirror.determinant()                                         % → -1
+```
+
+A map has the decompositions of its matrix, for the metrics of its spaces, and tests for its kind:
+
+```matlab
+g = from(nuga.EuclideanQuadraticSpace.euclidean(2), [1.2 0.5; 0 0.9]);   % the deformation of a sheet
+g.singularValueDecomposition().SingularValues                % → [1.3709; 0.7878]
+g.determinant()                                              % → 1.08
+parts = g.polarDecomposition();                              % first the stretch, then the isometry
+turn = parts.Isometry.toSimilitude();                        % a rotation by 13.39 degrees
+[g.isAutomorphism(), g.isSimilitude(), parts.Isometry.isRotation()]      % → [1, 0, 1]
+half = g.log().exp(0.5);                                     % the state after half of the time
+```
+
+For PGA, `affineMap`, `homography` and `pinholeCamera` create maps of points, lines and planes:
+
+```matlab
+pga = nuga.geometry.PGaGeometricSpace.create(3);
+camera = pga.pinholeCamera([800 0 320; 0 800 240; 0 0 1]);
+camera.mapPoints([1; 0.5; 4])                                % → [520; 340]
+imageLine = camera.mapFlat(pga.line([1; 0.5; 4], [0; 1; 1]));            % the image of a line
+sight = camera.pullBackFlat(imageLine);                      % the plane through the camera and the line
+```
+
+Maps can be found from measured data. Here a camera is found from the corners and the face centres of a
+cube, seen with whole pixels (simulated data). One corner has a wrong match, which the robust loss
+almost ignores:
+
+```matlab
+original = pga.pinholeCamera([800 0 320; 0 800 240; 0 0 1], [], [0.1; -0.2; 6]);
+[z, y, x] = ndgrid([-1 1], [-1 1], [-1 1]);
+cube = [x(:) y(:) z(:); eye(3); -eye(3)].';
+pixels = round(original.mapPoints(cube));
+pixels(:, 4) = pixels(:, 4) + [40; -25];                     % a wrong match
+
+imageSpace = nuga.geometry.PGaGeometricSpace.create(2);
+found = nuga.estimation.ProjectiveMapFit(pga, imageSpace, 'Loss', nuga.filtering.StudentTLoss()).fit(cube, pixels);
+c = found.Map.cameraParameters();
+c.Calibration(1, 1), c.Translation                           % → 801.1 pixels, and [0.111; -0.190; 6.004]
+found.Weights(4)                                             % → 0.00025
+```
+
+- In a space with an indefinite metric, some maps have no singular value decomposition or no polar
+  decomposition. These methods then give an error. The metric of PGA is degenerate, so for an affine map
+  use its linear part.
+- Not every map has a real logarithm: a reflection has none.
+
 ## Full multivectors, symmetry operators, and rigid motions
 
 Multivectors hold only their nonzero terms, in any metric, with rotors, versors, outermorphisms and
@@ -252,6 +327,7 @@ derivatives are exact up to rounding, and there is no step size to choose.
 | Rates of points, lines, planes, circles, spheres and motions in PGA and CGA, and velocities of moving bodies | `nuga.geometry.PGaCalculus`, `nuga.geometry.CGaCalculus`, `decodeMotion` |
 | Fits of flats, circles and spheres | `nuga.estimation.FittedObjects` |
 | Fits of motors, similarities and conformal maps | `nuga.estimation.TransformationFit`, `nuga.estimation.LeastSquares` |
+| Fits of linear maps, affine maps, homographies and cameras, from points and lines | `nuga.estimation.ProjectiveMapFit` |
 
 ```matlab
 D = nuga.calculus.Operators;
@@ -263,7 +339,6 @@ spin = e3.bivectorFromOuterProduct([1; 0; 0], [0; 0; 1]);
 S.differential(@(b) b.exp().mapVector([1; 2; 3]), 0.5 * spin, spin)      % → [2.1533; 0; -2.3159]
 
 % The rigid motion that fits measured points best
-pga = nuga.geometry.PGaGeometricSpace.create(3);
 points = [0 1 0 0; 0 0 2 0; 0 0 0 3];                        % the columns are points
 measured = [1 1 -1 1; 0 1 0 0; 0 0.01 0 3];
 fit = nuga.estimation.TransformationFit(pga, 'rigid').points(points, measured);
@@ -425,7 +500,8 @@ NuGApy, so operators on whole signals are the same matrices in both libraries.
 `tutorial/` holds a port of the NuGApy notebook `NuGApy_Complete_Tutorial.ipynb` as MATLAB scripts
 with `%%` sections: `NuGA_Tutorial.m` (introduction, conventions, setup) and `NuGA_Tutorial_Part1.m`
 to `NuGA_Tutorial_Part9.m`, one per part of the notebook, with the same section numbers and titles.
-`NuGA_Tutorial_Part10.m` (calculus and fits) and `NuGA_Tutorial_Part11.m` (Kalman filters) are new.
+`NuGA_Tutorial_Part10.m` (calculus and fits), `NuGA_Tutorial_Part11.m` (Kalman filters) and
+`NuGA_Tutorial_Part12.m` (linear maps between spaces) are new.
 Each part is self-contained. Run a part, open it as a Live Script (right-click, "Open as Live
 Script"), or publish it:
 
@@ -502,7 +578,8 @@ the C# and Python libraries share. `ReflectionCountTest` checks that similitudes
 matrices have the smallest number of reflections. `CalculusTest`, `CalculusSpacesTest`,
 `GeometryCalculusTest`, `EstimationTest`, `LinearFiltersTest`, `StateFiltersTest`,
 `ReadyFiltersTest`, `SymmetricFiltersTest` and `RobustFiltersTest` compare the calculus and the
-filters with 189 recorded cases of NuGApy 0.11.0. Some validation test classes run for a few minutes
+filters with 189 recorded cases of NuGApy 0.11.0. `OutermorphismTest` compares the linear maps with the
+reference values that all five libraries share. Version 0.13.0 was tested with GNU Octave. Some validation test classes run for a few minutes
 each.
 
 ### Validations
@@ -555,7 +632,7 @@ Python time), so run the oracles with few trials, e.g.
 
 The Python scripts in `tools/` regenerate the reference data of the tests from NuGApy. They need
 NuGApy and its Python environment, but running the tests does not. They assume `NuGA-MATLAB` next to
-a folder `NuGApy` with version 0.11.0 and a Python 3.13 environment (NuGApy uses `math.fma`) where
+a folder `NuGApy` with version 0.13.0 and a Python 3.13 environment (NuGApy uses `math.fma`) where
 `nuga` is importable. The header of each script gives its command line.
 
 ## Documentation
@@ -563,7 +640,7 @@ a folder `NuGApy` with version 0.11.0 and a Python 3.13 environment (NuGApy uses
 | Document | Contents |
 |---|---|
 | `help nuga.<Class>`, `help NuGA-MATLAB` | The help of each class, and the list of the main classes ([Contents.m](Contents.m)) |
-| [Tutorial scripts](tutorial/) | The NuGApy tutorial as MATLAB scripts, with two new parts: see [Tutorial](#tutorial) |
+| [Tutorial scripts](tutorial/) | The NuGApy tutorial as MATLAB scripts, with three new parts: see [Tutorial](#tutorial) |
 | [Porting conventions](PORTING_CONVENTIONS.md) | Names, layouts and decisions of the port |
 | [Python findings](PYTHON_FINDINGS.md) | NuGApy behaviours found while porting |
 | [Changelog](CHANGELOG.md) | The changes of each version |
@@ -577,6 +654,7 @@ NuGA-MATLAB/
 │  │                     NumericalLinearAlgebraTolerances, PlaneExponential
 │  ├─ +kernels/          fixed-order, compensated and error-free kernels (classes of static methods)
 │  ├─ +algebra/          full multivectors, rotors, versors, outermorphisms, conversions
+│  ├─ +outermorphisms/   linear maps between two spaces, their decompositions and generators
 │  ├─ +linalg/           quaternions, dual quaternions, elementary linear maps, factorizations
 │  ├─ +symmetry/         symmetry groups, operators that commute with them, polarization, passivity
 │  ├─ +signals/          vector-valued convolution and Fourier transforms
@@ -609,7 +687,7 @@ The only other roughly similar implementations are [TbGAL](https://github.com/Pr
 [GeometricAlgebra.jl](https://github.com/velexi-research/GeometricAlgebra.jl). The NuGApy README
 [compares all of them in detail](https://github.com/ga-explorer/NuGApy#comparison-with-related-multiplicative-implementations).
 
-**Relationship to NuGApy.** NuGA-MATLAB ports NuGApy 0.11.0. NuGApy is the reference: where the port
+**Relationship to NuGApy.** NuGA-MATLAB ports NuGApy 0.13.0. NuGApy is the reference: where the port
 and NuGApy differ on the same deterministic input, the port is wrong. The MATLAB-specific choices
 (1-based indices, an emulated fused multiply-add, `RandStream` instead of NumPy generators, error
 identifiers) are documented in [PORTING_CONVENTIONS.md](PORTING_CONVENTIONS.md). Results that are
@@ -626,7 +704,7 @@ their code works on whole matrices and pages, and their data layout is the one t
 If you use NuGA-MATLAB in academic or scientific work, please cite the Zenodo archive of NuGApy,
 https://doi.org/10.5281/zenodo.25012349:
 
-> Ahmad Hosny Eid. (2026). *NuGApy: Numerical geometric algebra for Python — over real quadratic spaces of any signature* (v0.11.0). Zenodo. https://doi.org/10.5281/zenodo.25012349
+> Ahmad Hosny Eid. (2026). *NuGApy: Numerical geometric algebra for Python — over real quadratic spaces of any signature* (v0.13.0). Zenodo. https://doi.org/10.5281/zenodo.25012349
 
 ```bibtex
 @software{nugapy_25012349,
@@ -634,7 +712,7 @@ https://doi.org/10.5281/zenodo.25012349:
   title        = {NuGApy: Numerical geometric algebra for Python — over real quadratic spaces of any signature},
   year         = {2026},
   publisher    = {Zenodo},
-  version      = {v0.11.0},
+  version      = {v0.13.0},
   doi          = {10.5281/zenodo.25012349},
   url          = {https://doi.org/10.5281/zenodo.25012349}
 }

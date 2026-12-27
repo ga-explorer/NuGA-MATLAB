@@ -2,7 +2,7 @@ classdef MotorMeasurements
     %MOTORMEASUREMENTS The ready measurements for a versor X that takes the coordinates of a body to those of the world.
     %   m = nuga.filtering.MotorMeasurements(states)        states is a nuga.filtering.MotorStates
     %
-    %     points directions planes lines spheres pointsOnPlanes motor
+    %     points directions planes lines spheres pointsOnPlanes cameraPoints cameraLines motor
     %
     %   The option 'SeenFrom' says where the sensor is. A sensor on the 'body' (default) measures known objects of the world, and
     %   a sensor in the 'world' measures known objects of the body. The objects are the columns of matrices. noise is the
@@ -84,6 +84,35 @@ classdef MotorMeasurements
             m = obj.measurement(d, zeros(1, size(d.x, 2)), noise, frame);
         end
 
+        function m = cameraPoints(obj, camera, points, measured, noise, varargin)
+            %CAMERAPOINTS The image points of known points, seen by a camera.
+            %   m = obj.cameraPoints(camera, points, measured, noise, 'SeenFrom', 'body')
+            %
+            %   camera is a nuga.geometry.PGaProjectiveMap, or its matrix P, and takes the coordinates of the sensor frame to the image.
+            %   noise is the covariance of an image point. Leave out points behind the camera, because P cannot tell them from the ones
+            %   in front of it. NaN means that a number is missing.
+            H = nuga.filtering.ObjectNumbers;
+            d = struct('kind', 'cameraPoints', 'x', H.columns(points, obj.States.N), 'P', obj.cameraMatrix(camera));
+            m = obj.measurement(d, H.columns(measured, size(d.P, 1) - 1), noise, obj.frame(varargin));
+        end
+
+        function m = cameraLines(obj, camera, points, directions, measuredStarts, measuredEnds, noise, varargin)
+            %CAMERALINES The images of known lines of the three-dimensional space, seen by a camera.
+            %   m = obj.cameraLines(camera, points, directions, measuredStarts, measuredEnds, noise, 'SeenFrom', 'body')
+            %
+            %   A measured line is given by two of its points, such as the ends of a segment that a line detector found. They need not
+            %   be the images of special points of the known line. The numbers of an object are the distances of the two points from
+            %   the image of the known line, and noise is their covariance.
+            H = nuga.filtering.ObjectNumbers;
+            P = obj.cameraMatrix(camera);
+            if obj.States.N ~= 3 || size(P, 1) ~= 3
+                error('nuga:ValueError', 'cameraLines needs three dimensions and a camera with a plane as the image.');
+            end
+            d = struct('kind', 'cameraLines', 'x', H.columns(points, 3), 'a', H.units(directions, 3), 'P', P, ...
+                'p', H.columns(measuredStarts, 2), 'e', H.columns(measuredEnds, 2));
+            m = obj.measurement(d, zeros(2, size(d.x, 2)), noise, obj.frame(varargin));
+        end
+
         function m = motor(~, measured)
             %MOTOR A measured pose with its own uncertainty, a nuga.filtering.Gaussian of nuga.filtering.MotorStates.
             m = nuga.filtering.StateMeasurement(@(x) x, measured);
@@ -91,6 +120,15 @@ classdef MotorMeasurements
     end
 
     methods (Access = private)
+        function P = cameraMatrix(obj, camera)
+            P = camera;
+            if isa(camera, 'nuga.geometry.PGaProjectiveMap'), P = camera.Matrix; end
+            P = double(P);
+            if size(P, 2) ~= obj.States.N + 1 || size(P, 1) < 2
+                error('nuga:ValueError', 'Expected a camera that maps the homogeneous coordinates of %d dimensions.', obj.States.N);
+            end
+        end
+
         function frame = frame(~, values)
             o = nuga.filtering.Support.options(struct('SeenFrom', 'body'), values);
             frame = nuga.filtering.ObjectNumbers.checkedFrame(o.SeenFrom);
@@ -106,7 +144,7 @@ classdef MotorMeasurements
         function m = measurement(obj, d, value, noise, frame)
             side = 'body'; s = obj.States;
             if strcmp(frame, 'body'), side = 'world'; end
-            if strcmp(d.kind, 'onPlanes'), side = ''; end
+            if any(strcmp(d.kind, {'onPlanes', 'cameraPoints', 'cameraLines'})), side = ''; end
             R = nuga.filtering.ObjectNumbers.noise(noise, size(value, 1), size(value, 2));
             m = nuga.filtering.StateMeasurement(@(x) nuga.filtering.MotorMeasurements.predicted(s, x, frame, d), value(:), R, ...
                 'InvariantSide', side, 'GroupSize', size(value, 1));
@@ -156,6 +194,26 @@ classdef MotorMeasurements
                 case 'onPlanes'
                     q = points(x); y = dots(q, d.e) - d.a;
                     rate = @(k, ~) dots(speed(k, q), d.e);
+                case 'cameraPoints'
+                    q = points(x); h = d.P(:, 1:end - 1) * q + d.P(:, end); depth = h(end, :);
+                    if any(depth == 0)
+                        error('nuga:ValueError', 'A point has no image, because it is in the plane of the camera centre.');
+                    end
+                    y = h(1:end - 1, :) ./ depth;
+                    rate = @(k, y) (d.P(1:end - 1, 1:end - 1) * speed(k, q) - y .* (d.P(end, 1:end - 1) * speed(k, q))) ./ depth;
+                case 'cameraLines'
+                    % The image of the blade of two homogeneous points is the outer product of their images.
+                    q = points(x); u = R * d.a; L = d.P(:, 1:3);
+                    a = L * q + d.P(:, 4); b = L * u;
+                    line = cross(a, b, 1); sizes = sqrt(dots(line(1:2, :), line(1:2, :)));
+                    if any(sizes <= 1e-12 * sqrt(dots(a, a) .* dots(b, b)))
+                        error('nuga:ValueError', 'A line has no image, because it goes through the camera centre or lies at infinity.');
+                    end
+                    ends = @(v) [dots(d.p, v(1:2, :)) + v(3, :); dots(d.e, v(1:2, :)) + v(3, :)] ./ sizes;
+                    y = ends(line);
+                    change = @(k) cross(L * speed(k, q), b, 1) + cross(a, L * (f.W(:, :, k) * u), 1);
+                    total = @(v, y) ends(v) - y .* (dots(line(1:2, :), v(1:2, :)) ./ sizes .^ 2);
+                    rate = @(k, y) total(change(k), y);
             end
             if isempty(f), y = y(:); return; end
             J = zeros(numel(y), size(f.a, 2));

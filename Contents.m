@@ -1,5 +1,5 @@
 % NuGA-MATLAB: numerical geometric algebra over real quadratic spaces of any signature
-% Version 0.11.0 (MATLAB port of NuGApy 0.11.0) 26-Dec-2026
+% Version 0.13.0 (MATLAB port of NuGApy 0.13.0) 27-Dec-2026
 %
 % Put this folder on the path; the classes are in the package nuga (+nuga).
 %
@@ -55,6 +55,13 @@
 %   nuga.kernels.DeterminantData - Determinants as mantissa and exponent, without overflow.
 %   nuga.kernels.OrthogonalMatrixDecomposition - Invariant planes and logarithms of orthogonal matrices.
 %
+% Linear maps between spaces (package nuga.outermorphisms)
+%   nuga.outermorphisms.Outermorphism          - A linear map between two spaces, for vectors, blades, bivectors and multivectors.
+%   nuga.outermorphisms.OperatorOutermorphism  - A map of a space to itself, with powers, logarithm, invariants and tests.
+%   nuga.outermorphisms.OutermorphismSvd       - The singular value decomposition for the metrics of both spaces.
+%   nuga.outermorphisms.PolarDecomposition     - A map as an isometry after a stretch.
+%   nuga.outermorphisms.OuterDerivation        - The velocity of a linear flow; its exponential is an outermorphism.
+%
 % Full multivectors (package nuga.algebra; one object holds N multivectors)
 %   nuga.algebra.GeometricAlgebra - A metric plus the factories of its multivectors.
 %   nuga.algebra.Multivector      - Sparse multivectors with all products, inverses, duals and functions.
@@ -108,6 +115,8 @@
 % Fits (package nuga.estimation)
 %   nuga.estimation.TransformationFit      - Least-squares fits of motors, similarities and conformal maps to measured objects.
 %   nuga.estimation.FittedObjects          - Flats, rounds and subspaces fitted to data points, with derivatives by the points.
+%   nuga.estimation.ProjectiveMapFit       - Fits of linear maps, affine maps, homographies and cameras to points and lines.
+%   nuga.estimation.MapFitResult           - A fitted map, the weights of the data and the uncertainty of the map.
 %   nuga.estimation.LeastSquares           - The Levenberg-Marquardt method for unknowns that live in a group.
 %
 % Kalman filters (package nuga.filtering)
@@ -150,6 +159,7 @@
 %
 % Geometry (package nuga.geometry)
 %   nuga.geometry.PGaGeometricSpace          - Projective GA over a Galilean space: points, planes, motors.
+%   nuga.geometry.PGaProjectiveMap           - Affine maps, homographies and cameras for points, lines and planes.
 %   nuga.geometry.CanonicalCGaGeometricSpace - Conformal GA in the canonical layout (e1..en, e+, e-).
 %   nuga.geometry.WittCGaGeometricSpace      - Conformal GA in the Witt layout (eo, -einf, e1..en).
 %   nuga.geometry.CGaGeometricSpaceCore      - Shared CGA encoders, decoders, predicates and versors.

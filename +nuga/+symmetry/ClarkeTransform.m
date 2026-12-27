@@ -37,5 +37,21 @@ classdef ClarkeTransform
             %ANALYZE Components of the columns of u, in the order of the rows of Matrix.
             z = obj.Matrix * u;
         end
+
+        function f = getPlaneOutermorphism(obj, pairs)
+            %GETPLANEOUTERMORPHISM The reduced transform from the n channels to the planes of some sequence pairs.
+            %   f = c.getPlaneOutermorphism([1 2]), or all pairs without the argument. f is a
+            %   nuga.outermorphisms.Outermorphism between Euclidean spaces with the two rows cos and sin
+            %   for each pair, so it also maps bivectors, such as the voltage-current bivector u ^ i.
+            %   The rows are orthonormal. The components it leaves out are lost.
+            if nargin < 2, pairs = 1:obj.PairCount; end
+            pairs = reshape(pairs, 1, []);
+            if numel(unique(pairs)) ~= numel(pairs) || isempty(pairs) || ~all(ismember(pairs, 1:obj.PairCount))
+                error('nuga:ValueError', 'Expected different pairs from 1 to %d.', obj.PairCount);
+            end
+            rows = reshape([2 * pairs; 2 * pairs + 1], 1, []);
+            f = nuga.outermorphisms.Outermorphism.fromMatrix(nuga.EuclideanQuadraticSpace.euclidean(obj.Phases), ...
+                obj.Matrix(rows, :), nuga.EuclideanQuadraticSpace.euclidean(numel(rows)));
+        end
     end
 end

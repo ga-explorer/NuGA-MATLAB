@@ -64,6 +64,8 @@
 % * |NuGA_Tutorial_Part10.m|, Part X: Geometric calculus and fits
 %   (sections 60-63)
 % * |NuGA_Tutorial_Part11.m|, Part XI: Kalman filters (sections 64-70)
+% * |NuGA_Tutorial_Part12.m|, Part XII: Linear maps between spaces
+%   (sections 71-74)
 %
 % Section by section:
 %
@@ -139,6 +141,10 @@
 %            68. Systems with a symmetry, and safe margins
 %            69. Wrong measurements
 %            70. Unknown noise
+%  Part XII  71. A map between two spaces
+%            72. The parts of a deformation
+%            73. Measurements with different weights
+%            74. The calibration of a camera
 
 %% Conventions used throughout
 % The MATLAB API follows the Python API name for name; |PORTING_CONVENTIONS.md|
@@ -200,6 +206,6 @@ fprintf('a random vector blade (weight uniform in [-1, 1]): %s\n', x.toString())
 %%
 % The parts can be run one after the other:
 %
-%   for part = 1:9
+%   for part = 1:12
 %       run(sprintf('NuGA_Tutorial_Part%d', part));
 %   end

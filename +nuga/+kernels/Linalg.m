@@ -107,6 +107,30 @@ classdef Linalg
             end
         end
 
+        function X = matrixExponential(A)
+            %MATRIXEXPONENTIAL exp(A) by scaling, the Pade approximation of degree 13 and squaring.
+            %   It scales to the 1-norm 2 or less. Methods that scale less can lose three digits for norms between 3 and 20.
+            n = size(A, 1);
+            largest = max([0, sum(abs(A), 1)]);
+            if ~isfinite(largest), error('nuga:ValueError', 'The matrix must be finite.'); end
+            [~, e] = log2(largest);
+            squarings = max(e - 1, 0);
+            A = A / 2 ^ squarings;
+            k = 1:13;
+            p = cumprod([1, (14 - k) ./ (k .* (27 - k))]);     % the coefficients of the numerator
+            one = eye(n);
+            A2 = A * A;
+            even = p(13) * one; odd = p(14) * one;
+            for k = 11:-2:1
+                even = even * A2 + p(k) * one;
+                odd = odd * A2 + p(k + 1) * one;
+            end
+            odd = A * odd;
+            % This form of (V - U) \ (V + U) has smaller rounding errors, because the matrix of the system is near the identity.
+            X = one + 2 * ((even - odd) \ odd);
+            for k = 1:squarings, X = X * X; end
+        end
+
         function R = expMatrixFromSkewPlanes(planes, n)
             %EXPMATRIXFROMSKEWPLANES exp(K) from the planes of K.
             %   I + sum sin(w)(a b' - b a') - 2 sin^2(w/2)(a a' + b b').

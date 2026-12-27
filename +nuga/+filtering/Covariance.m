@@ -81,7 +81,8 @@ classdef Covariance
         end
 
         function P = map(obj, F)
-            %MAP The covariance of F x.
+            %MAP The covariance of F x, for a matrix F or a nuga.outermorphisms.Outermorphism.
+            if isa(F, 'nuga.outermorphisms.Outermorphism'), F = F.Matrix; end
             D = F * obj.Unknown;
             if ~isempty(D)
                 % The directions that F removes, or that become dependent, leave the list.
