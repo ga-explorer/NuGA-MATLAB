@@ -34,6 +34,15 @@ classdef (Abstract) CaseReplayTestCase < matlab.unittest.TestCase
             end
         end
 
+        function seed(tc, k)
+            %SEED Start the random numbers of a test with the seed k.
+            %   Afterwards the user has the generator from before the test again. Without this, rng(...) would be an error after the
+            %   tests, because rand('state', k) turns on the old generators of MATLAB.
+            before = rng;
+            tc.addTeardown(@() rng(before));
+            randn('state', k); rand('state', k); %#ok<RAND>
+        end
+
         function check(tc, c, key, actual, tolerance)
             %CHECK Compare a result with c.out.(key), relative to its largest number or 1.
             tc.Seen{end + 1} = key;

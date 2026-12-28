@@ -24,7 +24,7 @@ classdef RobustFiltersTest < CaseReplayTestCase
         end
 
         function allFiltersAgree(tc)
-            randn('state', 3); %#ok<RAND>
+            tc.seed(3);
             A = randn(3); H = randn(6, 3); R = kron(eye(3), [0.04 0.01; 0.01 0.02]);
             z = H * [0.2; -0.4; 0.7] + 0.1 * randn(6, 1);
             z(3) = z(3) + 4;
@@ -55,7 +55,7 @@ classdef RobustFiltersTest < CaseReplayTestCase
         end
 
         function derivativesAndFit(tc)
-            randn('state', 1); %#ok<RAND>
+            tc.seed(1);
             F = [1 0.1 0; 0 1 0.1; 0 0 0.9]; G = [0 0; 1 0.2; 0 1]; H = [1 0 0; 0 1 0; 1 0 0; 0 1 0];
             x = zeros(3, 1); data = zeros(4, 100);
             for k = 1:100
@@ -89,7 +89,7 @@ classdef RobustFiltersTest < CaseReplayTestCase
         end
 
         function runningEstimateWithGroup(tc)
-            randn('state', 4); %#ok<RAND>
+            tc.seed(4);
             shift = [0 0 1; 1 0 0; 0 1 0]; truth = 0.2 + 0.6 * eye(3);
             r = nuga.filtering.NoiseEstimate([3 3 3], 'Structure', nuga.symmetry.FiniteMatrixGroup('ring', {shift}));
             tc.verifyTrue(numel(r.Basis) == 2, 'basis');
@@ -105,7 +105,7 @@ classdef RobustFiltersTest < CaseReplayTestCase
         end
 
         function tracker(tc)
-            randn('state', 2); rand('state', 2); %#ok<RAND>
+            tc.seed(2);
             T = @nuga.filtering.PolyphaseTracker; N = @nuga.filtering.NoiseEstimate;
             signal = @(f, d, n) cos(2 * pi * (f * (0:n - 1) / 1000 - (0:2).' / 3)) + d * randn(3, n);
             z = signal(50.3, 0.02, 100) + 2 * randn(3, 100) .* (rand(3, 100) < 0.05);
@@ -136,7 +136,7 @@ classdef RobustFiltersTest < CaseReplayTestCase
 
         function inertialSensors(tc)
             % The noise of a satellite receiver on a body at rest
-            randn('state', 6); %#ok<RAND>
+            tc.seed(6);
             f = nuga.filtering.InertialFilter.create(eye(3), zeros(3, 1), zeros(3, 1), 0.01, 'BiasCovariance', 1e-6);
             r = nuga.filtering.NoiseEstimate([1 1 1]);
             for k = 1:40

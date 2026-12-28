@@ -37,6 +37,9 @@ warnState = warning('off', 'nuga:NumericalAccuracyWarning');
 restoreWarnings = onCleanup(@() warning(warnState));
 
 suite = matlab.unittest.TestSuite.fromFolder(fullfile(root, 'tests'));
+% MATLAB leaves out a test class that it cannot load, with only a warning. The last lines name these classes.
+files = dir(fullfile(root, 'tests', '*Test.m'));
+notLoaded = setdiff(erase({files.name}, '.m'), regexp({suite.Name}, '^\w+', 'match', 'once'));
 if nargin >= 1
     keep = contains({suite.Name}, varargin{1});
     suite = suite(keep);
@@ -49,6 +52,9 @@ fprintf('%d tests: %d passed, %d failed, %d incomplete, %.0f s\n', numel(results
 notPassed = results(~[results.Passed]);
 for k = 1:numel(notPassed)
     fprintf('  not passed: %s\n', notPassed(k).Name);
+end
+for k = 1:numel(notLoaded)
+    fprintf('  NOT RUN, because MATLAB cannot load the class (see the warning at the start): %s\n', notLoaded{k});
 end
 fprintf('The complete output is in %s\n', logFile);
 end

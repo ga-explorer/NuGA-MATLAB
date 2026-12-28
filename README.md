@@ -25,7 +25,7 @@ the Python port of the original C# library [NuGA.NET](https://github.com/ga-expl
 keeps the classes, algorithms, tolerances and operation order of NuGApy, and it is tested against
 NuGApy on the same inputs.
 
-This is version **0.13.0**. NuGA-MATLAB is one of five libraries with the same capabilities, in C#,
+This is version **0.13.1**. It corrects tests of version 0.13.0, and the library code is the same. NuGA-MATLAB is one of five libraries with the same capabilities, in C#,
 Python, Julia, MATLAB and Rust/TypeScript: see [The NuGA family](#the-nuga-family).
 
 **Contents:** [The NuGA family](#the-nuga-family) · [What's new](#whats-new-in-v0130) · [Why NuGA-MATLAB?](#why-nuga-matlab) · [Space families](#the-space-families) · [Library map](#library-map) · [Installation](#installation) · [Quick start](#quick-start) · [Numerics](#numerics) · [Geometry](#geometry-on-top-pga-cga-and-affine-subspaces) · [Multivectors, symmetry, rigid motions](#full-multivectors-symmetry-operators-and-rigid-motions) · [Calculus and estimation](#geometric-calculus-and-estimation) · [Kalman filters](#kalman-filters) · [Symmetric systems and signals](#symmetric-systems-and-signals) · [Working in MATLAB](#working-in-matlab) · [Conventions](#conventions) · [Tests and validations](#tests-and-validations) · [Documentation](#documentation) · [Repository layout](#repository-layout) · [Background](#background-and-related-work) · [Citation](#citation) · [License](#license)
@@ -579,7 +579,9 @@ matrices have the smallest number of reflections. `CalculusTest`, `CalculusSpace
 `GeometryCalculusTest`, `EstimationTest`, `LinearFiltersTest`, `StateFiltersTest`,
 `ReadyFiltersTest`, `SymmetricFiltersTest` and `RobustFiltersTest` compare the calculus and the
 filters with 189 recorded cases of NuGApy 0.11.0. `OutermorphismTest` compares the linear maps with the
-reference values that all five libraries share. Version 0.13.0 was tested with GNU Octave. Some validation test classes run for a few minutes
+reference values that all five libraries share. Version 0.13.0 ran in MATLAB R2024b, where 722 of 734
+tests passed and two test classes did not load. Version 0.13.1 corrects these tests, and the corrections were tested
+with GNU Octave. Some validation test classes run for a few minutes
 each.
 
 ### Validations

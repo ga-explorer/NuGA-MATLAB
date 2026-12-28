@@ -307,6 +307,14 @@ Rules for the older classes:
   The tests therefore compare the number of the normals and their product with NuGApy, not the normals.
 - After such a change, replay the recorded sessions (`runAllTests('DiffTest')`) before anything else.
 
+GNU Octave accepts code that MATLAB does not load or that fails in MATLAB:
+
+- `(a * b).inverse()` is a syntax error in MATLAB. Write `inverse(a * b)`, or use a variable. `f(x).inverse()` is allowed.
+- A test class must not have a method with the name of a sealed method of `matlab.unittest.TestCase`, such as `run` or `log`.
+- `verifyTrue` needs one logical value, not an array.
+- Tests with random numbers start with `tc.seed(k)` of `CaseReplayTestCase`, which restores the generator of the user. MATLAB
+  and Octave draw different numbers for the same seed, so a limit must not depend on the seed.
+
 ## 12. Help text and comments
 
 - Every class has a help block: what it is, its conventions, how to create it, an example, and `See also`.

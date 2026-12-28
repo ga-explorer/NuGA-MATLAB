@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.13.1 (27 December 2026)
+
+Corrections of the tests after a run of version 0.13.0 in MATLAB R2024b. The library code is the same as in 0.13.0.
+
+- `OutermorphismTest` did not load in MATLAB because of a syntax error, and `ReadyFiltersTest` did not load because its method
+  `run` had the name of a sealed method of MATLAB. Both are corrected.
+- `GeometryBasicsTest`: three expected results were from an older NuGApy. They are for `reflection` of a PGA point and a PGA line,
+  which changed in 0.10.1. The results of the library were right.
+- `OutermorphismTest`: one check gave three values to `verifyTrue`, and two limits were too narrow for some random numbers.
+- The tests no longer leave the old random number generators of MATLAB turned on, which made `rng(...)` an error after the tests.
+- `runAllTests` names the test classes that MATLAB could not load in its last lines. Before, there was only a warning at the start.
+- The corrections were tested with GNU Octave. Please run `runAllTests` again in MATLAB.
+
 ## 0.13.0 (27 December 2026)
 
 This version has the capabilities of NuGApy 0.13.0 and NuGA.NET 0.13.0. It also has the additions of their version 0.12.0,

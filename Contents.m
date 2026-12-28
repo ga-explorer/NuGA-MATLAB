@@ -1,5 +1,5 @@
 % NuGA-MATLAB: numerical geometric algebra over real quadratic spaces of any signature
-% Version 0.13.0 (MATLAB port of NuGApy 0.13.0) 27-Dec-2026
+% Version 0.13.1 (MATLAB port of NuGApy 0.13.0) 27-Dec-2026
 %
 % Put this folder on the path; the classes are in the package nuga (+nuga).
 %

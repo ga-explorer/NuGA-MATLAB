@@ -42,10 +42,10 @@ classdef ReadyFiltersTest < CaseReplayTestCase
                     'planes', m.planes(u, offsets, e, z.planes, q1, at{:}); 'lines', m.lines(v, u, p, e, q2, at{:})
                     'spheres', m.spheres(v, radii, p, z.radii, q1, at{:}); 'on_planes', m.pointsOnPlanes(v, e, z.planes, 0.01, sides{3 - k})};
                 for i = 1:size(made, 1)
-                    tc.check(c, [made{i, 1} '_' frame], tc.run(start, made{i, 2}, 'iterated'), 1e-7);
+                    tc.check(c, [made{i, 1} '_' frame], tc.runFilter(start, made{i, 2}, 'iterated'), 1e-7);
                 end
                 if ~strcmp(in.group, 'similarity')
-                    tc.check(c, ['invariant_' frame], cellfun(@(y) tc.run(start, y, 'invariant'), made(1:3, 2).', 'UniformOutput', false), 1e-7);
+                    tc.check(c, ['invariant_' frame], cellfun(@(y) tc.runFilter(start, y, 'invariant'), made(1:3, 2).', 'UniformOutput', false), 1e-7);
                 end
                 h = nuga.filtering.MotorFilter(start);
                 h.predictVelocity(velocity, 0.7, 0.01, frame);
@@ -56,7 +56,7 @@ classdef ReadyFiltersTest < CaseReplayTestCase
                 tc.check(c, ['motion_' frame], tc.parts(h.Estimate), 1e-7);
                 tc.check(c, ['smooth_' frame], cellfun(@tc.parts, h.smooth(), 'UniformOutput', false), 1e-7);
             end
-            tc.check(c, 'motor', tc.run(start, m.motor(G(s, s.moveBy(x, in.d(:)), 0.5 * in.p)), 'iterated'), 1e-7);
+            tc.check(c, 'motor', tc.runFilter(start, m.motor(G(s, s.moveBy(x, in.d(:)), 0.5 * in.p)), 'iterated'), 1e-7);
         end
 
         function run_poses(tc, c)
@@ -173,7 +173,8 @@ classdef ReadyFiltersTest < CaseReplayTestCase
             p = {g.Mean, g.Covariance.matrix()};
         end
 
-        function p = run(start, measurement, mode)
+        function p = runFilter(start, measurement, mode)
+            %RUNFILTER The result of one update. The name run belongs to matlab.unittest.TestCase.
             f = nuga.filtering.KalmanFilter(start, 'Mode', mode);
             r = f.update(measurement);
             p = {ReadyFiltersTest.update(r), ReadyFiltersTest.parts(f.Estimate)};
