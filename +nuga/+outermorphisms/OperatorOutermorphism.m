@@ -5,7 +5,8 @@ classdef OperatorOutermorphism < nuga.outermorphisms.Outermorphism
     %   It has all methods of nuga.outermorphisms.Outermorphism and these ones:
     %     f ^ p                  power for an integer p, and fractionalPower for other numbers
     %     power fractionalPower log
-    %     trace characteristicCoefficients getInvariantEigenspaces
+    %     trace characteristicCoefficients getInvariantEigenspaces volumePreservingPart
+    %     getOrder isFiniteOrder conjugateBy boostAndRotation
     %     symmetricPart skewPart skewBivector
     %     isProjection isOrthogonalProjection isInvolution isSelfAdjoint isSkewAdjoint isNormal
     %     toMultivectorOutermorphism, fromMultivectorOutermorphism (static)
@@ -127,6 +128,76 @@ classdef OperatorOutermorphism < nuga.outermorphisms.Outermorphism
             b = obj.InputSpace.bivectorFromIsometryGeneratorMatrix(obj.skewPart().Matrix);
         end
 
+        function g = volumePreservingPart(obj)
+            %VOLUMEPRESERVINGPART The map f / |det f|^(1/n), whose determinant is 1 or -1.
+            %   In mechanics it is the isochoric part of a deformation.
+            [s, logAbs] = obj.signAndLogDeterminant();
+            if s == 0, error('nuga:ValueError', 'The map is singular, so it has no volume-preserving part.'); end
+            factor = exp(-logAbs / size(obj.Matrix, 1));
+            inverse = [];
+            if ~isempty(obj.KnownInverse), inverse = obj.KnownInverse / factor; end
+            g = nuga.outermorphisms.OperatorOutermorphism(obj.InputSpace, factor * obj.Matrix, inverse);
+        end
+
+        function k = getOrder(obj, maxOrder)
+            %GETORDER The smallest k > 0 with f^k = 1, or [] if there is none up to maxOrder (default 120).
+            if nargin < 2, maxOrder = 120; end
+            A = obj.Matrix; k = [];
+            % All powers of a map of finite order are bounded, so an eigenvalue with another size settles it.
+            if any(abs(abs(eig(A)) - 1) > 1e-3), return; end
+            one = eye(size(A, 1)); P = A; size0 = norm(A, 'fro'); largest = size0;
+            for i = 1:maxOrder
+                if obj.isNear(P - one, max(1, largest * size0)), k = i; return; end
+                P = P * A; largest = max(largest, norm(P, 'fro'));
+            end
+        end
+
+        function tf = isFiniteOrder(obj, maxOrder)
+            %ISFINITEORDER True if the map returns to the identity after at most maxOrder steps (default 120). See getOrder.
+            if nargin < 2, maxOrder = 120; end
+            tf = ~isempty(obj.getOrder(maxOrder));
+        end
+
+        function g = conjugateBy(obj, change)
+            %CONJUGATEBY The same map for another observer, change * f * change^-1.
+            %   change is an invertible map from this space to the one of the observer.
+            g = change.compose(obj).compose(change.inverse());
+        end
+
+        function p = boostAndRotation(obj, observer)
+            %BOOSTANDROTATION The parts f = boost * rotation of a Lorentz transformation for an observer.
+            %   p = f.boostAndRotation(observer), where observer is the vector of the time axis. f must be an isometry of a space with
+            %   one time dimension that does not reverse the time direction. The rotation acts first and keeps the vector, and the
+            %   boost turns the vector into its image. The fields of the struct p are
+            %     Observer   the unit vector of the time axis
+            %     Boost, Rotation
+            %     Rapidity   the angle of the boost, which is not negative
+            %     Velocity   the velocity of the image of the observer in units of the speed of light. It is orthogonal to the
+            %                observer and has the length tanh(Rapidity).
+            %     Bivector   the generator of the boost
+            space = obj.InputSpace;
+            u = nuga.kernels.Utils.asVector(observer, space.Dimensions);
+            dot = @(a, b) a.' * space.getMetricWeightedColumnVectors(b);
+            [p, q, r] = nuga.outermorphisms.OperatorOutermorphism.signatureOf(space);
+            square = dot(u, u);
+            if r > 0 || ~((q == 1 && square < 0) || (p == 1 && square > 0))
+                error('nuga:ValueError', 'The observer must be a timelike vector of a space with one time dimension.');
+            end
+            if ~obj.isIsometry(), error('nuga:ValueError', 'The map is not an isometry.'); end
+            u = u / sqrt(abs(square));
+            v = obj.Matrix * u;
+            if ~(sign(square) * dot(u, v) > 0)
+                error('nuga:ValueError', 'The map reverses the time direction of the observer.');
+            end
+            rapidity = 2 * asinh(0.5 * sqrt(max(-sign(square) * dot(v - u, v - u), 0)));
+            % Two reflections, first in the hyperplane of u and then in the one of u + v, take u to v and keep all vectors
+            % orthogonal to both. The last column acts first.
+            versor = space.similitude([u + v, u], 1.0);
+            boost = nuga.outermorphisms.Outermorphism.fromSimilitude(versor);
+            p = struct('Observer', u, 'Boost', boost, 'Rotation', boost.inverse().compose(obj), 'Rapidity', rapidity, ...
+                'Velocity', v / cosh(rapidity) - u, 'Bivector', versor.getLogarithmBivector());
+        end
+
         % --------------------------------------------------- logarithm and powers
 
         function g = power(obj, exponent)
@@ -168,6 +239,14 @@ classdef OperatorOutermorphism < nuga.outermorphisms.Outermorphism
                 error('nuga:ValueError', 'The algebra and the space have different metrics.');
             end
             f = nuga.outermorphisms.OperatorOutermorphism(space, outermorphism.toMatrix(n));
+        end
+    end
+
+    methods (Static, Access = private)
+        function [p, q, r] = signatureOf(space)
+            [~, back] = nuga.outermorphisms.Outermorphism.canonicalCoordinates(space);
+            d = diag(back.' * space.getMetricWeightedColumnVectors(back));
+            p = sum(d > 0.5); q = sum(d < -0.5); r = numel(d) - p - q;
         end
     end
 

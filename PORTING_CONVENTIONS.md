@@ -1,6 +1,6 @@
 # NuGA-MATLAB: porting conventions (NuGApy -> MATLAB)
 
-The MATLAB port follows **NuGApy** (`src/nuga` of https://github.com/ga-explorer/NuGApy, version 0.13.0) as the
+The MATLAB port follows **NuGApy** (`src/nuga` of https://github.com/ga-explorer/NuGApy, version 0.15.0) as the
 source of truth: same classes, same algorithms, same operation order where the Python code documents
 it. Section 11 has the rules of the packages that came with 0.6.1, which are written for MATLAB and are not
 line-by-line ports.
@@ -21,7 +21,7 @@ NuGA-MATLAB/
     +kernels/   Utils.m, Linalg.m, Accuracy.m, Reflections.m, DeterminantData.m,
                 OrthogonalMatrixDecomposition.m   (classes of static methods, except DeterminantData)
     +algebra/, +linalg/, +symmetry/, +signals/   (see section 11)
-    +outermorphisms/, +calculus/, +estimation/, +filtering/
+    +outermorphisms/, +forms/, +calculus/, +estimation/, +filtering/
     +converters/, +geometry/, +validations/
   tests/      matlab.unittest tests
   tools/      Python scripts that generate reference data from NuGApy

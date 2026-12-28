@@ -2,7 +2,7 @@ classdef OutermorphismSvd < handle
     %OUTERMORPHISMSVD The singular value decomposition f(v_i) = s_i u_i of a map between two positive definite spaces.
     %   d = f.singularValueDecomposition()
     %
-    %     conditionNumber largestGain inputSubspace outputSubspace truncate pseudoinverse
+    %     conditionNumber largestGain smallestGain inputSubspace outputSubspace truncate pseudoinverse solve
     %
     %   The vectors v_i are orthonormal in the metric of the input space and the u_i in the one of the output space. The stretches
     %   s_i are in descending order. The unit k-blades that grow most are the ones of the first k vectors, and their factor is
@@ -56,21 +56,33 @@ classdef OutermorphismSvd < handle
             r = sum(s > obj.Outermorphism.InputSpace.Tolerances.Rank * s(1));
         end
 
-        function c = conditionNumber(obj)
-            %CONDITIONNUMBER The largest stretch divided by the smallest one. It is Inf if a direction maps to 0.
-            s = obj.SingularValues;
+        function c = conditionNumber(obj, grade)
+            %CONDITIONNUMBER The largest gain divided by the smallest one for k-blades (default 1). It is Inf if a k-blade maps to 0.
+            if nargin < 2, grade = 1; end
+            obj.checkGrade(grade);
+            s = obj.SingularValues; n = numel(s);
             c = Inf;
-            if numel(s) == size(obj.InputVectors, 1) && s(end) > 0, c = s(1) / s(end); end
+            if grade > 0 && (n < size(obj.InputVectors, 1) || s(end) == 0), return; end
+            % The common stretches cancel.
+            k = min(grade, n - grade);
+            c = prod(s(1:k) ./ s(n - k + 1:n));
         end
 
         function g = largestGain(obj, grade)
             %LARGESTGAIN The largest factor for the volume of a k-blade: a length for the grade 1 (default), an area for 2.
             if nargin < 2, grade = 1; end
-            if grade < 0 || grade > size(obj.InputVectors, 1)
-                error('nuga:ValueError', 'The grade must be between 0 and the dimension of the input space.');
-            end
+            obj.checkGrade(grade);
             g = 0;
             if grade <= numel(obj.SingularValues), g = prod(obj.SingularValues(1:grade)); end
+        end
+
+        function g = smallestGain(obj, grade)
+            %SMALLESTGAIN The smallest factor for the volume of a k-blade (default 1). It is 0 if a k-blade maps to 0.
+            if nargin < 2, grade = 1; end
+            obj.checkGrade(grade);
+            s = obj.SingularValues;
+            g = 0;
+            if grade == 0 || numel(s) == size(obj.InputVectors, 1), g = prod(s(end - grade + 1:end)); end
         end
 
         function s = inputSubspace(obj, grade)
@@ -101,9 +113,21 @@ classdef OutermorphismSvd < handle
             matrix = (obj.InputVectors(:, k) ./ obj.SingularValues(k).') * obj.OutputRows(k, :);
             f = nuga.outermorphisms.Outermorphism.create(obj.Outermorphism.OutputSpace, obj.Outermorphism.InputSpace, matrix);
         end
+
+        function x = solve(obj, y)
+            %SOLVE See nuga.outermorphisms.Outermorphism.solveLeastSquares. y has one vector in each column.
+            k = 1:obj.Rank;
+            x = obj.InputVectors(:, k) * ((obj.OutputRows(k, :) * y) ./ obj.SingularValues(k));
+        end
     end
 
     methods (Access = private)
+        function checkGrade(obj, grade)
+            if ~(grade >= 0 && grade <= size(obj.InputVectors, 1))
+                error('nuga:ValueError', 'The grade must be between 0 and the dimension of the input space.');
+            end
+        end
+
         function checkCount(obj, count)
             if ~(count >= 1 && count <= numel(obj.SingularValues))
                 error('nuga:ValueError', 'The number of dimensions must be between 1 and %d.', numel(obj.SingularValues));

@@ -78,18 +78,31 @@ classdef ExtendedPoseStates < nuga.filtering.VersorStates
             if ~isempty(rates) && ~strcmp(obj.Side, 'body'), rates = obj.adjointMatrix(x.getInverse()) * rates; end
         end
 
-        function [y, F, B] = inertialStep(obj, x, angularVelocity, acceleration, time, gravity)
+        function [y, F, B] = inertialStep(obj, x, angularVelocity, acceleration, time, gravity, slopes)
             %INERTIALSTEP The state after a time with a constant angular velocity and a constant measured acceleration in the body.
-            %   [y, F, B] = s.inertialStep(x, angularVelocity, acceleration, time, gravity)
+            %   [y, F, B] = s.inertialStep(x, angularVelocity, acceleration, time, gravity, slopes)
             %
             %   An acceleration sensor at rest measures the opposite of gravity. The result is exact. F is the derivative by a
             %   change of x, and B the one by the six numbers of the sensor. F does not depend on x for an error on the body side,
             %   and neither does the law d' = F d depend on the size of d.
+            %
+            %   slopes is optional: the six changes per second of the angular velocity and of the acceleration, for values that
+            %   change linearly around their given means. The first commutator of the Magnus expansion then corrects the result, and
+            %   the error is of fifth order in the time. This is the coning and sculling correction of inertial navigation. B keeps
+            %   the slopes fixed, as for a bias.
             if obj.Count < 2, error('nuga:ValueError', 'An inertial step needs a velocity and a position.'); end
             hat = @nuga.geometry.VelocityField.crossMatrix;
             w = angularVelocity(:); a = acceleration(:); g = gravity(:);
             % The step is the matrix exp(L). It has the block [1 t; 0 1] below, which moves the position with the velocity.
-            L = zeros(5); L(1:3, 1:3) = hat(w); L(1:3, 4) = a; L(4, 5) = 1;
+            bySensor = eye(9, 6); p = zeros(3, 1);
+            if nargin > 6 && ~isempty(slopes)
+                % The correction is time^2 / 12 times the commutator of L with its slope.
+                s = time ^ 2 / 12 * slopes(:); W = hat(s(1:3)); V = hat(s(4:6));
+                bySensor(1:6, 1:6) = eye(6) - [W, zeros(3); V, W];
+                corrected = bySensor(1:6, 1:6) * [w; a]; w = corrected(1:3); a = corrected(4:6);
+                p = -s(4:6);
+            end
+            L = zeros(5); L(1:3, 1:3) = hat(w); L(1:3, 4) = a; L(1:3, 5) = p; L(4, 5) = 1;
             step = expm(time * L);
             [R, T] = obj.decode(x);
             T2 = T;
@@ -101,10 +114,10 @@ classdef ExtendedPoseStates < nuga.filtering.VersorStates
             if nargout < 2, return; end
             % The commutator with L on (rotation, velocity, position).
             C = kron(eye(3), hat(w));
-            C(4:6, 1:3) = hat(a); C(7:9, 4:6) = -eye(3);
+            C(4:6, 1:3) = hat(a); C(7:9, 1:3) = hat(p); C(7:9, 4:6) = -eye(3);
             E = expm([-time * C, eye(9); zeros(9, 18)]);
             F = blkdiag(E(1:9, 1:9), kron(eye(obj.Count - 2), turn.'));
-            B = [time * E(1:9, 10:15); zeros(obj.Dimension - 9, 6)];
+            B = [time * E(1:9, 10:18) * bySensor; zeros(obj.Dimension - 9, 6)];
             if ~strcmp(obj.Side, 'body')
                 up = obj.adjointMatrix(y);
                 F = up * F * obj.adjointMatrix(x.getInverse()); B = up * B;

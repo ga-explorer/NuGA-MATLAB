@@ -1,5 +1,5 @@
 % NuGA-MATLAB: numerical geometric algebra over real quadratic spaces of any signature
-% Version 0.13.1 (MATLAB port of NuGApy 0.13.0) 27-Dec-2026
+% Version 0.15.0 (MATLAB port of NuGApy 0.15.0) 28-Dec-2026
 %
 % Put this folder on the path; the classes are in the package nuga (+nuga).
 %
@@ -62,6 +62,12 @@
 %   nuga.outermorphisms.PolarDecomposition     - A map as an isometry after a stretch.
 %   nuga.outermorphisms.OuterDerivation        - The velocity of a linear flow; its exponential is an outermorphism.
 %
+% Forms (package nuga.forms)
+%   nuga.forms.BilinearForm    - An inertia, a stiffness, a weight or another number that is linear in two vectors.
+%   nuga.forms.PrincipalAxes   - The principal values and axes of a symmetric form, such as the modes of a vibration.
+%   nuga.forms.AlternatingForm - A linear form, or a number for k vectors that changes its sign when two of them change places.
+%   nuga.forms.DifferentialForm - An alternating form at every point, with derivatives and integrals.
+%
 % Full multivectors (package nuga.algebra; one object holds N multivectors)
 %   nuga.algebra.GeometricAlgebra - A metric plus the factories of its multivectors.
 %   nuga.algebra.Multivector      - Sparse multivectors with all products, inverses, duals and functions.
@@ -98,7 +104,7 @@
 %   nuga.signals.VectorSignals      - Vector-valued convolution and Fourier transforms.
 %   nuga.signals.PolarDecomposition - Lengths, angles and rotation planes of the samples.
 %
-% Derivatives (package nuga.calculus)
+% Derivatives and integrals (package nuga.calculus)
 %   nuga.calculus.Operators              - Derivatives of functions of multivectors.
 %   nuga.calculus.SpaceOperators         - Derivatives of functions of vectors, bivectors, blades and similitudes of the quadratic spaces.
 %   nuga.calculus.ScalarJet              - A number that carries its derivatives.
@@ -111,6 +117,9 @@
 %   nuga.calculus.Sensitivity            - How errors of the arguments change the exponential and the logarithm of bivectors.
 %   nuga.calculus.VectorManifold         - A curved surface of any dimension in the vectors of a geometric algebra.
 %   nuga.calculus.ManifoldPoint          - The tangent space and the curvature of a surface at one point.
+%   nuga.calculus.IntegrationDomain      - An oriented curve, surface or solid, or a mesh, and integrals over it.
+%   nuga.calculus.Moments                - The mass, the centroid and the inertia of a domain.
+%   nuga.calculus.QuadratureRule         - The points and weights of the integrals.
 %
 % Fits (package nuga.estimation)
 %   nuga.estimation.TransformationFit      - Least-squares fits of motors, similarities and conformal maps to measured objects.

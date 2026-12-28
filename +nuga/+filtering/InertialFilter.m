@@ -7,8 +7,11 @@ classdef InertialFilter < nuga.filtering.KalmanFilter
     %
     %   The state is an extended pose (velocity, position, landmarks) and the six biases of the sensor. A zero covariance of the
     %   biases means that they are known. The error on the body side follows a linear law exactly if the biases are known. With
-    %   unknown biases the law holds to first order. The options are 'Gravity' (default [0; 0; -9.80665]) and those of
-    %   nuga.filtering.KalmanFilter. The property Measurements makes the measurements for update.
+    %   unknown biases the law holds to first order. The options are 'Gravity' (default [0; 0; -9.80665]), 'ConingCorrection' and
+    %   those of nuga.filtering.KalmanFilter. The property Measurements makes the measurements for update.
+    %
+    %   With 'ConingCorrection', true, a step takes into account that the angular velocity and the acceleration change during the
+    %   step. Their slopes come from the difference to the step before, so this needs steps that follow each other without a gap.
     %
     %   Example
     %     f = nuga.filtering.InertialFilter.create(eye(3), [0; 0; 0], [0; 0; 0], 0.01);
@@ -20,6 +23,11 @@ classdef InertialFilter < nuga.filtering.KalmanFilter
 
     properties (SetAccess = private)
         Gravity
+        ConingCorrection = false
+    end
+
+    properties (Access = private)
+        LastStep = []   % the measured numbers and the time of the last step
     end
 
     properties (Dependent)
@@ -36,6 +44,8 @@ classdef InertialFilter < nuga.filtering.KalmanFilter
         function obj = InertialFilter(start, varargin)
             k = find(strcmp(varargin(1:2:end), 'Gravity'), 1); gravity = [0; 0; -9.80665];
             if ~isempty(k), gravity = varargin{2 * k}; varargin(2 * k - 1:2 * k) = []; end
+            k = find(strcmp(varargin(1:2:end), 'ConingCorrection'), 1); coning = false;
+            if ~isempty(k), coning = varargin{2 * k}; varargin(2 * k - 1:2 * k) = []; end
             obj@nuga.filtering.KalmanFilter(start, varargin{:});
             s = start.States;
             if ~(isa(s, 'nuga.filtering.ProductStates') && numel(s.Parts) == 2 && isa(s.Parts{1}, 'nuga.filtering.ExtendedPoseStates') ...
@@ -43,6 +53,7 @@ classdef InertialFilter < nuga.filtering.KalmanFilter
                 error('nuga:ValueError', 'The state must be an extended pose with its error on the body side, and six biases.');
             end
             obj.Gravity = gravity(:);
+            obj.ConingCorrection = logical(coning);
         end
 
         function s = get.Poses(obj), s = obj.States.Parts{1}; end
@@ -69,7 +80,12 @@ classdef InertialFilter < nuga.filtering.KalmanFilter
             if nargin < 6, biasNoise = []; end
             Q = nuga.filtering.Covariance.of(noise, 6); change = nuga.filtering.Covariance.of(biasNoise, 6);
             s = obj.Poses; u = [angularVelocity(:); acceleration(:)]; gravity = obj.Gravity;
-            obj.predictWith(@(x) nuga.filtering.InertialFilter.stepOf(s, x, u, time, gravity, Q, change));
+            slopes = [];
+            if obj.ConingCorrection
+                if ~isempty(obj.LastStep), slopes = 2 / (time + obj.LastStep(7)) * (u - obj.LastStep(1:6)); end
+                obj.LastStep = [u; time];
+            end
+            obj.predictWith(@(x) nuga.filtering.InertialFilter.stepOf(s, x, u, time, gravity, Q, change, slopes));
         end
 
         function index = addLandmark(obj, seen, noise)
@@ -121,10 +137,10 @@ classdef InertialFilter < nuga.filtering.KalmanFilter
     end
 
     methods (Static, Hidden)
-        function [y, F, P] = stepOf(s, x, u, time, gravity, Q, change)
+        function [y, F, P] = stepOf(s, x, u, time, gravity, Q, change, slopes)
             %STEPOF The next state, the derivative and the noise of a step.
             u = u - x{2};
-            [z, A, B] = s.inertialStep(x{1}, u(1:3), u(4:6), time, gravity);
+            [z, A, B] = s.inertialStep(x{1}, u(1:3), u(4:6), time, gravity, slopes);
             y = {z, x{2}};
             F = [A, -B; zeros(6, s.Dimension), eye(6)];
             P = nuga.filtering.Covariance.join(Q.map(B), change);

@@ -45,13 +45,20 @@ classdef (InferiorClasses = {?nuga.algebra.Multivector}) ScalarJet
             d = obj.Coefficients(k + 1) * obj.Truncation.Factors(k + 1);
         end
 
+        function y = innerDerivative(obj, k)
+            %INNERDERIVATIVE Derivative k (default 1) of the inner series of a product, as a series in the outer variables.
+            if nargin < 2, k = 1; end
+            t = obj.Truncation;
+            y = nuga.calculus.ScalarJet(t.Outer, obj.Coefficients(k + 1:t.Inner.Size:end) * t.Inner.Factors(k + 1));
+        end
+
         % ------------------------------------------------------------------ operators
 
         function z = plus(x, y)
             %PLUS x + y.
             if other(x, y)
-                y = nuga.calculus.MultivectorJet.lift(y, x);
-                z = nuga.calculus.MultivectorJet.lift(x, y) + y;
+                [x, y] = nuga.calculus.MultivectorJet.pair(x, y);
+                z = x + y;
                 return;
             end
             [x, y] = nuga.calculus.ScalarJet.pair(x, y);
@@ -69,14 +76,14 @@ classdef (InferiorClasses = {?nuga.algebra.Multivector}) ScalarJet
         function z = mtimes(x, y)
             %MTIMES The product with a number, a jet or a multivector.
             if other(x, y)
-                y = nuga.calculus.MultivectorJet.lift(y, x);
-                z = nuga.calculus.MultivectorJet.lift(x, y) * y;
+                [x, y] = nuga.calculus.MultivectorJet.pair(x, y);
+                z = x * y;
             elseif isnumeric(x)
                 z = y.with(y.Coefficients * x);
             elseif isnumeric(y)
                 z = x.with(x.Coefficients * y);
             else
-                x.check(y);
+                [x, y] = nuga.calculus.ScalarJet.pair(x, y);
                 p = x.Truncation.Pairs;
                 products = x.Coefficients(p(:, 1)) .* y.Coefficients(p(:, 2));
                 z = x.with(accumarray(p(:, 3), products(:), [x.Truncation.Size, 1]).');
@@ -94,8 +101,7 @@ classdef (InferiorClasses = {?nuga.algebra.Multivector}) ScalarJet
                 z = x.with(x.Coefficients / y);
                 return;
             elseif isa(x, 'nuga.algebra.Multivector')
-                x = nuga.calculus.MultivectorJet.lift(x, y);
-                z = x / y;
+                z = nuga.calculus.MultivectorJet.constant(y.Truncation, x) / y;
                 return;
             end
             [x, y] = nuga.calculus.ScalarJet.pair(x, y);
@@ -285,11 +291,13 @@ classdef (InferiorClasses = {?nuga.algebra.Multivector}) ScalarJet
             y.Coefficients = coefficients;
         end
 
-        function check(x, y)
-            %CHECK Error for different truncations.
-            if x.Truncation ~= y.Truncation
-                error('nuga:ValueError', 'The jets have different truncations.');
-            end
+        function y = embedded(x, truncation)
+            %EMBEDDED The same number in a product that begins with its truncation. It does not depend on the other variables.
+            y = x;
+            if truncation == x.Truncation, return; end
+            y.Truncation = truncation;
+            y.Coefficients = zeros(1, truncation.Size);
+            y.Coefficients(1:x.Truncation.strideIn(truncation):end) = x.Coefficients;
         end
 
         function tf = other(x, y)
@@ -341,7 +349,11 @@ classdef (InferiorClasses = {?nuga.algebra.Multivector}) ScalarJet
             %PAIR Both operands as jets with the same truncation.
             if isnumeric(x), x = nuga.calculus.ScalarJet.constant(y.Truncation, x); end
             if isnumeric(y), y = nuga.calculus.ScalarJet.constant(x.Truncation, y); end
-            x.check(y);
+            if x.Truncation ~= y.Truncation
+                t = nuga.calculus.Truncation.common(x.Truncation, y.Truncation);
+                x = x.embedded(t);
+                y = y.embedded(t);
+            end
         end
 
         function v = valueOf(x)

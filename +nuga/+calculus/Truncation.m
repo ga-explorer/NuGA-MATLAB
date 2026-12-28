@@ -7,6 +7,8 @@ classdef Truncation
     %     Truncation.directions(p)    first derivatives along p directions, which share the computation of the value
     %     Truncation.multilinear(r)   the mixed derivative along r different directions, such as the second differential;
     %                                 the coefficient k + 1 belongs to the directions in the bit mask k
+    %     Truncation.product(a, b)    a series in the variables of b whose coefficients are series in the variables of a.
+    %                                 A derivative of a function that contains a derivative needs it
     %
     %   Coefficient 1 is the value. The pairs are three columns [i, j, k]: coefficient i times coefficient j
     %   contributes to coefficient k. They are sorted by k, and a product never needs a later coefficient.
@@ -14,11 +16,13 @@ classdef Truncation
     %   See also nuga.calculus.ScalarJet, nuga.calculus.MultivectorJet.
 
     properties (SetAccess = private)
-        Kind        % 'taylor', 'directions' or 'multilinear'
-        Count       % the order, or the number of directions
+        Kind        % 'taylor', 'directions', 'multilinear' or 'product'
+        Count       % the order, the number of directions, or the size of a product
         Degrees     % 1 x K total degree of each coefficient
         Pairs       % P x 3 matrix of the index triples [i, j, k]
         Factors     % 1 x K: derivative k is Factors(k + 1) times coefficient k + 1
+        Outer = []  % the two factors of a product, or []
+        Inner = []
     end
 
     properties (Dependent)
@@ -33,11 +37,26 @@ classdef Truncation
         function tf = eq(a, b)
             %EQ True for the same rule.
             tf = strcmp(a.Kind, b.Kind) && a.Count == b.Count;
+            if tf && ~isempty(a.Outer), tf = a.Inner == b.Inner && a.Outer == b.Outer; end
         end
 
         function tf = ne(a, b)
             %NE The negation of a == b.
             tf = ~eq(a, b);
+        end
+
+        function stride = strideIn(obj, other)
+            %STRIDEIN The distance in other between the coefficients of this truncation.
+            %   It is 1 for the same truncation, and 0 if other is not a product that begins with this truncation.
+            stride = 1;
+            while other ~= obj
+                if isempty(other.Outer)
+                    stride = 0;
+                    return;
+                end
+                stride = stride * other.Inner.Size;
+                other = other.Outer;
+            end
         end
     end
 
@@ -73,6 +92,32 @@ classdef Truncation
             for bit = 1:count, degrees = degrees + bitget(masks, bit); end
             t = nuga.calculus.Truncation.create('multilinear', count, degrees, ...
                 [i(:), k(:) - i(:), k(:)] + 1, ones(1, numel(masks)));
+        end
+
+        function t = product(outer, inner)
+            %PRODUCT A series in the variables of inner, whose coefficients are series in the variables of outer.
+            %   The coefficient (i - 1) inner.Size + j belongs to coefficient i of the outer and j of the inner series.
+            m = inner.Size;
+            if outer.Size * m > 2 ^ 14
+                error('nuga:ValueError', 'The nested derivatives need too many coefficients.');
+            end
+            [q, p] = ndgrid(1:size(inner.Pairs, 1), 1:size(outer.Pairs, 1));
+            pairs = sortrows((outer.Pairs(p(:), :) - 1) * m + inner.Pairs(q(:), :), 3);
+            t = nuga.calculus.Truncation.create('product', outer.Size * m, reshape(inner.Degrees.' + outer.Degrees, 1, []), pairs, ...
+                reshape(inner.Factors.' * outer.Factors, 1, []));
+            t.Outer = outer;
+            t.Inner = inner;
+        end
+
+        function t = common(a, b)
+            %COMMON The larger of two truncations, which must begin with the smaller one.
+            if b.strideIn(a)
+                t = a;
+            elseif a.strideIn(b)
+                t = b;
+            else
+                error('nuga:ValueError', 'The jets have different truncations.');
+            end
         end
     end
 

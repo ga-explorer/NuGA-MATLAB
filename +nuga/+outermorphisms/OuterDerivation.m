@@ -4,6 +4,7 @@ classdef OuterDerivation < handle
     %   D = nuga.outermorphisms.OuterDerivation.fromBivector(bivector)
     %
     %     D.exp(t)               the nuga.outermorphisms.OperatorOutermorphism that moves every object by the time t
+    %     magnusExp, magnusExpOfSamples (static)   the flow of a derivation that depends on the time
     %     mapVector mapBivector mapMultivector rateOf compoundMatrix
     %     commutator trace symmetricPart skewBivector generatesIsometries toOutermorphism
     %     D + E, D - E, -D, c * D, D / c
@@ -163,6 +164,43 @@ classdef OuterDerivation < handle
             %FROMBIVECTOR The derivation x -> B.x of a bivector. Its flow is the rotation exp(t B).
             d = nuga.outermorphisms.OuterDerivation(bivector.BaseSpace, bivector.GeneratorMatrix);
         end
+
+        function f = magnusExp(derivation, start, stop, steps)
+            %MAGNUSEXP The flow from one time to another of a derivation that depends on the time.
+            %   f = nuga.outermorphisms.OuterDerivation.magnusExp(@(t) derivation, start, stop, steps)
+            %
+            %   Objects that move by X' = D(t)(X) have the value f(X) at the end. Each step uses the Magnus expansion of fourth order:
+            %   D at two times and one commutator. The error falls with the fourth power of the number of steps (default 1). If all
+            %   D(t) generate isometries, the result is an isometry for any number of steps.
+            if nargin < 4, steps = 1; end
+            if ~(steps >= 1), error('nuga:ValueError', 'Expected at least one step.'); end
+            f = nuga.outermorphisms.OuterDerivation.magnus(derivation, linspace(start, stop, steps + 1));
+        end
+
+        function f = magnusExpOfSamples(times, derivations)
+            %MAGNUSEXPOFSAMPLES magnusExp from the first to the last time, for a derivation that is known at these times.
+            %   f = nuga.outermorphisms.OuterDerivation.magnusExpOfSamples(times, {d1, d2, ...})
+            %
+            %   Between the samples it is a cubic polynomial through the four nearest ones, so the error falls with the fourth power of
+            %   their distance. The times must increase.
+            t = double(times(:).'); n = numel(t);
+            if n < 2 || numel(derivations) ~= n || ~all(diff(t) > 0)
+                error('nuga:ValueError', 'Expected at least two samples with increasing times.');
+            end
+            cellfun(@(d) derivations{1}.check(d.Space), derivations);
+            f = nuga.outermorphisms.OuterDerivation.magnus(@interpolated, t);
+            function d = interpolated(time)
+                count = min(4, n);
+                first = min(max(sum(t < time) - 1, 1), n - count + 1);
+                nodes = first:first + count - 1;
+                matrix = 0;
+                for i = nodes
+                    others = t(nodes(nodes ~= i));
+                    matrix = matrix + prod((time - others) ./ (t(i) - others)) * derivations{i}.Matrix;
+                end
+                d = nuga.outermorphisms.OuterDerivation(derivations{1}.Space, matrix);
+            end
+        end
     end
 
     methods (Access = private)
@@ -190,6 +228,25 @@ classdef OuterDerivation < handle
                 end
             end
             images = vertcat(parts{:, 1}); source = vertcat(parts{:, 2}); factors = vertcat(parts{:, 3});
+        end
+    end
+
+    methods (Static, Access = private)
+        function f = magnus(derivation, times)
+            E = @nuga.kernels.Linalg.matrixExponential;
+            result = []; inverse = [];
+            for k = 1:numel(times) - 1
+                h = times(k + 1) - times(k); middle = 0.5 * (times(k) + times(k + 1));
+                first = derivation(middle - h * sqrt(3) / 6); A = first.Matrix;
+                second = derivation(middle + h * sqrt(3) / 6); B = second.Matrix;
+                exponent = 0.5 * h * (A + B) + sqrt(3) / 12 * h ^ 2 * (B * A - A * B);
+                if k == 1
+                    result = E(exponent); inverse = E(-exponent);
+                else
+                    result = E(exponent) * result; inverse = inverse * E(-exponent);
+                end
+            end
+            f = nuga.outermorphisms.OperatorOutermorphism(first.Space, result, inverse);
         end
     end
 end

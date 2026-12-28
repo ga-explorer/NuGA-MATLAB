@@ -9,16 +9,18 @@ classdef Outermorphism < handle
     %   Factories (static)
     %     fromMatrix fromImages fromFrames identity scaling coordinateSelection coordinateEmbedding fromSimilitude fromBivector
     %     hyperplaneReflection hyperplaneProjection subspaceProjection subspaceRejection subspaceReflection
-    %     changeOfCoordinates subspaceEmbedding directSum
+    %     changeOfCoordinates subspaceEmbedding directSum mean randomWithSingularValues
     %   Images
     %     f.map(x), f * x        a vector, a matrix of column vectors, a subspace, a bivector, a multivector or a tangent
     %     mapVector mapColumnVectors mapSubspace mapBivector mapMultivector mapHyperplaneNormal mapDualSubspace pullBack
     %   Operations
     %     g * f                  the map "first f, then g"
+    %     f \ y, solve(y)        the x with f(x) = y, for an invertible map
+    %     solveLeastSquares      the shortest x for which f(x) is as near as possible to y
     %     f.', f'                transpose (without a metric) and adjoint (with the metrics)
     %     inverse inverseTranspose inverseAdjoint adjugate compoundMatrix kernel image restrict interpolate
     %   Numbers
-    %     determinant signAndLogDeterminant volumeFactor norm conditionNumber getSimilarityFactor
+    %     determinant signAndLogDeterminant volumeFactor norm conditionNumber distanceToIsometry getSimilarityFactor
     %   Decompositions
     %     singularValueDecomposition polarDecomposition lowRankApproximation pseudoinverse
     %   Tests
@@ -62,6 +64,7 @@ classdef Outermorphism < handle
         IsometryCache = []
         SimilarityCache = []
         DeterminantCache = []
+        FactorsCache = []
     end
 
     properties (Constant, Hidden)
@@ -277,9 +280,20 @@ classdef Outermorphism < handle
             s = d.SingularValues(1);
         end
 
-        function c = conditionNumber(obj)
-            %CONDITIONNUMBER The largest stretch divided by the smallest one. It is Inf if a direction maps to 0.
-            c = obj.singularValueDecomposition().conditionNumber();
+        function c = conditionNumber(obj, grade)
+            %CONDITIONNUMBER The largest factor for the volume of a k-blade divided by the smallest one.
+            %   The grade is 1 if it is not given: the largest stretch divided by the smallest one. It is Inf if a k-blade maps to 0.
+            if nargin < 2, grade = 1; end
+            c = obj.singularValueDecomposition().conditionNumber(grade);
+        end
+
+        function d = distanceToIsometry(obj)
+            %DISTANCETOISOMETRY sqrt(sum(log(s) .^ 2)) for the stretches s: the size of the logarithm of the stretch (Hencky strain).
+            %   It is 0 for an isometry, and a map and its inverse have the same distance. It is Inf if a vector maps to 0. Both
+            %   metrics must be positive definite.
+            svd = obj.singularValueDecomposition();
+            d = Inf;
+            if svd.Rank == size(obj.Matrix, 2), d = norm(log(svd.SingularValues)); end
         end
 
         function g = lowRankApproximation(obj, rank)
@@ -298,6 +312,36 @@ classdef Outermorphism < handle
             else
                 g = obj.singularValueDecomposition().pseudoinverse(rank);
             end
+        end
+
+        function x = solve(obj, y)
+            %SOLVE The vector x with f(x) = y, for an invertible map. y can have several columns.
+            %   This is more accurate than inverse and keeps its factorization for the next vector. f \ y is the same.
+            y = obj.columnsOf(y);
+            if ~obj.IsInvertible, error('nuga:ValueError', 'The map is not invertible. Use solveLeastSquares.'); end
+            if ~isempty(obj.KnownInverse), x = obj.KnownInverse * y; return; end
+            if isempty(obj.FactorsCache)
+                [b, r, c] = nuga.outermorphisms.Outermorphism.equilibrated(obj.Matrix);
+                [L, U, p] = lu(b, 'vector');
+                obj.FactorsCache = {L, U, p, r, c};
+            end
+            [L, U, p, r, c] = obj.FactorsCache{:};
+            scaled = nuga.outermorphisms.Outermorphism.timesPowerOf2(y, -r);
+            lower.LT = true; upper.UT = true;
+            x = linsolve(U, linsolve(L, scaled(p, :), lower), upper);
+            x = nuga.outermorphisms.Outermorphism.timesPowerOf2(x, -c.');
+        end
+
+        function x = mldivide(obj, y)
+            %MLDIVIDE f \ y is solve(y).
+            x = obj.solve(y);
+        end
+
+        function x = solveLeastSquares(obj, y)
+            %SOLVELEASTSQUARES The shortest x for which f(x) is as near as possible to y. y can have several columns.
+            %   Lengths are those of the two metrics, as in pseudoinverse, so the output metric can hold the weights of measurements.
+            if obj.IsInvertible, x = obj.solve(y); return; end
+            x = obj.singularValueDecomposition().solve(obj.columnsOf(y));
         end
 
         function g = restrict(obj, inputSubspace, outputSubspace)
@@ -558,6 +602,14 @@ classdef Outermorphism < handle
             tf = obj.isNear(A - factor * eye(size(A, 1)), max(abs(factor), max(abs(A(:)))));
         end
 
+        function y = columnsOf(obj, y)
+            %COLUMNSOF Output vectors as columns. A single vector can also be a row.
+            m = size(obj.Matrix, 1);
+            if size(y, 1) ~= m && isrow(y), y = y.'; end
+            if size(y, 1) ~= m, error('nuga:ValueError', 'Expected vectors of the length %d.', m); end
+            y = double(y);
+        end
+
         function requireSquare(obj)
             if size(obj.Matrix, 1) ~= size(obj.Matrix, 2)
                 error('nuga:ValueError', 'Only a map between spaces of the same dimension has a determinant.');
@@ -751,6 +803,34 @@ classdef Outermorphism < handle
             %SUBSPACEREFLECTION The reflection 2 P - 1 in a subspace that is not null. It keeps the vectors of the subspace.
             if nargin < 2, outputSpace = []; end
             f = nuga.outermorphisms.Outermorphism.ofSubspace(subspace, outputSpace, 2.0, -1.0);
+        end
+
+        function f = randomWithSingularValues(inputSpace, singularValues, outputSpace)
+            %RANDOMWITHSINGULARVALUES A random map with given stretches between spaces with positive definite metrics.
+            %   There is one number for each dimension of the smaller space. Two orthonormal frames are drawn with randn.
+            if nargin < 3, outputSpace = []; end
+            target = outputSpace;
+            if isempty(target), target = inputSpace; end
+            s = double(singularValues(:));
+            if numel(s) ~= min(inputSpace.Dimensions, target.Dimensions) || ~all(s >= 0 & isfinite(s))
+                error('nuga:ValueError', 'Expected one non-negative number for each dimension of the smaller space.');
+            end
+            to = nuga.outermorphisms.Outermorphism.orthonormalCoordinates(inputSpace);
+            [~, back] = nuga.outermorphisms.Outermorphism.orthonormalCoordinates(target);
+            [U, ~] = qr(randn(target.Dimensions, numel(s)), 0);
+            [V, ~] = qr(randn(inputSpace.Dimensions, numel(s)), 0);
+            f = nuga.outermorphisms.Outermorphism.create(inputSpace, outputSpace, back * (U .* s.') * (V.' * to));
+        end
+
+        function f = mean(maps, weights)
+            %MEAN The mean of a cell array of invertible maps between the same two spaces.
+            %   f = nuga.outermorphisms.Outermorphism.mean({f1, f2, ...}, weights)
+            %
+            %   It is the map m for which the weighted sum of the logarithms of m^-1 f_i is 0. For two maps it is the interpolation
+            %   at the relative weight of the second one. The mean of isometries is an isometry, the one of similitudes is a
+            %   similitude, and the mean does not depend on the observer. The maps must not be too far apart.
+            if nargin < 2, weights = []; end
+            f = nuga.outermorphisms.OutermorphismMean.of(maps, weights);
         end
 
         function f = changeOfCoordinates(inputSpace, outputSpace)

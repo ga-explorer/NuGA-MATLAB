@@ -1,5 +1,36 @@
 # Changelog
 
+## 0.15.0 (28 December 2026)
+
+This version has the capabilities of NuGApy 0.15.0 and NuGA.NET 0.15.0.
+
+- **`nuga.calculus.IntegrationDomain`** is an oriented curve, surface or solid, from a formula or from a mesh of flat pieces, with
+  `boundary` and `cone`. `integrate`, `integrateDirected`, `measure`, `directedMeasure` and `moments` use a fixed order, and
+  `integrateAdaptive` and `integrateDirectedAdaptive` give an error estimate.
+- **`nuga.forms.AlternatingForm`** holds linear forms and forms of higher degree, with the wedge product, the pullback, the Hodge
+  dual, and conversions to multivectors and bilinear forms.
+- **`nuga.forms.DifferentialForm`** has the exterior derivative, the codifferential, the Laplacian, the pullback along a map, the
+  integral over a domain, `isClosed` and `potential`.
+- **Nested derivatives**: a function for `nuga.calculus.Operators` can use these operators itself.
+- Tutorial part 13, and the test class `IntegrationTest`. This version was tested with GNU Octave. Please run `runAllTests` once
+  in MATLAB.
+
+## 0.14.0 (28 December 2026)
+
+This version has the capabilities of NuGApy 0.14.0 and NuGA.NET 0.14.0.
+
+- **`nuga.forms.BilinearForm`** holds an inertia, a stiffness, a weight or another number that is linear in two vectors, in every
+  space. It has rank, signature, radical, values for blades, pull-back, conversions to operators, bivectors and spaces,
+  `principalAxes` (also for `K v = λ M v`) and `nearestPositive`.
+- **Equations**: `f \ y` (or `solve`) and `solveLeastSquares` are more accurate than an inverse map.
+- **Flows that depend on the time**: `OuterDerivation.magnusExp` and `magnusExpOfSamples`, and the option `'ConingCorrection'` of
+  the `InertialFilter`.
+- **Uncertainty**: `subspaceCovariance` of a fitted map gives the image of a blade with its covariance.
+- **Also new**: `mean`, `distanceToIsometry`, `smallestGain`, `conditionNumber` for a grade, `volumePreservingPart`,
+  `boostAndRotation`, `getOrder`, `isFiniteOrder`, `conjugateBy` and `randomWithSingularValues`.
+- Two new sections in tutorial part 12, the test class `FormTest`, and new tests in `OutermorphismTest`. This version was tested
+  with GNU Octave. Please run `runAllTests` once in MATLAB.
+
 ## 0.13.1 (27 December 2026)
 
 Corrections of the tests after a run of version 0.13.0 in MATLAB R2024b. The library code is the same as in 0.13.0.

@@ -304,6 +304,158 @@ classdef OutermorphismTest < CaseReplayTestCase
             end
         end
 
+        function equations(tc)
+            tc.seed(10);
+            O = nuga.outermorphisms.Outermorphism(); N = @nuga.outermorphisms.Outermorphism; e = nuga.EuclideanQuadraticSpace.euclidean(5);
+            f = O.randomWithSingularValues(e, 1e-8 .^ linspace(0, 1, 5)); A = f.Matrix;
+            tc.near(f.singularValueDecomposition().SingularValues, 1e-8 .^ linspace(0, 1, 5).', 1e-7, 'stretches');
+            y = randn(5, 1); x = f \ y;
+            % The residual is only a rounding error, although the condition number is 1e8.
+            tc.verifyTrue(max(abs(A * x - y)) <= 100 * eps * max(abs(A) * abs(x)), 'residual');
+            exact = randn(5, 1);
+            tc.verifyTrue(norm(f.solve(A * exact) - exact) <= 1e-6 * norm(exact), 'solution');
+            tc.near(f.solve([y, 2 * y]), [x, 2 * x], 1e-10, 'two columns');
+            tc.near(inverse(f).solve(x), f * x, 1e-7, 'known inverse');
+            flat = O.fromMatrix(e, randn(5, 2) * randn(2, 5));
+            tc.checkError(@() flat \ y, 'singular'); tc.checkError(@() f.solve(ones(4, 1)), 'size');
+            for sizes = [6 3 5; 3 6 5; 3 3 3]
+                x1 = tc.definite(sizes(2)); y1 = tc.definite(sizes(1)); y = randn(sizes(1), 1);
+                f = N(x1, y1, randn(sizes(1), sizes(3)) * randn(sizes(3), sizes(2)));
+                tc.near(f.solveLeastSquares(y), f.pseudoinverse() * y, 1e-9, 'least squares');
+            end
+        end
+
+        function gainsAndOrders(tc)
+            tc.seed(11);
+            O = nuga.outermorphisms.Outermorphism(); N = @nuga.outermorphisms.Outermorphism; x = tc.definite(4); y = tc.definite(6); one = eye(4);
+            f = O.randomWithSingularValues(x, [5 3 2 0.5], y); d = f.singularValueDecomposition();
+            tc.near(arrayfun(@(k) d.smallestGain(k), 0:4), [1 0.5 1 3 15], 1e-10, 'smallest gain');
+            tc.near(arrayfun(@(k) f.conditionNumber(k), 0:4), [1 10 15 10 1], 1e-10, 'condition');
+            for i = 1:30
+                b = x.subspace(randn(4, 2));
+                tc.verifyTrue(f.volumeFactor(b) >= d.smallestGain(2) * (1 - 1e-12), 'smallest gain');
+            end
+            g = f'; d = g.singularValueDecomposition();
+            tc.verifyTrue(d.smallestGain() == 0 && g.conditionNumber(2) == Inf && g.distanceToIsometry() == Inf, 'kernel');
+            g = O.randomWithSingularValues(x, [4 2 1 0.25]);
+            tc.near([g.distanceToIsometry(), g.inverse().distanceToIsometry()], 3 * log(2) * [1 1], 1e-10, 'distance');
+            tc.near(abs(g.volumePreservingPart().determinant()), 1, 1e-10, 'volume');
+            shift = O.fromMatrix(nuga.EuclideanQuadraticSpace.euclidean(4), one(:, [2 3 4 1]));
+            change = N(shift.Space, nuga.WittQuadraticSpace.witt(3, 1), randn(4));
+            tc.verifyTrue(shift.getOrder() == 4 && isempty(shift.getOrder(3)) && isequal(shift.conjugateBy(change).getOrder(), 4), 'order');
+            % The only eigenvalue of a shear is 1, but its order is infinite.
+            tc.verifyTrue(~isFiniteOrder(O.fromMatrix(nuga.EuclideanQuadraticSpace.euclidean(2), [1 1; 0 1])), 'shear');
+        end
+
+        function means(tc)
+            tc.seed(12);
+            O = nuga.outermorphisms.Outermorphism(); w = [1 2 0.5 1.5]; M = @(f) f.Matrix;
+            for x = tc.spaces()
+                x1 = x{1};
+                D = @(s) nuga.outermorphisms.OuterDerivation(x1, s * randn(4));
+                draw = {@(s) D(s).exp()};
+                if ~x1.IsDegenerate
+                    draw{2} = @(s) O.scaling(x1, 1 + s) * exp(nuga.outermorphisms.OuterDerivation.fromBivector(D(s).skewBivector()));
+                end
+                for k = 1:numel(draw)
+                    maps = arrayfun(@(i) draw{k}(0.1), 1:4, 'UniformOutput', false); change = draw{k}(0.3);
+                    m = O.mean(maps, w); step = 0;
+                    for i = 1:4, step = step + w(i) * M(log(m.inverse() * maps{i})); end
+                    tc.verifyTrue(norm(step) < 1e-9, 'sum of the logarithms');
+                    tc.verifyTrue(m.isSimilitude() == (k == 2), 'similitude');
+                    tc.near(M(O.mean(maps([4 2 1 3]), w([4 2 1 3]))), M(m), 1e-9, 'order');
+                    tc.near(M(O.mean(cellfun(@(f) change * f, maps, 'UniformOutput', false), w)), M(change * m), 1e-9, 'left');
+                    tc.near(M(O.mean(cellfun(@(f) f * change, maps, 'UniformOutput', false), w)), M(m * change), 1e-9, 'right');
+                    tc.near(M(O.mean(maps(1:2), [3 1])), M(maps{1}.interpolate(maps{2}, 0.25)), 1e-9, 'two maps');
+                end
+                one = O.identity(x1);
+                tc.checkError(@() O.mean({one, O.fromMatrix(x1, diag([-1 1 1 1]))}), 'far apart');
+                tc.checkError(@() O.mean({one}, [1 1]), 'weights');
+            end
+        end
+
+        function boosts(tc)
+            tc.seed(13);
+            for p = [3 1; 1 3]
+                s = nuga.CanonicalQuadraticSpace.fromSignature(p(1), p(2), 0); G = s.MetricMatrix;
+                time = 4; if p(1) == 1, time = 1; end
+                e = zeros(4, 1); e(time) = 1; sgn = G(time, time);
+                d = nuga.outermorphisms.OuterDerivation(s, 0.4 * randn(4));
+                f = exp(nuga.outermorphisms.OuterDerivation.fromBivector(d.skewBivector()));
+                r = f.boostAndRotation(3 * e + 0.5 * rand(4, 1)); u = r.Observer; v = r.Velocity;
+                tc.near(getfield(r.Boost * r.Rotation, 'Matrix'), f.Matrix, 1e-10, 'product'); %#ok<GFLD>
+                tc.near(r.Rotation * u, u, 1e-10, 'rotation'); tc.near(r.Boost * u, f * u, 1e-10, 'boost');
+                tc.near(getfield(exp(nuga.outermorphisms.OuterDerivation.fromBivector(r.Bivector)), 'Matrix'), r.Boost.Matrix, 1e-10, 'generator'); %#ok<GFLD>
+                tc.near([sgn * u.' * G * (f * u), -sgn * (v.' * G * v)], [cosh(r.Rapidity), tanh(r.Rapidity) ^ 2], 1e-10, 'rapidity');
+                one = nuga.outermorphisms.Outermorphism.identity(s);
+                tc.verifyTrue(getfield(one.boostAndRotation(e), 'Rapidity') == 0, 'identity'); %#ok<GFLD>
+                tc.checkError(@() f.boostAndRotation(circshift(e, 1)), 'spacelike');
+                tc.checkError(@() boostAndRotation(nuga.outermorphisms.Outermorphism.scaling(s, -1), e), 'reversed time');
+            end
+        end
+
+        function timeDependentFlows(tc)
+            tc.seed(14);
+            s = nuga.CanonicalQuadraticSpace.galilean(3); D = @() nuga.outermorphisms.OuterDerivation(s, randn(3));
+            a = D(); b = D(); c = D(); flow = nuga.outermorphisms.OuterDerivation;
+            rate = @(t) sin(2 * t) * a + cos(t) * b + t ^ 2 * c;
+            exact = getfield(flow.magnusExp(rate, 0, 1, 512), 'Matrix'); %#ok<GFLD>
+            e = arrayfun(@(n) norm(getfield(flow.magnusExp(rate, 0, 1, n), 'Matrix') - exact), [16 32 64]); %#ok<GFLD>
+            tc.verifyTrue(all(e(1:2) > 12 * e(2:3)), sprintf('errors %.1e %.1e %.1e', e));
+            for k = 1:2
+                t = linspace(0, 1, 32 * k + 1);
+                f = flow.magnusExpOfSamples(t, arrayfun(rate, t, 'UniformOutput', false)); e(k) = norm(f.Matrix - exact);
+            end
+            tc.verifyTrue(e(1) > 8 * e(2), sprintf('errors of samples %.1e %.1e', e(1:2)));
+            tc.near(getfield(flow.magnusExp(@(t) a, 1, 3), 'Matrix'), getfield(a.exp(2), 'Matrix'), 1e-10, 'constant'); %#ok<GFLD>
+            tc.checkError(@() flow.magnusExpOfSamples([0 0], {a, b}), 'times');
+        end
+
+        function coningCorrection(tc)
+            tc.seed(15);
+            s = nuga.filtering.ExtendedPoseStates(3); n = s.Dimension; g = [0; 0; -9.81];
+            x = s.moveBy(s.encode(eye(3), [0; 0; 0], [0; 0; 0], [0; 0; 0]), 0.3 * randn(n, 1));
+            u = [randn(3, 1); 5 * randn(3, 1)]; slopes = [8 * randn(3, 1); 20 * randn(3, 1)];
+            step = @(x, u) s.inertialStep(x, u(1:3), u(4:6), 0.2, g, slopes);
+            [y, F, B] = step(x, u); h = 1e-6; one = eye(n); J = zeros(n, n + 6);
+            for i = 1:n + 6
+                if i <= n, at = @(h) step(s.moveBy(x, h * one(:, i)), u);
+                else, at = @(h) step(x, u + h * one(1:6, i - n)); end
+                J(:, i) = (s.difference(y, at(h)) - s.difference(y, at(-h))) / (2 * h);
+            end
+            tc.near([F, B], J, 1e-7, 'derivatives');
+            % With the slopes, the error of one step falls with the fifth power of the time, otherwise with the third one.
+            w = @(t) [0.3; 1; -0.5] + t * [2; -1; 3]; a = @(t) [1; 2; 9] + t * [-4; 5; 1]; e = zeros(2);
+            for k = 1:2
+                T = 0.1 * k; exact = x;
+                for i = 1:200, t = (i - 0.5) / 200 * T; exact = s.inertialStep(exact, w(t), a(t), T / 200, g); end
+                e(1, k) = norm(s.difference(exact, s.inertialStep(x, w(T / 2), a(T / 2), T, g)));
+                e(2, k) = norm(s.difference(exact, s.inertialStep(x, w(T / 2), a(T / 2), T, g, [2 -1 3 -4 5 1])));
+            end
+            tc.verifyTrue(all(e(2, :) < 0.05 * e(1, :)), sprintf('errors %.1e %.1e', e(:, 2)));
+        end
+
+        function subspaceCovariances(tc)
+            tc.seed(16);
+            x = tc.definite(4); y = tc.definite(3); A = randn(3, 4); source = randn(4, 30);
+            blade = x.subspace(randn(4, 2), 1.3); image = nuga.outermorphisms.Outermorphism(x, y, A) * blade;
+            states = nuga.filtering.SubspaceStates(x, 2); root = 0.004 * randn(4); squares = [0 0]; runs = 200;
+            for i = 1:runs
+                r = nuga.estimation.ProjectiveMapFit.fitOutermorphism(x, source, A * source + 0.01 * randn(3, 30), y, 'StandardDeviation', 0.01);
+                seen = states.moveBy(blade, root * randn(4, 1));
+                squares = squares + [distance(r.subspaceCovariance(blade), image), distance(r.subspaceCovariance(seen, root * root.'), image)] .^ 2 / 2 / runs;
+            end
+            % The mean of 200 squares with two degrees of freedom has the standard deviation 0.07.
+            tc.verifyTrue(all(squares > 0.65 & squares < 1.4), sprintf('squares %.2f %.2f', squares));
+            [p, q] = tc.simulate('camera', 20, 0.5, 0); camera = tc.example('camera'); lift = @(x) [x; 1 1];
+            r = tc.fitter('camera').fit(p, q); E = @nuga.EuclideanQuadraticSpace.euclidean;
+            line = r.subspaceCovariance(subspace(E(4), lift(p(:, 1:2))));
+            d = line.distance(subspace(E(3), lift(camera.mapPoints(p(:, 1:2)))));
+            tc.verifyTrue(d < 6, sprintf('image line %.2f', d));
+            exact = nuga.estimation.ProjectiveMapFit.fitOutermorphism(E(2), eye(2), eye(2), E(2));
+            tc.checkError(@() exact.subspaceCovariance(subspace(E(2), [1; 0])), 'no redundancy');
+        end
+
         function reducedClarkeTransform(tc)
             tc.seed(9);
             for n = [3 5 6]
@@ -422,6 +574,108 @@ classdef OutermorphismTest < CaseReplayTestCase
                 r.([name{1} '_weights']) = f.Weights; r.([name{1} '_residuals']) = f.Residuals.';
             end
             tc.all_(c, r, 1e-7);     % the iterations stop far below the noise, but above the rounding errors
+        end
+
+        function run_operations(tc, c)
+            in = c.in; x = nuga.SylvesterQuadraticSpace.sylvester(in.metric_in); y = nuga.SylvesterQuadraticSpace.sylvester(in.metric_out);
+            s = nuga.CanonicalQuadraticSpace.fromSignature(3, 1, 0); O = nuga.outermorphisms.Outermorphism(); N = @nuga.outermorphisms.Outermorphism; one = eye(4);
+            D = @(a) nuga.outermorphisms.OuterDerivation(s, a); flow = nuga.outermorphisms.OuterDerivation;
+            f = N(x, y, in.a); g = O.fromMatrix(s, in.square); p = D(in.p); q = D(in.q); h = D(in.c); w = in.weights(:); t = in.times(:).';
+            turn = @(d) exp(nuga.outermorphisms.OuterDerivation.fromBivector(d.skewBivector()));
+            rate = @(t) p + sin(3 * t) * q + t ^ 2 * h;
+            moving = boostAndRotation(turn(p), in.observer(:)); shift = O.fromMatrix(s, one(:, [4 1 2 3]));
+            r = struct('solution', g \ in.y(1:4, :), 'least_squares', f.solveLeastSquares(in.y), ...
+                'smallest_gain', f.singularValueDecomposition().smallestGain(2), 'condition', f.conditionNumber(2), 'distance', f.distanceToIsometry(), ...
+                'volume_preserving', g.volumePreservingPart().Matrix, 'conjugate', p.exp().conjugateBy(g).Matrix, ...
+                'order', shift.conjugateBy(g).getOrder(), 'mean', getfield(O.mean({p.exp(), q.exp(), h.exp()}, w), 'Matrix'), ...
+                'mean_similitude', getfield(O.mean({turn(p), O.scaling(s, 2) * turn(q), turn(h)}, w), 'Matrix'), ...
+                'boost', moving.Boost.Matrix, 'rotation', moving.Rotation.Matrix, 'rapidity', moving.Rapidity, 'velocity', moving.Velocity, ...
+                'boost_bivector', moving.Bivector.CoefficientsMatrix, 'magnus', getfield(flow.magnusExp(rate, 0.2, 1.5, 3), 'Matrix'), ...
+                'magnus_samples', getfield(flow.magnusExpOfSamples(t, arrayfun(rate, t, 'UniformOutput', false)), 'Matrix')); %#ok<GFLD>
+            tc.all_(c, r, 1e-9);
+        end
+
+        function run_filter_coning(tc, c)
+            in = c.in; s = nuga.filtering.ExtendedPoseStates(2);
+            [R, T] = s.decode(s.changeVersor(in.change(:)));
+            f = nuga.filtering.InertialFilter.create(R, T(:, 1), T(:, 2), diag(repelem([0.01 0.04 0.09], 3)), ...
+                'Biases', 0.01 * ones(6, 1), 'BiasCovariance', 1e-3, 'ConingCorrection', true);
+            for k = 1:4
+                time = 0.1; if k == 2, time = 0.2; end
+                f.predictInertial(in.w(k, :), in.a(k, :), time, 1e-3);
+            end
+            [R, T] = s.decode(f.Mean{1});
+            tc.all_(c, struct('rotation', R, 'velocity', T(:, 1), 'position', T(:, 2), 'covariance', f.Covariance.matrix()), 1e-9);
+        end
+
+        function run_covariance(tc, c)
+            in = c.in; x = nuga.SylvesterQuadraticSpace.sylvester(in.metric_in); y = nuga.SylvesterQuadraticSpace.sylvester(in.metric_out);
+            fit = nuga.estimation.ProjectiveMapFit.fitOutermorphism(x, in.source.', in.target.', y); blade = x.subspace(in.plane);
+            exact = fit.subspaceCovariance(blade); uncertain = fit.subspaceCovariance(blade, 1e-4); d = zeros(2, 3);
+            for k = 1:3
+                b = y.subspace(in.others(:, 2 * k - 1:2 * k));
+                d(:, k) = [exact.distance(b); uncertain.distance(b)];
+            end
+            tc.all_(c, struct('image', tc.projector(exact.Mean), 'exact', d(1, :), 'uncertain', d(2, :)), 1e-8);
+        end
+
+        function run_integration_and_forms(tc, c)
+            in = c.in; D = nuga.calculus.Operators; Domain = nuga.calculus.IntegrationDomain();
+            ga = nuga.algebra.GeometricAlgebra.fromDiagonal([-1 1 1]); plane = nuga.algebra.GeometricAlgebra.fromDiagonal([-1 1]);
+            space = nuga.algebra.GeometricAlgebra.euclidean(3); C = ga.multivector(in.c(:)); x = ga.vector(in.x); apex = ga.vector(in.corner);
+            columns = ga.vectors(in.frame); field = @(p) p * C * p + C * sin(p.coefficient(1)); bend = @(varargin) tc.bend(apex, columns, varargin);
+            patch = @(m, varargin) Domain.fromParametrization(bend, repmat([0 1], m, 1), varargin{:}); at = @(w) w.at(x).Components.toArray();
+            r = struct('curl_curl', toArray(D.curl(@(p) D.curl(field, p), x)), ...
+                'square', toArray(D.vectorDerivative(@(p) D.vectorDerivative(field, p), x)), ...
+                'divergence_gradient', scalarPart(D.divergence(@(p) D.gradient(@(q) scalarPart(q * q) * cos(q.coefficient(2)), p), x)));
+            for k = 0:3
+                put = @(name) sprintf('%s_%d', name, k); w = nuga.forms.DifferentialForm(ga, k, @(p) grade(field(p), k));
+                r.(put('hodge')) = at(w.hodgeDual()); r.(put('laplacian')) = at(w.laplacian()); r.(put('pull_back')) = 0;
+                if k < 3
+                    p = w.pullBack(@(q) bend(q.coefficient(1), q.coefficient(2)), plane);
+                    r.(put('pull_back')) = [p.at(plane.vector(in.y)).Components.toArray(); zeros(4, 1)];
+                    d = w.exteriorDerivative(); r.(put('derivative')) = at(d); r.(put('potential')) = at(d.potential(apex, 'Order', 8));
+                    r.(put('boundary')) = w.integrate(boundary(patch(k + 1)), 'Order', 6);
+                end
+                if k > 0
+                    flat = [{apex}, arrayfun(@(i) columns.column(i), 1:k, 'UniformOutput', false)];
+                    r.(put('codifferential')) = at(w.codifferential()); r.(put('integral')) = w.integrate(patch(k), 'Order', 6);
+                    r.(put('simplex')) = w.integrate(patch(k, 'Simplex', true), 'Order', 6);
+                    r.(put('flat')) = w.integrate(Domain.simplex(flat), 'Order', 6);
+                end
+            end
+            mesh = Domain.mesh(space, in.points.', [1 2 3; 1 3 4; 1 4 2; 2 5 3; 3 5 4; 4 5 2]); direction = in.density(:);
+            shell = mesh.moments(); solid = moments(mesh.cone(space.vector(in.x)), [], 'Signed', true);
+            weighted = mesh.moments(@(p) 1 + (direction.' * p.toVector(3)) ^ 2, 'Order', 4);
+            r.shell_mass = shell.Mass; r.shell_centroid = shell.Centroid.toArray(); r.shell_second = shell.SecondMoment;
+            r.solid_mass = solid.Mass; r.solid_centroid = solid.Centroid.toArray();
+            r.solid_inertia = getfield(solid.inertia(nuga.EuclideanQuadraticSpace.euclidean(3), space.vector(direction)), 'Matrix'); %#ok<GFLD>
+            r.weighted_mass = weighted.Mass; r.weighted_second = weighted.SecondMoment;
+            r.measure = measure(patch(2), 'Order', 6); r.directed_measure = toArray(directedMeasure(patch(2), 'Order', 6));
+            r.adaptive = getfield(integrateAdaptive(patch(1), @(p) sqrt(abs(p.coefficient(1) - in.corner(1)))), 'Value'); %#ok<GFLD>
+            tc.all_(c, r, 1e-10);
+        end
+
+        function x = bend(~, apex, columns, u)
+            %BEND A curved patch with the coordinates u.
+            x = apex;
+            for i = 1:numel(u), x = columns.column(i) * (u{i} + 0.3 * sin(u{i} * u{mod(i, numel(u)) + 1})) + x; end
+        end
+
+        function run_bilinear_form(tc, c)
+            in = c.in; s = nuga.SylvesterQuadraticSpace.sylvester(in.metric); B = @(m) nuga.forms.BilinearForm(s, m);
+            b = B(in.matrix); m = B(in.mass); x = in.x(:); u = s.subspace(in.u); p = b.symmetricPart();
+            a = p.principalAxes(); modes = principalAxes(B(in.stiffness), m); d = B(in.a * diag([1 -2 0]) * in.a.');
+            f = nuga.outermorphisms.Outermorphism.fromMatrix(nuga.EuclideanQuadraticSpace.euclidean(3), in.a, s);
+            r = struct('value', b.evaluate(x, in.y), 'quadratic', b.quadratic(x), 'many', b.evaluate(in.u, in.v), ...
+                'blades', b.evaluateBlades(u, s.subspace(in.v, 2)), 'compound', b.compoundMatrix(2), 'pull_back', b.pullBack(f).Matrix, ...
+                'operator', b.toOperator().Matrix, 'bivector', b.toBivector().CoefficientsMatrix, ...
+                'from_bivector', getfield(nuga.forms.BilinearForm.fromBivector(s.bivectorFromCoefficientsMatrix(in.c)), 'Matrix'), ...
+                'signatures', [p.signature(), d.signature(), d.Rank], 'radical', tc.projector(d.radical()), ...
+                'complement', tc.projector(b.orthogonalComplement(u)), 'principal_values', a.Values, 'principal_plane', tc.projector(a.subspace(2, 2)), ...
+                'modes', modes.Values, 'softest_mode', tc.projector(modes.subspace(1)), 'nearest_positive', b.nearestPositive().Matrix, ...
+                'limited', b.nearestPositive(0.3, m).Matrix); %#ok<GFLD>
+            tc.all_(c, r, 1e-10);
         end
 
         % ------------------------------------------------------------- helpers

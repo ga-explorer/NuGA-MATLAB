@@ -25,6 +25,7 @@ classdef (InferiorClasses = {?nuga.algebra.Multivector, ?nuga.calculus.ScalarJet
     properties (Dependent)
         Value           % the multivector without its derivatives
         Algebra         % the nuga.algebra.GeometricAlgebra
+        SpanDimension   % the number of basis vectors that the value and the derivatives need
     end
 
     methods
@@ -44,12 +45,26 @@ classdef (InferiorClasses = {?nuga.algebra.Multivector, ?nuga.calculus.ScalarJet
 
         function x = get.Value(obj), x = obj.Coefficients.column(1); end
         function ga = get.Algebra(obj), ga = obj.Coefficients.Algebra; end
+        function n = get.SpanDimension(obj), n = obj.Coefficients.SpanDimension; end
 
         function x = derivative(obj, k)
             %DERIVATIVE Derivative k (default 1): of a Taylor jet the k-th derivative, otherwise the one along direction k.
             %   A list k gives one column for each entry.
             if nargin < 2, k = 1; end
             x = obj.Coefficients.column(k + 1) * obj.Truncation.Factors(k + 1);
+        end
+
+        function y = innerDerivative(obj, k)
+            %INNERDERIVATIVE Derivative k (default 1) of the inner series of a product, as a series in the outer variables.
+            if nargin < 2, k = 1; end
+            t = obj.Truncation;
+            c = obj.Coefficients.column(k + 1:t.Inner.Size:t.Size);
+            y = nuga.calculus.MultivectorJet(t.Outer, c * t.Inner.Factors(k + 1));
+        end
+
+        function tf = isKVector(obj, varargin)
+            %ISKVECTOR True if the value and the derivatives have only this grade.
+            tf = obj.Coefficients.isKVector(varargin{:});
         end
 
         function s = coefficient(obj, indices)
@@ -276,7 +291,6 @@ classdef (InferiorClasses = {?nuga.algebra.Multivector, ?nuga.calculus.ScalarJet
             if isnumeric(y)
                 z = x.with(x.Coefficients / y);
             elseif isa(y, 'nuga.calculus.ScalarJet')
-                x = nuga.calculus.MultivectorJet.lift(x, y);
                 z = gp(x, 1 / y);
                 z = z.withValue(x.Value / y.Value);
             else
@@ -359,20 +373,32 @@ classdef (InferiorClasses = {?nuga.algebra.Multivector, ?nuga.calculus.ScalarJet
 
         function y = outermorphism(images, x)
             %OUTERMORPHISM The outermorphism that maps the basis vector i to images{i}, applied to x.
-            %   The images, x or both may be jets, so this differentiates with respect to the linear map as well.
+            %   The images, x or both may be jets, so this differentiates with respect to the linear map as well. The images may
+            %   belong to another algebra than x.
             parts = x;
             if isa(x, 'nuga.calculus.MultivectorJet'), parts = x.Coefficients; end
-            y = 0 * x;
+            algebra = parts.Algebra;
+            if ~isempty(images), algebra = images{1}.Algebra; end
+            y = algebra.zero();
             for b = parts.Blades.'
                 indices = nuga.algebra.Basis.indicesOf(b);
                 if ~isempty(indices) && indices(end) > numel(images)
                     error('nuga:ValueError', 'x uses basis vectors without an image.');
                 end
-                term = x.coefficient(indices);
-                for i = indices
-                    if i == indices(1), term = images{i} * term; else, term = op(term, images{i}); end
-                end
+                term = nuga.calculus.MultivectorJet.fromNumber(algebra, x.coefficient(indices));
+                for i = indices, term = op(term, images{i}); end
                 y = term + y;
+            end
+            if isa(x, 'nuga.calculus.MultivectorJet') && ~isa(y, 'nuga.calculus.MultivectorJet'), y = nuga.calculus.MultivectorJet.constant(x.Truncation, y); end
+        end
+
+        function y = fromNumber(algebra, s)
+            %FROMNUMBER A number, a row of numbers or a ScalarJet as the scalar part of a multivector. A multivector stays as it is.
+            y = s;
+            if isa(s, 'nuga.calculus.ScalarJet')
+                y = nuga.calculus.MultivectorJet.fromScalarJet(algebra, s);
+            elseif isnumeric(s)
+                y = algebra.scalar(s);
             end
         end
 
@@ -388,7 +414,61 @@ classdef (InferiorClasses = {?nuga.algebra.Multivector, ?nuga.calculus.ScalarJet
                 z = like.lifted(x);
             end
             if z.Truncation ~= like.Truncation
-                error('nuga:ValueError', 'The jets have different truncations.');
+                if ~z.Truncation.strideIn(like.Truncation)
+                    error('nuga:ValueError', 'The jets have different truncations.');
+                end
+                z = z.embedded(like.Truncation);
+            end
+        end
+
+        function jets = nested(truncation, values, terms, outer)
+            %NESTED For each value a jet, the value plus the sum of the given coefficients.
+            %   terms{i} is {} or {k, X}: column j of X, or X{j}, is the coefficient k(j) + 1 of the jet number i. The values and the
+            %   coefficients may carry derivatives already. The results then have the truncation product(outer, truncation), and
+            %   innerDerivative gives the new derivatives as jets. outer is a truncation that the results must begin with, or [].
+            if nargin < 4, outer = []; end
+            parts = cell(1, numel(values));
+            for i = 1:numel(values)
+                pieces = values(i);
+                k = 0;
+                if ~isempty(terms{i})
+                    k = [0, terms{i}{1}];
+                    x = terms{i}{2};
+                    if ~iscell(x), x = {x}; end
+                    pieces = [pieces, x(:).']; %#ok<AGROW>
+                end
+                for j = 1:numel(pieces)
+                    if ~isa(pieces{j}, 'nuga.calculus.MultivectorJet'), continue; end
+                    if isempty(outer)
+                        outer = pieces{j}.Truncation;
+                    else
+                        outer = nuga.calculus.Truncation.common(outer, pieces{j}.Truncation);
+                    end
+                end
+                parts{i} = {k, pieces};
+            end
+            t = truncation;
+            if ~isempty(outer), t = nuga.calculus.Truncation.product(outer, truncation); end
+            jets = cell(1, numel(values));
+            for i = 1:numel(values)
+                [k, pieces] = parts{i}{:};
+                positions = cell(1, numel(pieces));
+                last = 0;
+                for j = 1:numel(pieces)
+                    if isa(pieces{j}, 'nuga.calculus.MultivectorJet')
+                        x = pieces{j}.embedded(outer);
+                        pieces{j} = x.Coefficients;
+                        positions{j} = k(last + 1) + 1:truncation.Size:t.Size;
+                        last = last + 1;
+                    else
+                        positions{j} = k(last + (1:pieces{j}.Count)) + 1;
+                        last = last + pieces{j}.Count;
+                    end
+                end
+                c = nuga.algebra.Multivector.stack(pieces);
+                V = zeros(c.NumTerms, t.Size);
+                V(:, [positions{:}]) = c.Values;
+                jets{i} = nuga.calculus.MultivectorJet(t, c.make(c.Blades, V));
             end
         end
     end
@@ -398,6 +478,16 @@ classdef (InferiorClasses = {?nuga.algebra.Multivector, ?nuga.calculus.ScalarJet
             %WITH A jet with the same truncation.
             y = obj;
             y.Coefficients = coefficients;
+        end
+
+        function y = embedded(obj, truncation)
+            %EMBEDDED The same multivector in a product that begins with its truncation. It does not depend on the other variables.
+            y = obj;
+            if truncation == obj.Truncation, return; end
+            c = obj.Coefficients;
+            V = zeros(c.NumTerms, truncation.Size);
+            V(:, 1:obj.Truncation.strideIn(truncation):end) = c.Values;
+            y = nuga.calculus.MultivectorJet(truncation, c.wrap(c.Blades, V));
         end
 
         function y = withValue(obj, value)
@@ -434,11 +524,18 @@ classdef (InferiorClasses = {?nuga.algebra.Multivector, ?nuga.calculus.ScalarJet
 
     methods (Static, Hidden)
         function [x, y] = pair(x, y)
-            %PAIR Both operands as jets with the same truncation.
-            if isa(x, 'nuga.calculus.MultivectorJet')
+            %PAIR Both operands as jets with the same truncation. At least one of them is a jet.
+            jet = @(v) isa(v, 'nuga.calculus.MultivectorJet') || isa(v, 'nuga.calculus.ScalarJet');
+            if isa(x, 'nuga.calculus.ScalarJet'), x = nuga.calculus.MultivectorJet.fromScalarJet(y.Algebra, x); end
+            if isa(y, 'nuga.calculus.ScalarJet'), y = nuga.calculus.MultivectorJet.fromScalarJet(x.Algebra, y); end
+            if ~jet(y)
                 y = nuga.calculus.MultivectorJet.lift(y, x);
-            else
+            elseif ~jet(x)
                 x = nuga.calculus.MultivectorJet.lift(x, y);
+            elseif x.Truncation ~= y.Truncation
+                t = nuga.calculus.Truncation.common(x.Truncation, y.Truncation);
+                x = x.embedded(t);
+                y = y.embedded(t);
             end
         end
     end

@@ -1,5 +1,5 @@
 %% NuGA Tutorial, Part XII: Linear maps between spaces
-% Sections 71-74 of the NuGA-MATLAB tutorial. This part has no counterpart in
+% Sections 71-76 of the NuGA-MATLAB tutorial. This part has no counterpart in
 % the NuGApy notebook. See |NuGA_Tutorial.m| for the contents and the
 % conventions.
 %
@@ -79,3 +79,40 @@ wrongWeight = calibrated.Weights(4);
 fprintf('weight of the wrong match %.5f, deviation of a pixel %.2f\n', wrongWeight, calibrated.StandardDeviation);
 originDeviations = sqrt(diag(calibrated.pointCovariance([0; 0; 0])));
 fprintf('uncertainty of the image of the origin: %.2f and %.2f pixels\n', originDeviations);
+
+%% 75. Equations, means and flows that depend on the time
+e3 = nuga.EuclideanQuadraticSpace.euclidean(3);
+deformation = nuga.outermorphisms.Outermorphism.fromMatrix(e3, [2 1 0; 0 1 0.5; 0 0 0.5]);
+solution = deformation \ [3; 1.5; 0.5];
+isometryDistance = deformation.distanceToIsometry();
+fprintf('solution (%g, %g, %g), condition for areas %.3f, distance to the rotations %.4f\n', solution, ...
+    deformation.conditionNumber(2), isometryDistance);
+
+% The mean of three deformations keeps the mean of the logarithms of their volumes.
+stretches3 = {diag([1.1 1 1]), diag([1 1.2 1]), diag([1 1 0.9])};
+maps = cellfun(@(a) nuga.outermorphisms.Outermorphism.fromMatrix(e3, a), stretches3, 'UniformOutput', false);
+meanMap = nuga.outermorphisms.Outermorphism.mean(maps, [2 1 1]);
+fprintf('mean: %.4f %.4f %.4f\n', diag(meanMap.Matrix));
+
+% The axis of a body moves on a cone, so its angular velocity changes during each step.
+turning = @(t) nuga.outermorphisms.OuterDerivation.fromMatrix(e3, ...
+    [0, -2, 3 * sin(5 * t); 2, 0, -3 * cos(5 * t); -3 * sin(5 * t), 3 * cos(5 * t), 0]);
+coneExact = nuga.outermorphisms.OuterDerivation.magnusExp(turning, 0, 1, 200);
+cone = nuga.outermorphisms.OuterDerivation.magnusExp(turning, 0, 1, 20);
+coneError = norm(cone.Matrix - coneExact.Matrix);
+fprintf('error with 20 steps: %.1e\n', coneError);
+
+%% 76. Vibrations of a building
+% Three floors. The masses are in tonnes and the stiffnesses in MN/m. The two
+% forms have common axes, which are the modes of the vibration.
+floorMass = nuga.forms.BilinearForm(e3, diag([20 20 15]));
+stiffness = nuga.forms.BilinearForm(e3, [40 -20 0; -20 35 -15; 0 -15 15]);
+modes = stiffness.principalAxes(floorMass);
+frequencies = sqrt(1000 * modes.Values(:)) / (2 * pi);
+fprintf('frequencies %.3f, %.3f and %.3f Hz\n', frequencies);
+
+% Correlations that were measured one by one do not belong together. This is
+% the nearest matrix that can be a covariance.
+correlations = nuga.forms.BilinearForm(e3, [1 0.9 0.2; 0.9 1 0.9; 0.2 0.9 1]);
+nearest = correlations.nearestPositive();
+fprintf('signature (%d, %d, %d), first row of the nearest one: %.4f %.4f %.4f\n', correlations.signature(), nearest.Matrix(1, :));

@@ -27,7 +27,7 @@ classdef TutorialTest < matlab.unittest.TestCase
         Script = {'NuGA_Tutorial', 'NuGA_Tutorial_Part1', 'NuGA_Tutorial_Part2', 'NuGA_Tutorial_Part3', ...
             'NuGA_Tutorial_Part4', 'NuGA_Tutorial_Part5', 'NuGA_Tutorial_Part6', 'NuGA_Tutorial_Part7', ...
             'NuGA_Tutorial_Part8', 'NuGA_Tutorial_Part9', 'NuGA_Tutorial_Part10', 'NuGA_Tutorial_Part11', ...
-            'NuGA_Tutorial_Part12'}
+            'NuGA_Tutorial_Part12', 'NuGA_Tutorial_Part13'}
     end
 
     properties
@@ -107,7 +107,15 @@ switch script
         list = {'imageOfVector', [5; 4; 7], 1e-12; 'kernelGrade', 1, 0; 'bothSides', [15, 15], 1e-12; 'stretches', [1.370899; 0.787804], 1e-6
             'areaFactor', 1.08, 1e-12; 'turnAngle', -13.392498, 1e-6; 'kinds.Rotation', true, 0; 'halfError < 1e-13', true, 0
             'best', [0.970588; 2.058824], 1e-6; 'found.Translation', [0.1106; -0.1899; 6.0043], 1e-3
-            '[found.Calibration(1, 1); found.Calibration(2, 2)]', [801.1; 800.4], 0.1; 'wrongWeight < 0.001', true, 0};
+            '[found.Calibration(1, 1); found.Calibration(2, 2)]', [801.1; 800.4], 0.1; 'wrongWeight < 0.001', true, 0
+            'solution', [1; 1; 1], 1e-12; 'isometryDistance', 1.197785, 1e-5; 'diag(meanMap.Matrix)', [1.048809; 1.046635; 0.974004], 1e-5
+            'coneError < 3e-5', true, 0; 'frequencies', [2.374612; 6.099210; 8.802259], 1e-5; 'correlations.signature()', [2, 1, 0], 0
+            'nearest.Matrix(1, :)', [1.040718, 0.837714, 0.240718], 1e-5};
+    case 'NuGA_Tutorial_Part13'
+        list = {'torusArea', 8 * pi^2, 1e-9; 'torusVolume', 4 * pi^2, 1e-9; 'peak.Value', 312.659303, 1e-5; 'peak.Error < 1e-6', true, 0
+            'isClosedSurface', true, 0; 'brick.Mass', 47.1, 1e-10; 'principalMoments', [0.19625; 0.3925; 0.51025], 1e-10
+            'work', -0.270476, 1e-6; 'workFromPotential', -0.270476, 1e-6; 'isConservative', true, 0
+            '[ringVoltage, diskFlux]', [pi^2 / 2, pi^2 / 2], 1e-10; 'sweptAreas', [497746.086, 433924.978], 1e-2};
     otherwise
         list = cell(0, 3);
 end

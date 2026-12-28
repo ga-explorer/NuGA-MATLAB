@@ -65,7 +65,9 @@
 %   (sections 60-63)
 % * |NuGA_Tutorial_Part11.m|, Part XI: Kalman filters (sections 64-70)
 % * |NuGA_Tutorial_Part12.m|, Part XII: Linear maps between spaces
-%   (sections 71-74)
+%   (sections 71-76)
+% * |NuGA_Tutorial_Part13.m|, Part XIII: Integrals and differential forms
+%   (sections 77-80)
 %
 % Section by section:
 %
@@ -145,6 +147,12 @@
 %            72. The parts of a deformation
 %            73. Measurements with different weights
 %            74. The calibration of a camera
+%            75. Equations, means and flows that depend on the time
+%            76. Vibrations of a building
+%  Part XIII 77. Lengths, areas and volumes
+%            78. The inertia of a body from its surface
+%            79. Work, potential and induced voltage
+%            80. The area that a three-phase voltage sweeps
 
 %% Conventions used throughout
 % The MATLAB API follows the Python API name for name; |PORTING_CONVENTIONS.md|

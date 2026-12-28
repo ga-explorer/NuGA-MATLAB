@@ -4,7 +4,8 @@ classdef Operators
     %   Hitzer, "Multivector Differential Calculus" (2002). A * B below is the scalar part of A B.
     %
     %   The functions f given to these methods must work on nuga.calculus.MultivectorJet arguments. Any function written
-    %   with the methods and operators of multivectors does.
+    %   with the methods and operators of multivectors does. This includes the derivatives of this class, because their point can
+    %   carry derivatives: D.curl(@(y) D.curl(f, y), x) with D = nuga.calculus.Operators is an exact second derivative.
     %
     %     differential valueAndDifferential higherDifferential mixedDifferential secondDifferential
     %     derivative vectorDerivative gradient divergence curl laplacian adjoint simplicialDerivative jacobian
@@ -40,29 +41,23 @@ classdef Operators
         function [y, d] = valueAndDifferential(f, x, a)
             %VALUEANDDIFFERENTIAL f(X) and A * df(X) from one evaluation of f.
             r = nuga.calculus.Operators.along(f, x, a, 1);
-            y = nuga.calculus.Operators.valueOf(r);
-            d = nuga.calculus.Operators.derivativeOf(r, 1);
+            y = r.derivative(0);
+            d = r.derivative(1);
         end
 
         function d = higherDifferential(f, x, a, order)
             %HIGHERDIFFERENTIAL (A * d)^order f(X), the derivative of the given order along one direction.
             r = nuga.calculus.Operators.along(f, x, a, order);
-            if order == 0
-                d = nuga.calculus.Operators.valueOf(r);
-            else
-                d = nuga.calculus.Operators.derivativeOf(r, order);
-            end
+            d = r.derivative(order);
         end
 
         function d = mixedDifferential(f, x, directions)
             %MIXEDDIFFERENTIAL A_1*d A_2*d ... f(X) for the columns A_i of directions (or a cell array).
-            if iscell(directions), directions = nuga.algebra.Multivector.stack(directions); end
-            r = directions.Count;
+            r = numel(directions);
+            if ~iscell(directions), r = directions.Count; end
             t = nuga.calculus.Truncation.multilinear(r);
-            c = nuga.algebra.Multivector.stack({x, directions});
-            values = zeros(c.NumTerms, t.Size);
-            values(:, [1, 2 .^ (0:r - 1) + 1]) = c.Values;
-            d = nuga.calculus.Operators.derivativeOf(f(nuga.calculus.MultivectorJet(t, c.make(c.Blades, values))), t.Size - 1);
+            y = nuga.calculus.Evaluation(f, t, {x}, {{2 .^ (0:r - 1), directions}});
+            d = y.derivative(t.Size - 1);
         end
 
         function d = secondDifferential(f, x, a, b)
@@ -89,8 +84,9 @@ classdef Operators
                 error('nuga:ValueError', 'Side must be ''left'' or ''right''.');
             end
             [up, slopes] = nuga.calculus.Operators.slopes(f, x, o);
-            if strcmp(o.Side, 'left'), d = gp(up, slopes); else, d = gp(slopes, up); end
-            d = nuga.calculus.Operators.total(d);
+            product = @gp;
+            if strcmp(o.Side, 'right'), product = @(u, s) gp(s, u); end
+            d = nuga.calculus.Operators.contract(product, up, slopes);
         end
 
         function d = vectorDerivative(f, x, varargin)
@@ -101,7 +97,7 @@ classdef Operators
             nuga.calculus.Operators.checkVector(x);
             o.Grades = 1;
             [up, slopes] = nuga.calculus.Operators.slopes(f, x, o);
-            d = nuga.calculus.Operators.total(product(up, slopes));
+            d = nuga.calculus.Operators.contract(product, up, slopes);
         end
 
         function d = gradient(f, x, varargin)
@@ -131,7 +127,7 @@ classdef Operators
             directions = x.Algebra.vectors(frame * V);
             d = 0;
             for i = 1:numel(w)
-                d = d + nuga.calculus.Operators.higherDifferential(f, x, directions.column(i), 2) * w(i);
+                d = nuga.calculus.Operators.higherDifferential(f, x, directions.column(i), 2) * w(i) + d;
             end
         end
 
@@ -139,7 +135,7 @@ classdef Operators
             %ADJOINT The adjoint F'(B) = df * B of the differential, for which B * F(A) = F'(B) * A.
             o = nuga.calculus.Operators.options(varargin);
             [up, slopes] = nuga.calculus.Operators.slopes(f, x, o);
-            d = nuga.calculus.Operators.total(up * sp(slopes, b));
+            d = nuga.calculus.Operators.contract(@(u, s) u * sp(s, b), up, slopes);
         end
 
         function d = simplicialDerivative(f, vectors, varargin)
@@ -158,16 +154,11 @@ classdef Operators
             d = ga.zero();
             for index = nuga.calculus.Operators.arrangements(n, r).'
                 % Equal indices are left out, because the outer product of equal reciprocal vectors is zero.
-                jets = cell(1, r);
+                terms = arrayfun(@(i) {2 ^ (i - 1), low.column(index(i))}, 1:r, 'UniformOutput', false);
+                y = nuga.calculus.Evaluation(f, t, vectors, terms);
                 blade = ga.scalar(1);
-                for i = 1:r
-                    c = nuga.algebra.Multivector.stack({vectors{i}, low.column(index(i))});
-                    values = zeros(c.NumTerms, t.Size);
-                    values(:, [1, 2 ^ (i - 1) + 1]) = c.Values;
-                    jets{i} = nuga.calculus.MultivectorJet(t, c.make(c.Blades, values));
-                    blade = op(up.column(index(i)), blade);
-                end
-                d = d + blade * nuga.calculus.Operators.derivativeOf(f(jets{:}), t.Size - 1);
+                for i = 1:r, blade = op(up.column(index(i)), blade); end
+                d = blade * y.derivative(t.Size - 1) + d;
             end
             d = d / factorial(r);
         end
@@ -176,6 +167,9 @@ classdef Operators
             %JACOBIAN The matrix of the differential in the basis blades. It exists for every metric.
             %   M(i, j) is the coefficient of the blade outputBlades(i) in the derivative along inputBlades(j). Blades are bit
             %   masks; see nuga.algebra.Basis.indicesOf. The option 'OutputGrades' keeps only these grades of the result.
+            if isa(x, 'nuga.calculus.MultivectorJet')
+                error('nuga:TypeError', 'The Jacobian matrix has numbers without derivatives. Use differential inside of other derivatives.');
+            end
             o = nuga.calculus.Operators.options(varargin);
             n = nuga.calculus.Operators.dimension(x, o.N);
             blades = @(g) nuga.calculus.Operators.bladesOf(n, nuga.calculus.Operators.gradeList(n, g));
@@ -207,13 +201,17 @@ classdef Operators
         end
 
         function r = along(f, x, a, order)
-            %ALONG f on the line X + t A, or with several arguments.
+            %ALONG f on the line X + t A, or with several arguments, as a nuga.calculus.Evaluation.
             if ~iscell(x), x = {x}; a = {a}; end
             if numel(x) ~= numel(a)
                 error('nuga:ValueError', 'Each argument needs a direction.');
             end
-            jets = cellfun(@(v, d) nuga.calculus.MultivectorJet.variable(v, d, order), x, a, 'UniformOutput', false);
-            r = f(jets{:});
+            if isempty(x)
+                error('nuga:ValueError', 'The function needs at least one argument.');
+            end
+            terms = cell(1, numel(x));
+            if order > 0, terms = cellfun(@(d) {1, {d}}, a, 'UniformOutput', false); end
+            r = nuga.calculus.Evaluation(f, nuga.calculus.Truncation.taylor(order), x, terms);
         end
 
         function d = derivativeOf(r, k)
@@ -231,29 +229,28 @@ classdef Operators
             end
         end
 
-        function y = valueOf(r)
-            %VALUEOF The result without its derivatives.
-            y = r;
-            if isa(r, 'nuga.calculus.MultivectorJet') || isa(r, 'nuga.calculus.ScalarJet')
-                y = r.Value;
-            elseif iscell(r)
-                y = cellfun(@nuga.calculus.Operators.valueOf, r, 'UniformOutput', false);
-            end
-        end
-
         function d = directional(f, x, directions)
-            %DIRECTIONAL The derivatives of f along the columns of directions, from one evaluation, as one multivector.
-            if directions.Count == 0
+            %DIRECTIONAL The derivatives of f along the columns of directions, from one evaluation.
+            %   They are one multivector with several columns, or a cell array if the results carry other derivatives.
+            m = directions.Count;
+            if m == 0
                 d = directions;
                 return;
             end
-            r = f(nuga.calculus.MultivectorJet.fromDirections(x, directions));
-            if isa(r, 'nuga.calculus.MultivectorJet')
-                d = r.derivative(1:directions.Count);
-            elseif isa(r, 'nuga.calculus.ScalarJet')
-                d = nuga.algebra.Multivector(x.Algebra, 0, r.Coefficients(2:end));
-            else
-                d = nuga.algebra.Multivector(x.Algebra, 0, zeros(1, directions.Count));
+            r = nuga.calculus.Evaluation(f, nuga.calculus.Truncation.directions(m), {x}, {{1:m, directions}});
+            d = arrayfun(@(k) nuga.calculus.MultivectorJet.fromNumber(x.Algebra, r.derivative(k)), 1:m, 'UniformOutput', false);
+            if ~any(cellfun(@(v) isa(v, 'nuga.calculus.MultivectorJet'), d)), d = nuga.algebra.Multivector.stack(d); end
+        end
+
+        function d = contract(product, up, slopes)
+            %CONTRACT The sum of product(up.column(i), slope i).
+            if ~iscell(slopes)
+                d = nuga.calculus.Operators.total(product(up, slopes));
+                return;
+            end
+            d = up.Algebra.zero();
+            for i = 1:numel(slopes)
+                d = product(up.column(i), slopes{i}) + d;
             end
         end
 
